@@ -141,4 +141,6 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 29/11 03:45: segundo video de la prueba de actualidad (estudio de la Universidad de Queensland, 18-19/11/2026). Programado como tercer video extra el 2/12 a las 16:00 (sin reemplazar nada). Masa del contrapeso: EurekAlert 1,8 t y Gizmodo 1,9 t; el video dice «casi dos toneladas».
 | Positrón de antimateria atrapado meses (actualidad, 3.er video extra) | 03/12 16:00 | CD9AneoFs8E | 6b0c69949992cde904c7e30a | 6b0c69989992cde904c7e31c |
 - 29/11 15:10: tercer video de la prueba de actualidad (Northwestern, Physical Review Letters; ScienceAlert 22/10, Sun-Times 30/10, ScienceDaily 25/11). Es noticia de hace unas semanas: la próxima vez priorizar noticias de menos de 10 días. **Corrección**: el Word del video de gravedad había quedado con el párrafo de «Fuentes» de Voyager; se regeneró con EurekAlert, Gizmodo y APS News y se actualizó en el repo.
+| Agujero negro primordial dentro de estrellas (actualidad, 3.er video extra) | 04/12 16:00 | 0veU5dfqqRM | 6b0c6d75d0d12a5885b57d84 | 6b0c6d7962a2470656044931 |
+- 29/11 15:30: cuarto video de la prueba de actualidad (MIT, The Astrophysical Journal, 19/11/2026; es una hipótesis, no un hallazgo; el video lo presenta como propuesta). Fuentes: MIT News y Live Science (otro estudio, Max Planck, sobre «estrellas de Hawking»).
 

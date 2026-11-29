@@ -4,6 +4,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 
 | Video | Estado | YouTube | TikTok | Instagram | Salida (Santiago) |
 |---|---|---|---|---|---|
+| Agujero negro primordial dentro de estrellas - 29-11-2026 | programado | programado | programado | programado | 04/12/2026 16:00 |
 | Anillos de Saturno - 15-11-2026 | programado | programado | programado | programado | 26/11/2026 14:00 |
 | Apolo 13 filtro CO2 - 22-11-2026 | incompleto | pendiente | pendiente | pendiente | 28/11/2026 18:00 |
 | SUBIDO - Arcoiris - 13-11-2026 | publicado en las 3 | publicado | publicado | publicado | 14/11/2026 18:03 |
