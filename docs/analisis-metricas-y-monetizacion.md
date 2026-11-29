@@ -374,6 +374,8 @@ Revisar el 5/12: vistas de los videos del 28/11 al 4/12 (incluyendo Olbers, Gran
 
 - Segundo video de la prueba: **mensaje enviado a través de un muro con gravedad** (Universidad de Queensland, 18-19/11/2026), sale el **2/12 a las 16:00** como tercer video extra (YouTube Td8P7K1AtCQ).
 
+- Tercer video de la prueba: **positrón de antimateria atrapado durante meses** (Northwestern), sale el **3/12 a las 16:00** como tercer extra (YouTube CD9AneoFs8E). Es noticia de hace unas semanas; priorizar noticias de menos de 10 días.
+
 ## 11. Próxima revisión
 
 Revisar el 5/12 (ver la sección 9) y añadir: rendimiento de Voyager 1 (sale el 1/12) frente a astronomía y partes 2.
