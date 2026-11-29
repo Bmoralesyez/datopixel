@@ -372,6 +372,8 @@ Revisar el 5/12: vistas de los videos del 28/11 al 4/12 (incluyendo Olbers, Gran
 - Cuidado: lo noticioso pierde valor rápido, así que el video debe estar programado en pocos días y el guion debe citar fecha y fuente de la noticia (en el Word).
 - Fuentes para detectar temas: titulares de NASA, ciencia en CNN en Español, Al Jazeera, EarthSky y búsquedas de "tendencias".
 
+- Segundo video de la prueba: **mensaje enviado a través de un muro con gravedad** (Universidad de Queensland, 18-19/11/2026), sale el **2/12 a las 16:00** como tercer video extra (YouTube Td8P7K1AtCQ).
+
 ## 11. Próxima revisión
 
 Revisar el 5/12 (ver la sección 9) y añadir: rendimiento de Voyager 1 (sale el 1/12) frente a astronomía y partes 2.
