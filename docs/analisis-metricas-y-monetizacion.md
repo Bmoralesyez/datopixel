@@ -356,3 +356,22 @@ Al 21/11: 19 carpetas marcadas como "SUBIDO" (las ya publicadas en las 3 redes, 
 ## 9. Próxima revisión
 
 Revisar el 5/12: vistas de los videos del 28/11 al 4/12 (incluyendo Olbers, Gran Hedor, Moai, Velero y Pong, que son historia, ingeniería y videojuegos) frente a los deportes; si el calendario sin deportes baja el promedio de YouTube; anomalías de Moneda y Saturno; retención de TikTok (vacía en Metricool); el estado de Zapier tras el fin de la prueba (4/12); y los primeros comentarios de Instagram pendientes.
+
+## 10. Horario ajustado y prueba de actualidad (decidido el 29/11)
+
+**Horario (según la revisión del 28/11):**
+- **14:00 es la franja de los videos más fuertes**: actualidad, deporte y partes 2. En YouTube las 14:00 rinden más (≈570 frente a ≈344), aunque con confusión de tema.
+- **18:00 lleva historia, ingeniería y videojuegos**, que son los que convierten suscriptores pero no dan más vistas.
+- No se programa nada a las 10:00; se mantienen 2 videos diarios.
+- Los videos de actualidad **saltan la cola**: se les asigna la primera franja de las 14:00 posible y se mueve el video que estaba allí a la primera franja libre de las 14:00 (se puede reprogramar en YouTube con el PUT de `status.publishAt` y en Zernio con `posts_update`; ver el registro).
+
+**Prueba de actualidad (nueva):**
+- Se elige un tema del que se esté hablando mucho (noticia de los últimos 7 a 10 días, con varias fuentes) y se le agrega el ángulo de física, historia o tecnología que corresponda. Se sigue la regla de no repetir temas: si el tema ya salió, se hace como parte 2 explícita.
+- Primer video de la prueba: **Voyager 1 llegó a un día luz de la Tierra (18/11/2026)**, como parte 2 de Pale Blue Dot. Sale el **1/12 a las 14:00** (YouTube sZ4mmgUyYpg).
+- **Cómo evaluarla**: comparar sus vistas a los 3 y 7 días con el promedio de los videos de astronomía y con las partes 2 (Luna parte 2: 862 en YouTube). Hacer al menos 4 videos de actualidad antes de concluir (n=1 no dice nada).
+- Cuidado: lo noticioso pierde valor rápido, así que el video debe estar programado en pocos días y el guion debe citar fecha y fuente de la noticia (en el Word).
+- Fuentes para detectar temas: titulares de NASA, ciencia en CNN en Español, Al Jazeera, EarthSky y búsquedas de "tendencias".
+
+## 11. Próxima revisión
+
+Revisar el 5/12 (ver la sección 9) y añadir: rendimiento de Voyager 1 (sale el 1/12) frente a astronomía y partes 2.
