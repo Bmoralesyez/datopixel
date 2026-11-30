@@ -147,3 +147,5 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 
 | Traje LZR Racer rompio 23 records (natación, cupo normal) | 05/12 14:00 | IMKEgKrdewo | 6b0cce088e0db05192b12939 | 6b0cce098e0db05192b1293d |
 - 29/11 22:15: primer video en el cupo normal libre (5/12 14:00). Datos de Wikipedia y Scientific American; el 24 % de reducción de arrastre es cifra de Speedo (el video dice «según la marca»); no se consultó el reglamento original de la FINA (queda dicho en el Word).
+| Relatividad cambia triple enlace y color del oro (actualidad, 5.º video extra) | 05/12 16:00 | aP63UL4b0Ws | 6b0cfed9f2751d31ef3ea1d7 | 6b0cfedaf2751d31ef3ea1db |
+- 30/11 02:00: quinto video de la prueba de actualidad (Universidad Brown, Science, nota ScienceDaily 21/11/2026). Gancho: relatividad y color del oro/mercurio/batería (Wikipedia). No se leyó el artículo original de Science (de pago); queda dicho en el Word. Con este ya son 5 actualidad (1/12–5/12 a las 16:00); evaluar el 8/12.

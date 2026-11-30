@@ -377,6 +377,7 @@ Revisar el 5/12: vistas de los videos del 28/11 al 4/12 (incluyendo Olbers, Gran
 - Tercer video de la prueba: **positrón de antimateria atrapado durante meses** (Northwestern), sale el **3/12 a las 16:00** como tercer extra (YouTube CD9AneoFs8E). Es noticia de hace unas semanas; priorizar noticias de menos de 10 días.
 
 - Cuarto video de la prueba: **agujero negro primordial dentro de estrellas** (MIT, 19/11/2026), sale el **4/12 a las 16:00** como tercer extra (YouTube 0veU5dfqqRM). Con él ya hay 4 videos de actualidad (Voyager 1/12, gravedad 2/12, positrón 3/12, agujero negro 4/12); evaluar el 8/12.
+- Quinto video de la prueba: **relatividad y el color del oro / triple enlace del bismuto** (Universidad Brown, Science, nota del 21/11/2026), sale el **5/12 a las 16:00** como tercer extra (YouTube aP63UL4b0Ws). Además, el cupo normal del 5/12 14:00 lo ocupa el **traje LZR Racer** (YouTube IMKEgKrdewo). Evaluación de actualidad: 8/12.
 
 ## 11. Próxima revisión
 
