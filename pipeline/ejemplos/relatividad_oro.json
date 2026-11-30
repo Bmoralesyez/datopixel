@@ -1,0 +1,177 @@
+{
+ "titulo": "DatoPixel · ¿Einstein hizo amarillo al oro? (Actualidad: física y química)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Actualidad: la relatividad cambia el triple enlace del bismuto (Universidad Brown)"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre), dentro del rango recomendado de 60 a 75 s."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«El oro es amarillo y el mercurio es líquido gracias a la relatividad de Einstein. Y esta semana cambió otra regla de la química.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien estudie química. Sigue a DatoPixel.» (pregunta concreta + llamado a compartir)"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa con fonemas de español latino), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Ejemplo: oro y mercurio",
+   "Visual": "Un lingote de oro brillante arriba y tres gotas de mercurio plateado abajo que se deforman suavemente.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Gotas ondulan continuo.",
+   "Sonido": "Ambiente suave."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Electrón veloz",
+   "Visual": "Un átomo de oro (esfera dorada) con un electrón azul que orbita rápido dejando estela; una barra de velocidad se llena hasta el 58 %.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Barra se llena entre 1 y 6 s.",
+   "Sonido": "Pad suave."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Órbita y color",
+   "Visual": "La órbita se encoge ~22 % y luz azul se absorbe en un lingote de oro que devuelve luz amarilla.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Órbita se encoge entre 1 y 4 s.",
+   "Sonido": "Campanillas."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Batería",
+   "Visual": "Una batería de 12 bloques: 10 dorados (relativistas) y 2 grises se encienden.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Se encienden entre 0,5 y 7 s.",
+   "Sonido": "Pings suaves."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Universidad Brown",
+   "Visual": "Molécula de carbono (gris) y bismuto (morado) en una cámara azul fría; destello de espectroscopía.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Destello entre 5 y 8 s.",
+   "Sonido": "Pad grave."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Triple enlace",
+   "Visual": "Tres barras entre los átomos: una roja (sigma) y dos azules (pi) se mezclan hasta volverse moradas.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Mezcla entre 2 y 6 s.",
+   "Sonido": "Golpe suave."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Isotipo DatoPixel low-poly con ondas y fundido.",
+   "Cámara": "Cámara frontal.",
+   "Eventos sincronizados": "Logo a 1,5 s.",
+   "Sonido": "Arpegio de campanillas."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "El oro es amarillo y el mercurio es líquido gracias a la relatividad de Einstein. Y esta semana cambió otra regla de la química.",
+   "8.3 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "En un átomo de oro, el electrón más interno se mueve al cincuenta y ocho por ciento de la velocidad de la luz.",
+   "7.1 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "A esa velocidad se vuelve más pesado y su órbita se encoge un veintidós por ciento. Por eso el oro absorbe azul y se ve amarillo.",
+   "8.3 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Y en una batería de plomo de auto, unos diez de sus doce voltios vienen de efectos relativistas.",
+   "6.2 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Ahora, en la Universidad Brown enfriaron moléculas de carbono y bismuto casi al cero absoluto. Lo publicaron en la revista Science.",
+   "8.5 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Su triple enlace no es el de los libros: la relatividad difumina la frontera entre sus enlaces sigma y pi.",
+   "6.8 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien estudie química. Sigue a DatoPixel.",
+   "3.4 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (con pausas): ver video final (≈7–9 s por plano).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "¿Einstein hizo amarillo al oro? 🥇😲",
+   "Descripción": "La relatividad explica el color del oro y esta semana cambió otra regla de la química (Universidad Brown) 👇 Mándaselo a quien estudie química. Sígueme para más.",
+   "Hashtags": "#relatividad #quimica #fisica #noticias #datopixel",
+   "Primer comentario": "¿Qué otra cosa cotidiana quieres que expliquemos con física? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "¿La relatividad hace amarillo al oro y cambió una regla de la química? #Shorts",
+   "Descripción": "En el oro, el electrón más interno viaja a cerca del 58 % de la velocidad de la luz; los efectos relativistas contraen sus orbitales y hacen que el oro absorba luz azul y se vea amarillo. También influyen en que el mercurio sea líquido y en gran parte del voltaje de una batería de plomo. El 21 de noviembre de 2026 se difundió un estudio de la Universidad Brown, publicado en Science, donde moléculas de carbono y bismuto enfriadas cerca del cero absoluto mostraron que su triple enlace no es el clásico (un sigma y dos pi): el acoplamiento espín-órbita relativista mezcla los tipos de enlace. Mándaselo a quien estudie química y sigue a DatoPixel.",
+   "Hashtags": "#Shorts #relatividad #quimica #fisica #noticias #datopixel",
+   "Tags de YouTube": "relatividad, química, oro, mercurio, bismuto, triple enlace, Universidad Brown, Science, Einstein, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué otra cosa cotidiana quieres que expliquemos con física? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Einstein hizo amarillo al oro? 🥇",
+   "Descripción": "La relatividad explica el color del oro y cambió una regla de la química. Mándaselo a quien estudie química. ⚛️\n\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#relatividad #quimica #fisica #datopixel #noticias",
+   "Primer comentario": "¿Qué otra cosa cotidiana quieres que expliquemos con física? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución ya integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Einstein hizo amarillo al oro? y ¿La relatividad cambió la química?) en 1080x1920. Textos por red según el análisis de métricas: llamado a activar notificaciones solo en YouTube; en TikTok e Instagram, texto corto y llamado a compartir/seguir.",
+  "Responde los primeros comentarios en la primera hora para empujar el alcance."
+ ],
+ "verificacion": [
+  "Actualidad: estudio «Relativistic collapse of the classical triple bond in the CBi− molecular ion» (Universidad Brown, Lai-Sheng Wang y equipo), Science 393(6807), p. 184. ✔ ScienceDaily (nota del 21/11/2026). ⚠ La página no da la fecha exacta de publicación en Science.",
+  "Hallazgo: en moléculas de carbono y bismuto enfriadas cerca del cero absoluto (espectroscopía de fotoelectrones), el triple enlace se describe mejor como un enlace pi y dos híbridos sigma-pi; el acoplamiento espín-órbita relativista mezcla ambos tipos. ✔ ScienceDaily. El video dice que la relatividad «difumina la frontera» (cita de Wang: «sort of smeared»).",
+  "Matiz: Wang indica que la importancia de la relatividad en elementos pesados se conoce desde los años 70; lo nuevo es el efecto sobre el triple enlace. ✔ ScienceDaily.",
+  "Oro: el electrón 1s del oro (Z = 79) va a ≈ 0,58 c, con masa relativista ≈ 1,22 mₑ y radio de Bohr ≈ 22 % menor; el oro absorbe más la luz azul (transición 5d→6s) y por eso se ve amarillo. ✔ Wikipedia (Relativistic quantum chemistry). ⚠ El «22 %» se refiere al orbital 1s; el video lo presenta de forma simplificada como «su órbita».",
+  "Mercurio: líquido hasta −39 °C (punto de fusión); el efecto relativista como causa es la explicación habitual. ⚠ La fuente consultada no detalla el mecanismo; el video solo lo menciona de pasada.",
+  "Batería de plomo: ≈ 10 V de los 12 V de una batería de 6 celdas provienen de efectos relativistas. ✔ Wikipedia (Relativistic quantum chemistry). ⚠ Fuente secundaria.",
+  "Nota: la verificación se basa en ScienceDaily y Wikipedia; no se leyó el artículo original de Science (de pago). La animación es esquemática (sin escala)."
+ ],
+ "fuentes": "Fuentes: ScienceDaily, «Einstein’s relativity just upended a fundamental rule of chemistry» (https://www.sciencedaily.com/releases/2026/11/261120075602.htm); Wikipedia, «Relativistic quantum chemistry» (https://en.wikipedia.org/wiki/Relativistic_quantum_chemistry).",
+ "voz_continuo": "El oro es amarillo y el mercurio es líquido gracias a la relatividad de Einstein. Y esta semana cambió otra regla de la química. En un átomo de oro, el electrón más interno se mueve al cincuenta y ocho por ciento de la velocidad de la luz. A esa velocidad se vuelve más pesado y su órbita se encoge un veintidós por ciento. Por eso el oro absorbe azul y se ve amarillo. Y en una batería de plomo de auto, unos diez de sus doce voltios vienen de efectos relativistas. Ahora, en la Universidad Brown enfriaron moléculas de carbono y bismuto casi al cero absoluto. Lo publicaron en la revista Science. Su triple enlace no es el de los libros: la relatividad difumina la frontera entre sus enlaces sigma y pi. Mándaselo a quien estudie química. Sigue a DatoPixel."
+}
