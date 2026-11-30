@@ -1,0 +1,177 @@
+{
+ "titulo": "DatoPixel · ¿Cae igual un martillo que una pluma? (Historia y física)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Apolo 15 (1971): el martillo y la pluma en la Luna"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre), dentro del rango recomendado de 60 a 75 s."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Dos de agosto de mil novecientos setenta y uno, en la Luna. El comandante David Scott suelta un martillo y una pluma de halcón al mismo tiempo.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien crea que lo pesado cae primero. Sigue a DatoPixel.» (llamado a compartir con una persona concreta)"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Ejemplo: el astronauta suelta los objetos",
+   "Visual": "Un astronauta low-poly sobre el suelo lunar levanta el brazo con un martillo y una pluma; los suelta y caen juntos.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Brazo sube entre 0,5 y 2 s; caen desde 5 s.",
+   "Sonido": "Ambiente espacial suave."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Tierra frente a Luna",
+   "Visual": "Pantalla dividida: a la izquierda con aire (partículas), el martillo cae rápido y la pluma flota; a la derecha, sin aire, caen despacio.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Ciclo de 7 s.",
+   "Sonido": "Pad suave."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Las masas",
+   "Visual": "Dos barras: una alta (martillo) y una diminuta (pluma) crecen sobre una base.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Barras crecen entre 1 y 4,5 s.",
+   "Sonido": "Campanillas."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "La caída",
+   "Visual": "Una regla amarilla marca la altura; martillo y pluma caen juntos y levantan polvo al tocar el suelo.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Soltado a 1,5 s; impacto a ≈3,1 s después.",
+   "Sonido": "Pings suaves."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Galileo",
+   "Visual": "Cinco objetos de distinto tamaño (esferas, cubo, martillo, pluma) caen a la vez sobre el suelo lunar.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Ciclo de 6 s.",
+   "Sonido": "Pad grave."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Gravedad lunar",
+   "Visual": "Dos esferas: la de la Tierra cae rápido y la de la Luna, mucho más lento.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Ciclo de 8 s.",
+   "Sonido": "Golpe suave."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Isotipo DatoPixel low-poly con ondas y fundido.",
+   "Cámara": "Cámara frontal.",
+   "Eventos sincronizados": "Logo a 1,5 s.",
+   "Sonido": "Arpegio de campanillas."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Dos de agosto de mil novecientos setenta y uno, en la Luna. El comandante David Scott suelta un martillo y una pluma de halcón al mismo tiempo.",
+   "9.09 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "En la Tierra, el martillo caería primero, porque el aire frena mucho más a la pluma. Pero en la Luna casi no hay aire.",
+   "7.16 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "El martillo pesaba un kilo trescientos veinte gramos. La pluma, casi nada. Scott los soltó juntos desde poco más de un metro y medio.",
+   "9.2 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Cayeron con la misma aceleración y tocaron el suelo a la vez. Todo se transmitió por televisión.",
+   "6.31 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Era justo lo que Galileo había concluido siglos antes: sin aire, todos los objetos caen igual, sin importar su peso.",
+   "7.14 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "La gravedad lunar es seis veces menor, así que allí todo cae más despacio. Pero la pluma y el martillo siempre llegan juntos.",
+   "8.46 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien crea que lo pesado cae primero. Sigue a DatoPixel.",
+   "4.67 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (con pausas): ver video final (≈7–9 s por plano).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "¿Cae igual un martillo que una pluma? 🔨🪶",
+   "Descripción": "En 1971, un astronauta soltó un martillo y una pluma en la Luna… y pasó esto 👇 Mándaselo a quien crea que lo pesado cae primero. Sígueme para más.",
+   "Hashtags": "#apolo15 #luna #fisica #historia #datopixel",
+   "Primer comentario": "¿Qué experimento famoso quieres que expliquemos? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "¿Cae igual un martillo que una pluma? Lo probaron en la Luna #Shorts",
+   "Descripción": "El 2 de agosto de 1971, el comandante David Scott (Apolo 15) soltó un martillo geológico de aluminio de 1,32 kg y una pluma de halcón desde poco más de 1,5 m, ante las cámaras de televisión. Como en la Luna casi no hay aire, ambos cayeron con la misma aceleración y tocaron el suelo a la vez, tal como había concluido Galileo siglos antes. Mándaselo a quien crea que lo pesado cae primero y sigue a DatoPixel.",
+   "Hashtags": "#Shorts #apolo15 #luna #fisica #historia #datopixel",
+   "Tags de YouTube": "Apolo 15, martillo y pluma, David Scott, Luna, Galileo, caída libre, gravedad, historia de la ciencia, NASA, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué experimento famoso quieres que expliquemos? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Cae igual un martillo que una pluma? 🔨",
+   "Descripción": "Un astronauta soltó un martillo y una pluma en la Luna en 1971. Mándaselo a quien crea que lo pesado cae primero. 🌕\n\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#apolo15 #luna #fisica #datopixel #historia",
+   "Primer comentario": "¿Qué experimento famoso quieres que expliquemos? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución ya integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Cae igual un martillo que una pluma? y ¿Qué pasó en la Luna en 1971?) en 1080x1920. Textos por red según el análisis de métricas: llamado a activar notificaciones solo en YouTube; en TikTok e Instagram, texto corto y llamado a compartir/seguir.",
+  "Responde los primeros comentarios en la primera hora para empujar el alcance."
+ ],
+ "verificacion": [
+  "Hecho: el 2/8/1971, durante la última salida lunar de Apolo 15, el comandante David Scott soltó un martillo y una pluma de halcón. ✔ NASA NSSDC (describe la demostración al final de la tercera actividad extravehicular); la fecha 2/8/1971 aparece en Britannica (título del video). ⚠ NSSDC no da la fecha en el texto.",
+  "Objetos: martillo geológico de aluminio de 1,32 kg y pluma de halcón (el informe da 0,03 kg, que la propia NASA considera probable errata; una pluma típica pesa 0,3–3 g). ✔ NASA NSSDC. El video dice solo «casi nada» para la pluma.",
+  "Altura y resultado: soltados a la vez desde ≈1,6 m; misma aceleración y llegada simultánea dentro de la precisión del soltado. ✔ NASA NSSDC.",
+  "Televisión: se hizo «para las cámaras de televisión». ✔ NASA NSSDC. El video no cita cifras de audiencia.",
+  "Galileo: la NASA indica que el resultado coincide con lo que Galileo concluyó siglos antes; el video no menciona la leyenda de la Torre de Pisa. ✔ NASA NSSDC.",
+  "Gravedad lunar: ≈1/6 de la terrestre. ⚠ Dato general; no verificado en una fuente de esta sesión.",
+  "Nota: la animación es esquemática (sin escala). Fuentes principales: NASA NSSDC y Britannica."
+ ],
+ "fuentes": "Fuentes: NASA NSSDC, «Apollo 15 Hammer-Feather Drop» (https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html); Britannica, «Apollo 15 gravitation experiment» (https://britannica.com/video/148908/David-Scott-Apollo-15-falcon-feather-hammer-Aug-2-1971).",
+ "voz_continuo": "Dos de agosto de mil novecientos setenta y uno, en la Luna. El comandante David Scott suelta un martillo y una pluma de halcón al mismo tiempo. En la Tierra, el martillo caería primero, porque el aire frena mucho más a la pluma. Pero en la Luna casi no hay aire. El martillo pesaba un kilo trescientos veinte gramos. La pluma, casi nada. Scott los soltó juntos desde poco más de un metro y medio. Cayeron con la misma aceleración y tocaron el suelo a la vez. Todo se transmitió por televisión. Era justo lo que Galileo había concluido siglos antes: sin aire, todos los objetos caen igual, sin importar su peso. La gravedad lunar es seis veces menor, así que allí todo cae más despacio. Pero la pluma y el martillo siempre llegan juntos. Mándaselo a quien crea que lo pesado cae primero. Sigue a DatoPixel."
+}
