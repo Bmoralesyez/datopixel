@@ -1,0 +1,177 @@
+{
+ "titulo": "DatoPixel · Apolo 13, parte 2: cómo apuntaron la nave con la sombra de la Tierra (Historia y espacio)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Apolo 13 (abril de 1970), parte 2: la corrección de rumbo MCC-5 alineada con el terminador de la Tierra"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre), dentro del rango recomendado de 60 a 75 s."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Apolo trece estaba a punto de fallar al volver a casa: su ruta de regreso estaba mal, y con la nave casi sin energía no podían usar el guiado.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien improvisa bajo presión. Sigue a DatoPixel.» (llamado a compartir con una persona concreta)"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Ejemplo: la nave rumbo a la Tierra",
+   "Visual": "Nave low-poly sobre la Tierra; una trayectoria punteada se curva hacia afuera (rumbo plano).",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Puntos pulsan desde 0 s.",
+   "Sonido": "Ambiente espacial suave."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Sin guiado",
+   "Visual": "La nave sobre un panel casi apagado; dos luces rojas parpadean.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Luces parpadean durante todo el plano.",
+   "Sonido": "Pings suaves."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "La línea día-noche",
+   "Visual": "La Tierra mitad iluminada, mitad en sombra; la nave encima se alinea con una línea de puntos verdes sobre la separación.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Alineación entre 0,5 y 5 s.",
+   "Sonido": "Zumbido tonal suave."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Tres astronautas",
+   "Visual": "Tres astronautas; uno mueve el brazo (giro), un Sol brilla sobre el del centro (cabeceo), el de la derecha mira su reloj que parpadea.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Reloj parpadea cada 0,5 s.",
+   "Sonido": "Campanillas suaves."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Catorce segundos",
+   "Visual": "El módulo lunar enciende su motor; 14 luces superiores se encienden una por una (una cada 0,5 s).",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Motor entre 1 y 8 s; luces desde 1 s.",
+   "Sonido": "Rugido suave y tonal."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "El corredor de entrada",
+   "Visual": "Dos líneas de puntos forman el corredor sobre la Tierra; la nave baja por el centro.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Descenso entre 1 y 8 s.",
+   "Sonido": "Cierre tonal."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Isotipo DatoPixel low-poly con ondas y fundido.",
+   "Cámara": "Cámara frontal.",
+   "Eventos sincronizados": "Logo a 1,5 s.",
+   "Sonido": "Arpegio de campanillas."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Apolo trece estaba a punto de fallar al volver a casa: su ruta de regreso estaba mal, y con la nave casi sin energía no podían usar el guiado.",
+   "8.83 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Entraría a la atmósfera con un ángulo demasiado plano, y eso era peligroso. Hacía falta un pequeño encendido del motor, pero sin guiado, ¿cómo apuntar?",
+   "9.30 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Entonces usaron la Tierra como guía: alinearon la nave con la línea que separa el día de la noche en el planeta.",
+   "6.69 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Jim Lovell controlaba el giro lateral, Fred Haise el cabeceo con ayuda del Sol, y Jack Swigert cronometraba con su reloj.",
+   "7.22 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "El motor del módulo lunar, a doce por ciento de potencia, encendió solo catorce segundos: un empujón de poco más de dos metros por segundo.",
+   "8.80 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Funcionó: el ángulo de entrada se corrigió y, tras otro ajuste final, quedó en seis coma cinco grados, casi justo el objetivo.",
+   "7.78 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien improvisa bajo presión. Sigue a DatoPixel.",
+   "4.59 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "Apolo 13 se salvó apuntando con la sombra de la Tierra 🌍",
+   "Descripción": "La ruta de regreso estaba mal y no podían usar el guiado… así corrigieron el rumbo con un encendido de solo 14 segundos 👇 Mándaselo a quien improvisa bajo presión. Sígueme para más.",
+   "Hashtags": "#apolo13 #nasa #espacio #historia #datopixel",
+   "Primer comentario": "¿Qué misión o hazaña quieres que expliquemos en la parte 3? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "Apolo 13, parte 2: ¿cómo apuntaron la nave sin guiado? #Shorts",
+   "Descripción": "Durante el regreso del Apolo 13, el seguimiento mostró que la nave entraría a la atmósfera con un ángulo demasiado plano. Para corregirlo sin usar el guiado del módulo lunar, la tripulación alineó la nave usando el terminador de la Tierra (la línea entre día y noche) y el Sol: Lovell controló el giro, Haise el cabeceo y Swigert cronometró. La corrección MCC-5 duró 14 segundos con el motor de descenso del módulo lunar al 12,6 % y cambió la velocidad en 7,8 pies por segundo. Mándaselo a quien improvisa bajo presión y sigue a DatoPixel.",
+   "Hashtags": "#Shorts #apolo13 #nasa #espacio #historia #datopixel",
+   "Tags de YouTube": "Apolo 13, corrección de rumbo, terminador de la Tierra, Jim Lovell, Fred Haise, Jack Swigert, módulo lunar, NASA, historia del espacio, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué misión o hazaña quieres que expliquemos en la parte 3? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Cómo apuntaron sin guiado? 🌍",
+   "Descripción": "Apolo 13 corrigió su rumbo usando la línea día-noche de la Tierra y un encendido de 14 segundos. Mándaselo a quien improvisa bajo presión. 🚀\n\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#apolo13 #nasa #espacio #datopixel #historia",
+   "Primer comentario": "¿Qué misión o hazaña quieres que expliquemos en la parte 3? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución ya integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Cómo apuntaron sin guiado? y ¿14 segundos salvaron Apolo 13?) en 1080x1920. Llamado a activar notificaciones solo en YouTube; en TikTok e Instagram, texto corto y llamado a compartir/seguir.",
+  "Responde los primeros comentarios en la primera hora para empujar el alcance."
+ ],
+ "verificacion": [
+  "Hecho: la corrección MCC-5 fue a las 105:18 GET (se había programado para 105:30), con el motor de descenso (DPS) del módulo lunar al 12,6 % de empuje, 14,0 s y 7,8 pies/s (≈2,4 m/s). ✔ NASA/NTRS, J. L. Goodman, «Apollo 13 Guidance, Navigation, and Control Challenges» (AIAA 2009-6455). ⚠ Leí las primeras 100.000 de 163.540 caracteres del documento; los 14 s los interpreté de la tabla de tiempo de encendido.",
+  "Hecho: el seguimiento mostró una tendencia de ángulo de entrada «plano»; el corredor aceptable iba de −5,25° a −7,4°, con objetivo −6,5°; MCC-7 lo llevó a −6,49°. ✔ NTRS (Goodman).",
+  "Hecho: «una causa exacta de la tendencia no se determinó»; se sospechó ventilación. ✔ NTRS. El video no afirma una causa.",
+  "Hecho: Lovell controló el giro (yaw), Haise el cabeceo (pitch) con el Sol en el AOT y Swigert cronometró con su reloj; la alineación usó el terminador de la Tierra. ✔ Universe Today (13 Things That Saved Apollo 13, Part 6). ⚠ Fuente secundaria; no la contrasté con la transcripción de la misión.",
+  "Afirmación de cámara: «casi sin energía… no podían usar el guiado» se apoya en Universe Today (potencia limitada del guiado del módulo lunar). ⚠ Fuente única.",
+  "Afirmación de cámara: «tras otro ajuste final» = MCC-7 (NTRS dice que fue posterior; no se da su hora en lo leído).",
+  "Débil: no verifiqué la transcripción original (Apollo Flight Journal; las páginas de NASA consultadas solo mostraron la introducción). Las 14 luces del plano 5 son una representación de los 14 s, sin texto en pantalla."
+ ],
+ "fuentes": "Fuentes: J. L. Goodman, «Apollo 13 Guidance, Navigation, and Control Challenges», AIAA 2009-6455 (https://ntrs.nasa.gov/api/citations/20090026451/downloads/20090026451.pdf); Universe Today, «13 Things That Saved Apollo 13, Part 6: Navigating By Earth's Terminator» (https://www.universetoday.com/62763/13-things-that-saved-apollo-13-part-6-navigating-by-earths-terminator/).",
+ "voz_continuo": "Apolo trece estaba a punto de fallar al volver a casa: su ruta de regreso estaba mal, y con la nave casi sin energía no podían usar el guiado. Entraría a la atmósfera con un ángulo demasiado plano, y eso era peligroso. Hacía falta un pequeño encendido del motor, pero sin guiado, ¿cómo apuntar? Entonces usaron la Tierra como guía: alinearon la nave con la línea que separa el día de la noche en el planeta. Jim Lovell controlaba el giro lateral, Fred Haise el cabeceo con ayuda del Sol, y Jack Swigert cronometraba con su reloj. El motor del módulo lunar, a doce por ciento de potencia, encendió solo catorce segundos: un empujón de poco más de dos metros por segundo. Funcionó: el ángulo de entrada se corrigió y, tras otro ajuste final, quedó en seis coma cinco grados, casi justo el objetivo. Mándaselo a quien improvisa bajo presión. Sigue a DatoPixel."
+}
