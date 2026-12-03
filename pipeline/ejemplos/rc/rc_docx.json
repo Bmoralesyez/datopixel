@@ -1,0 +1,177 @@
+{
+ "titulo": "DatoPixel · ¿Por qué no se cae la cúpula romana? (Historia e ingeniería)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Concreto romano autorreparable: los fragmentos de cal y la cúpula del Panteón"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre), dentro del rango recomendado de 60 a 75 s."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Hace casi dos mil años, Roma construyó una cúpula de concreto sin acero que sigue en pie. ¿Cómo no se ha caído?»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien ame la historia. Sigue a DatoPixel.» (llamado a compartir)"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Ejemplo: cúpulas romanas low-poly",
+   "Visual": "Tres cúpulas de concreto sobre columnas, al atardecer, con brillo cálido.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Brillo pulsante suave.",
+   "Sonido": "Ambiente suave de viento."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Los fragmentos blancos",
+   "Visual": "Una losa de concreto con pedacitos blancos de cal; uno se resalta con un halo punteado.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Halo aparece a 1–2 s.",
+   "Sonido": "Pings suaves."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "El análisis",
+   "Visual": "Un científico low-poly junto a una losa; un escáner verde la recorre de arriba abajo.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Escáner baja entre 1 y 6 s.",
+   "Sonido": "Zumbido tonal suave."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Mezcla en caliente",
+   "Visual": "Un recipiente brilla con brasas; los fragmentos blancos caen y se acumulan dentro.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Fragmentos caen escalonados desde 0,5 s.",
+   "Sonido": "Crepitar suave."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "La grieta se cura",
+   "Visual": "Una grieta recorre la losa; partículas azules de agua entran y el calcio blanco la va rellenando.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Relleno entre 3 y 9 s.",
+   "Sonido": "Campanillas ascendentes."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Dos muestras",
+   "Visual": "Dos losas lado a lado: la de la izquierda (con cal viva) sella su grieta y detiene el agua; la de la derecha sigue abierta.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Sellado entre 1 y 6,5 s.",
+   "Sonido": "Pings y cierre tonal."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Isotipo DatoPixel low-poly con ondas y fundido.",
+   "Cámara": "Cámara frontal.",
+   "Eventos sincronizados": "Logo a 1,5 s.",
+   "Sonido": "Arpegio de campanillas."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Hace casi dos mil años, Roma construyó una cúpula de concreto sin acero que sigue en pie. ¿Cómo no se ha caído?",
+   "7.29 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Dentro del concreto romano hay pedacitos blancos de cal. Durante siglos se pensó que eran un error de mezcla, por descuido de los obreros.",
+   "8.73 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "En dos mil veintitrés, investigadores de Massachusetts analizaron esos fragmentos y descubrieron que son la clave de todo.",
+   "7.45 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Los romanos mezclaban cal viva en caliente con el resto de materiales. Eso crea esos fragmentos, con una reserva de calcio lista para usar.",
+   "9.05 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Cuando aparece una grieta, recorre justo esos fragmentos. El agua que entra disuelve el calcio, que vuelve a cristalizar y rellena la grieta.",
+   "8.73 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "En el laboratorio, la muestra con cal viva selló su grieta en dos semanas. La que no la llevaba, nunca se curó.",
+   "6.83 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien ame la historia. Sigue a DatoPixel.",
+   "3.86 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "¿Por qué no se cae esta cúpula de hace 2.000 años? 🏛️",
+   "Descripción": "Los romanos hicieron concreto que sana sus propias grietas… y un equipo de investigadores lo descubrió hace poco 👇 Mándaselo a quien ame la historia. Sígueme para más.",
+   "Hashtags": "#roma #concreto #ingenieria #historia #datopixel",
+   "Primer comentario": "¿Qué construcción antigua quieres que expliquemos? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "¿Por qué no se cae la cúpula romana? El concreto que se cura solo #Shorts",
+   "Descripción": "Durante siglos se pensó que los fragmentos blancos de cal del concreto romano eran un error de mezcla. En un estudio publicado en Science Advances en enero de 2023, un equipo liderado por Admir Masic (MIT) mostró que se forman al mezclar cal viva en caliente, y que al aparecer una grieta el agua disuelve ese calcio, que recristaliza y la rellena: en sus pruebas, una muestra hecha así selló su grieta en dos semanas, y otra sin cal viva nunca lo hizo. Mándaselo a quien ame la historia y sigue a DatoPixel.",
+   "Hashtags": "#Shorts #roma #concreto #ingenieria #historia #datopixel",
+   "Tags de YouTube": "concreto romano, Panteón, cal viva, autorreparación, ingeniería romana, Admir Masic, MIT, Science Advances, historia, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué construcción antigua quieres que expliquemos? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Por qué no se cae esta cúpula? 🏛️",
+   "Descripción": "El concreto romano se repara solo, y la clave eran unos pedacitos blancos que se creían un error. Mándaselo a quien ame la historia. 🏛️\n\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#roma #concreto #ingenieria #datopixel #historia",
+   "Primer comentario": "¿Qué construcción antigua quieres que expliquemos? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución ya integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Por qué no se cae esta cúpula? y Concreto que se cura solo) en 1080x1920. Llamado a activar notificaciones solo en YouTube; en TikTok e Instagram, texto corto y llamado a compartir/seguir.",
+  "Responde los primeros comentarios en la primera hora para empujar el alcance."
+ ],
+ "verificacion": [
+  "Hecho: estudio en Science Advances (6 de enero de 2023), «Hot mixing: Mechanistic insights into the durability of ancient Roman concrete», con Admir Masic (MIT) y Linda Seymour entre los autores; muestras del sitio de Privernum, Italia. ✔ MIT News. ⚠ Fuente única: no se leyó el artículo original.",
+  "Hecho: los fragmentos de cal (carbonato de calcio) se forman por mezcla en caliente con cal viva. ✔ MIT News.",
+  "Hecho: las grietas recorren esos fragmentos; el agua que entra produce una solución saturada de calcio que recristaliza como carbonato de calcio y rellena la grieta. ✔ MIT News.",
+  "Hecho: muestras con mezcla en caliente se agrietaron y el agua dejó de pasar por completo en dos semanas; una muestra sin cal viva nunca se curó. ✔ MIT News (experimento de laboratorio, no del Panteón).",
+  "Hecho: el Panteón se dedicó en el año 128 d. C. y tiene la cúpula de concreto sin armadura más grande del mundo. ✔ MIT News. ⚠ La fuente no da dimensiones; el video no las cita.",
+  "Afirmación de cámara: «hace casi dos mil años» se deduce de 128 d. C. (≈1.900 años). El video no afirma que el Panteón se haya autorreparado: el experimento se hizo en muestras de laboratorio.",
+  "Débil: «durante siglos se pensó que eran un error de mezcla» resume la presentación de MIT News de que se tomaban por mezcla deficiente; no se verificó en fuentes históricas independientes."
+ ],
+ "fuentes": "Fuentes: MIT News, «Riddle solved: Why was Roman concrete so durable?» (https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106); Seymour et al., Science Advances, 6 de enero de 2023, «Hot mixing: Mechanistic insights into the durability of ancient Roman concrete».",
+ "voz_continuo": "Hace casi dos mil años, Roma construyó una cúpula de concreto sin acero que sigue en pie. ¿Cómo no se ha caído? Dentro del concreto romano hay pedacitos blancos de cal. Durante siglos se pensó que eran un error de mezcla, por descuido de los obreros. En dos mil veintitrés, investigadores de Massachusetts analizaron esos fragmentos y descubrieron que son la clave de todo. Los romanos mezclaban cal viva en caliente con el resto de materiales. Eso crea esos fragmentos, con una reserva de calcio lista para usar. Cuando aparece una grieta, recorre justo esos fragmentos. El agua que entra disuelve el calcio, que vuelve a cristalizar y rellena la grieta. En el laboratorio, la muestra con cal viva selló su grieta en dos semanas. La que no la llevaba, nunca se curó. Mándaselo a quien ame la historia. Sigue a DatoPixel."
+}
