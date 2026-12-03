@@ -1,0 +1,176 @@
+{
+ "titulo": "DatoPixel · ¿El salto que nadie podía medir? (Deporte e historia)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Bob Beamon, salto largo de 8,90 m en México 1968"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre), dentro del rango recomendado de 60 a 75 s."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Dieciocho de octubre de mil novecientos sesenta y ocho, Ciudad de México. Bob Beamon salta y cae a ocho metros noventa.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien ame el atletismo. Sigue a DatoPixel.» (llamado a compartir con una afición concreta)"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Ejemplo: el salto",
+   "Visual": "Un atleta low-poly corre por la pista y salta hacia el foso de arena.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Carrera 0–3 s; salto 3–6,2 s.",
+   "Sonido": "Ambiente suave."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Récord anterior frente a 8,90",
+   "Visual": "Dos barras horizontales: la gris (8,35 m) y la dorada (8,90 m) que la supera.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Barras crecen entre 0,8 y 5,5 s.",
+   "Sonido": "Campanillas."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Medición",
+   "Visual": "Un aparato sobre rieles avanza y se detiene contra un tope rojo; después aparece una cinta métrica amarilla.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Aparato 0,5–3 s; cinta desde 4 s.",
+   "Sonido": "Pings suaves."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Altura",
+   "Visual": "Dos columnas: muchas partículas (nivel del mar) y pocas (2.240 m).",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Partículas continuas.",
+   "Sonido": "Pad suave."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Viento",
+   "Visual": "El atleta recibe una corriente de partículas desde la izquierda; una barra azul se llena hasta el máximo permitido.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Barra 1–5 s.",
+   "Sonido": "Pad grave."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Duración del récord",
+   "Visual": "23 cubos dorados se encienden (años); luego una barra azul supera por poco a la dorada (8,95 frente a 8,90).",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Cubos 0,5–5,5 s; barra 5,8–8 s.",
+   "Sonido": "Golpe suave."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Isotipo DatoPixel low-poly con ondas y fundido.",
+   "Cámara": "Cámara frontal.",
+   "Eventos sincronizados": "Logo a 1,5 s.",
+   "Sonido": "Arpegio de campanillas."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Dieciocho de octubre de mil novecientos sesenta y ocho, Ciudad de México. Bob Beamon salta y cae a ocho metros noventa.",
+   "7.81 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "El récord anterior era de ocho treinta y cinco. Beamon lo superó por cincuenta y cinco centímetros: una ventaja enorme.",
+   "7.92 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Su salto fue tan largo que se salió de lo que podía medir el equipo. Los jueces tuvieron que buscar una cinta métrica.",
+   "7.66 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Ciudad de México está a dos mil doscientos cuarenta metros de altura. Allí el aire es más delgado y frena menos.",
+   "7.39 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Además, el viento a favor fue justo el máximo permitido: dos metros por segundo. Ese empujón también ayuda a saltar más lejos.",
+   "8.16 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Su marca duró casi veintitrés años. Mike Powell la superó en mil novecientos noventa y uno, con ocho noventa y cinco.",
+   "7.78 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien ame el atletismo. Sigue a DatoPixel.",
+   "4.06 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (con pausas): ver video final (≈7–9 s por plano).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "¿El salto que nadie podía medir? 🏃😱",
+   "Descripción": "En México 1968, Bob Beamon saltó 8,90 m y los jueces no podían medirlo 👇 Mándaselo a quien ame el atletismo. Sígueme para más.",
+   "Hashtags": "#atletismo #mexico1968 #historia #fisica #datopixel",
+   "Primer comentario": "¿Qué récord quieres que expliquemos? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "El salto de Bob Beamon que superó el récord por 55 cm en México 1968 #Shorts",
+   "Descripción": "En octubre de 1968, en los Juegos Olímpicos de Ciudad de México, Bob Beamon saltó 8,90 m, superando por 55 cm el récord mundial anterior (8,35 m). El equipo de medición no alcanzaba y hubo que buscar una cinta métrica. Se suelen citar la altitud (2.240 m, aire más delgado) y el viento a favor en el máximo permitido (2 m/s) como ayudas. El récord duró casi 23 años, hasta que Mike Powell saltó 8,95 m en Tokio 1991. Mándaselo a quien ame el atletismo y sigue a DatoPixel.",
+   "Hashtags": "#Shorts #atletismo #mexico1968 #historia #fisica #datopixel",
+   "Tags de YouTube": "Bob Beamon, salto largo, México 1968, récord mundial, Mike Powell, altitud, juegos olímpicos, historia del deporte, física del deporte, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué récord quieres que expliquemos? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿El salto que nadie podía medir? 🏃",
+   "Descripción": "Bob Beamon superó el récord por 55 cm en México 1968 y el aparato no podía medirlo. Mándaselo a quien ame el atletismo. 🇲🇽\n\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#atletismo #mexico1968 #historia #datopixel #fisica",
+   "Primer comentario": "¿Qué récord quieres que expliquemos? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución ya integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿El salto que nadie podía medir? y ¿Por qué saltó tan lejos?) en 1080x1920. Textos por red según el análisis de métricas: llamado a activar notificaciones solo en YouTube; en TikTok e Instagram, texto corto y llamado a compartir/seguir.",
+  "Responde los primeros comentarios en la primera hora para empujar el alcance."
+ ],
+ "verificacion": [
+  "Salto: 8,90 m en los Juegos de Ciudad de México, octubre de 1968; récord anterior 8,35 m (+55 cm). ✔ World Athletics (nota del 50.º aniversario, 18/10/2018). ⚠ El día exacto «18 de octubre» se deduce de la fecha de esa nota de aniversario; el texto solo dice octubre de 1968.",
+  "Medición: el salto estaba «más allá de las capacidades del equipo de medición» y hubo que buscar cintas métricas. ✔ World Athletics. El video no dice «óptico».",
+  "Altitud: Ciudad de México a 2.240 m. ✔ World Athletics. El aire más delgado como ayuda se cita a menudo (CS Monitor); es una explicación habitual, no una cifra medida para este salto.",
+  "Viento: el máximo permitido es 2,0 m/s (World Athletics). ⚠ CS Monitor indica que Beamon «probablemente» se benefició del máximo viento a favor permitido y que en México se reportó exactamente 2,0 m/s en varias marcas, lo que el autor encuentra sospechoso; World Athletics no da la lectura real. El video dice «justo el máximo permitido»: tratarlo como dato débil.",
+  "Récord: duró casi 23 años; Mike Powell saltó 8,95 m en el Mundial de Tokio 1991. ✔ World Athletics.",
+  "Nota: la animación es esquemática (sin escala). Fuentes principales: World Athletics y CS Monitor; no se consultó Wikipedia por restricciones de acceso."
+ ],
+ "fuentes": "Fuentes: World Athletics, «Bob Beamon 8.90m long jump world record 50th anniversary» (https://worldathletics.org/news/news/bob-beamon-890m-long-jump-world-record-50th-a); The Christian Science Monitor, «10 little-known stories about the Olympics: Wind speed» (https://www.csmonitor.com/Books/2012/0726/10-little-known-stories-about-the-Olympics/Wind-speed).",
+ "voz_continuo": "Dieciocho de octubre de mil novecientos sesenta y ocho, Ciudad de México. Bob Beamon salta y cae a ocho metros noventa. El récord anterior era de ocho treinta y cinco. Beamon lo superó por cincuenta y cinco centímetros: una ventaja enorme. Su salto fue tan largo que se salió de lo que podía medir el equipo. Los jueces tuvieron que buscar una cinta métrica. Ciudad de México está a dos mil doscientos cuarenta metros de altura. Allí el aire es más delgado y frena menos. Además, el viento a favor fue justo el máximo permitido: dos metros por segundo. Ese empujón también ayuda a saltar más lejos. Su marca duró casi veintitrés años. Mike Powell la superó en mil novecientos noventa y uno, con ocho noventa y cinco. Mándaselo a quien ame el atletismo. Sigue a DatoPixel."
+}
