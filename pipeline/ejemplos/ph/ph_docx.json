@@ -1,0 +1,176 @@
+{
+ "titulo": "DatoPixel · ¿Cómo ganó Phelps por una centésima? (Deporte e historia)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Michael Phelps vs. Milorad Cavic, 100 m mariposa, Pekín 2008: ganó por 0,01 s"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre), dentro del rango recomendado de 60 a 75 s."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Michael Phelps ganó un oro olímpico por una centésima de segundo, menos que un parpadeo. Y durante casi toda la carrera iba perdiendo.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien nunca se rinde. Sigue a DatoPixel.» (llamado a compartir con una persona concreta)"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Ejemplo: la carrera",
+   "Visual": "Piscina vista desde arriba; dos nadadores low-poly (gris = Phelps, rojo = Cavic) avanzan; al final aparece una medalla dorada brillante.",
+   "Cámara": "Cámara fija desde arriba.",
+   "Eventos sincronizados": "Medalla aparece entre 5 y 8 s.",
+   "Sonido": "Ambiente de agua suave."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "El viraje",
+   "Visual": "Cavic (rojo) sale por delante; un halo rojo marca su ventaja.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Avance continuo.",
+   "Sonido": "Pings suaves."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Los últimos metros",
+   "Visual": "Phelps mueve los brazos rápido; Cavic planea con los brazos extendidos hacia la pared.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ráfaga de brazadas de Phelps entre 0 y 8 s.",
+   "Sonido": "Chapoteos suaves."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "La placa de contacto",
+   "Visual": "Placa amarilla con 6 luces que parpadean; dos manos se acercan.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Luces alternan cada 0,5 s.",
+   "Sonido": "Campanillas suaves."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Precisión de una centésima",
+   "Visual": "Un cronómetro con una aguja roja y un arco amarillo mínimo que marca la centésima.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aguja avanza durante todo el plano.",
+   "Sonido": "Tictac suave."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "La protesta y el video",
+   "Visual": "Una cámara de video apunta a la placa; la mano de Phelps toca (destello verde) y la de Cavic queda a milímetros (marcas rojas).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Cámara baja entre 0 y 3 s.",
+   "Sonido": "Obturador suave."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Isotipo DatoPixel low-poly con ondas y fundido.",
+   "Cámara": "Cámara frontal.",
+   "Eventos sincronizados": "Logo a 1,5 s.",
+   "Sonido": "Arpegio de campanillas."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Michael Phelps ganó un oro olímpico por una centésima de segundo, menos que un parpadeo. Y durante casi toda la carrera iba perdiendo.",
+   "8.68 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Fue en Pekín, en dos mil ocho, en los cien metros mariposa. Milorad Cavic salió del viraje por delante de Phelps.",
+   "7.21 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "En los últimos metros Phelps dio una ráfaga de brazadas rápidas, mientras Cavic alargaba el brazo hacia la pared, planeando.",
+   "7.58 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Los dos llegaron casi juntos. En la pared hay una placa de contacto que registra el toque y detiene el reloj.",
+   "7.01 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Esa placa mide con precisión de una centésima de segundo. Si el nadador llega planeando, el toque podría ser demasiado suave para registrarse.",
+   "9.36 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Serbia presentó una protesta, y las cámaras de video mostraron que Phelps tocó primero, con Cavic a milímetros.",
+   "6.86 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien nunca se rinde. Sigue a DatoPixel.",
+   "4.06 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "Phelps ganó por una centésima 🏊😱",
+   "Descripción": "Iba perdiendo casi toda la carrera… y ganó el oro por 0,01 segundos en Pekín 2008 👇 Mándaselo a quien nunca se rinde. Sígueme para más.",
+   "Hashtags": "#phelps #natacion #juegosolimpicos #deportes #datopixel",
+   "Primer comentario": "¿Qué final deportivo quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "¿Cómo ganó Phelps por una centésima? Pekín 2008 #Shorts",
+   "Descripción": "En los 100 m mariposa de los Juegos de Pekín 2008, Michael Phelps ganó el oro por 0,01 segundos sobre Milorad Cavic, que había salido por delante del viraje. Phelps dio una ráfaga de brazadas en los últimos metros mientras Cavic planeaba hacia la pared. Las placas de contacto de la piscina miden con precisión de una centésima de segundo; Serbia presentó una protesta y las cámaras de video mostraron que Phelps tocó primero. Mándaselo a quien nunca se rinde y sigue a DatoPixel.\\n\\n#Shorts #phelps #natacion #juegosolimpicos #deportes #datopixel",
+   "Tags de YouTube": "Michael Phelps, Milorad Cavic, Pekín 2008, 100 metros mariposa, placa de contacto, natación, Juegos Olímpicos, deportes, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué final deportivo quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Ganó por una centésima? 🏊",
+   "Descripción": "Phelps iba perdiendo casi toda la carrera y ganó el oro por 0,01 segundos. Mándaselo a quien nunca se rinde. 🏅\\n\\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#phelps #natacion #juegosolimpicos #datopixel #deportes",
+   "Primer comentario": "¿Qué final deportivo quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución ya integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Ganó por una centésima? y ¿Quién tocó primero?) en 1080x1920. Llamado a activar notificaciones solo en YouTube; en TikTok e Instagram, texto corto y llamado a compartir/seguir.",
+  "Responde los primeros comentarios en la primera hora para empujar el alcance."
+ ],
+ "verificacion": [
+  "Hecho: final de los 100 m mariposa masculinos de Pekín 2008 (16 de agosto); Phelps ganó por 0,01 s. ✔ SwimSwam, «Michael Phelps vs Milorad Cavic 100 Butterfly 2008 Beijing».",
+  "Hecho: Cavic salió del viraje por delante; su viraje fue casi tres décimas más rápido. ✔ SwimSwam. «Durante casi toda la carrera iba perdiendo» se apoya en que Cavic lideró la mayor parte (Illumin lo dice así).",
+  "Hecho: Phelps dio una ráfaga de brazadas rápidas en los últimos metros y Cavic alzó la cabeza al alargar el brazo hacia la pared. ✔ SwimSwam.",
+  "Hecho: las placas de contacto tienen precisión de una centésima de segundo; reaccionan cuando la presión es suficiente y las reglas no precisan cuánta. ✔ Illumin (USC), «Fully automatic timing».",
+  "Hecho: Serbia presentó una protesta; se revisaron las cámaras de video, que mostraron a Phelps tocando la pared con Cavic a milímetros. ✔ Illumin (USC). ⚠ Illumin dice que el planeo de Cavic «pudo» dar poca presión (hipótesis): el video lo dice en condicional.",
+  "Afirmación de cámara: «menos que un parpadeo» es una comparación (un parpadeo dura ≈100–400 ms). ⚠ Sin fuente en esta ficha.",
+  "Débil: no se verificaron los tiempos finales (50,58 y 50,59 s), quién lideraba a los 50 m ni el papel de Omega; el video no los cita. Tampoco se contrastó con una nota de la prensa de la época (la búsqueda mostró notas de ABC13 y Honolulu Advertiser sin leerlas). El video no afirma que fuera el séptimo oro de ese Juego."
+ ],
+ "fuentes": "Fuentes: SwimSwam, «Michael Phelps vs Milorad Cavic 100 Butterfly 2008 Beijing» (https://swimswam.com/michael-phelps-vs-milorad-cavic-100-butterfly-2008-beijing/); Illumin, USC, «Fully Automatic Timing: The Most Reliable Sports Referee» (https://illumin.usc.edu/fully-automatic-timing-the-most-reliable-sports-referee/).",
+ "voz_continuo": "Michael Phelps ganó un oro olímpico por una centésima de segundo, menos que un parpadeo. Y durante casi toda la carrera iba perdiendo. Fue en Pekín, en dos mil ocho, en los cien metros mariposa. Milorad Cavic salió del viraje por delante de Phelps. En los últimos metros Phelps dio una ráfaga de brazadas rápidas, mientras Cavic alargaba el brazo hacia la pared, planeando. Los dos llegaron casi juntos. En la pared hay una placa de contacto que registra el toque y detiene el reloj. Esa placa mide con precisión de una centésima de segundo. Si el nadador llega planeando, el toque podría ser demasiado suave para registrarse. Serbia presentó una protesta, y las cámaras de video mostraron que Phelps tocó primero, con Cavic a milímetros. Mándaselo a quien nunca se rinde. Sigue a DatoPixel."
+}
