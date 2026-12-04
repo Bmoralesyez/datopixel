@@ -7,7 +7,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Agujero negro primordial dentro de estrellas - 29-11-2026 | programado | programado | programado | programado | 04/12/2026 16:00 |
 | Anillos de Saturno - 15-11-2026 | programado | programado | programado | programado | 26/11/2026 14:00 |
 | Apolo 13 filtro CO2 - 22-11-2026 | incompleto | pendiente | pendiente | pendiente | 28/11/2026 18:00 |
-| Apolo 13 parte 2 navegar con la sombra de la Tierra - 03-12-2026 | programado | programado | programado | programado | 07/12/2026 14:00 |
+| Apolo 13 parte 2 navegar con la sombra de la Tierra - 03-12-2026 | programado | programado | programado | programado | 08/12/2026 18:00 |
 | SUBIDO - Arcoiris - 13-11-2026 | publicado en las 3 | publicado | publicado | publicado | 14/11/2026 18:03 |
 | Atari cartuchos enterrados - 24-11-2026 | incompleto | pendiente | pendiente | pendiente | 30/11/2026 14:00 |
 | Balon sin giro zigzag - 15-11-2026 | programado | programado | programado | programado | 23/11/2026 14:00 |
@@ -48,6 +48,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Pelotas de golf hoyuelos - 13-11-2026 | programado | programado | programado | programado | 22/11/2026 14:00 |
 | Peloton ciclista estela - 25-11-2026 | incompleto | programado | pendiente | pendiente | 02/12/2026 14:00 |
 | SUBIDO - Pendulo de Foucault - 13-11-2026 | publicado en las 3 | publicado | publicado | publicado | 21/11/2026 14:00 |
+| Phelps gana por una centesima Pekin 2008 - 04-12-2026 | programado | programado | programado | programado | 07/12/2026 14:00 |
 | Pong primera maquina monedas - 26-11-2026 | incompleto | programado | pendiente | pendiente | 04/12/2026 18:00 |
 | Positron antimateria atrapado meses - 29-11-2026 | programado | programado | programado | programado | 03/12/2026 16:00 |
 | SUBIDO - Puente Tacoma Narrows - 11-11-2026 | publicado en las 3 | publicado | publicado | publicado | 12/11/2026 18:04 |
