@@ -1,4 +1,4 @@
-# DatoPixel: análisis de métricas y camino a la monetización (actualizado el 28/11/2026)
+# DatoPixel: análisis de métricas y camino a la monetización (actualizado el 4/12/2026)
 
 Objetivo del canal (dicho por el usuario): llegar a monetizar con el tiempo. Este documento resume el análisis de métricas (Metricool y capturas de YouTube Studio), las reglas que debe aplicar el desarrollo de los videos y, desde el 21/11, **cómo se suben los videos con el sistema nuevo (sección 7)**. Versiones anteriores: 10/11, 13/11 y 14/11.
 
@@ -127,7 +127,7 @@ Lo que sí afecta es la retención y el alcance:
 ## 4. Reglas para el desarrollo de los videos
 
 1. **Prioridad**: pensar primero en YouTube Shorts (feed y retención) y después en Instagram y TikTok.
-2. **Temas** (ajustado el 21/11, ver sección 6.6): priorizar la **física del deporte y los vehículos de alto rendimiento** (≈1 de cada 3 videos), mantener historia o videojuegos con una historia detrás (convierten suscriptores) y astronomía, y reducir los fenómenos físicos genéricos y los temas muy técnicos sin protagonista. Abrir con un caso concreto, una persona o un objeto reconocible. No repetir el enfoque de Hielo, que fue el más débil en las tres redes.
+2. **Temas** (ajustado el 4/12, ver sección 12): **la física del deporte es el tema más fuerte en YouTube por amplio margen (7 de 8 videos sobre 660 vistas; el resto del canal promedia ≈235). Subir al menos a 1 de cada 2 videos**, repartidos entre las 14:00 y las 18:00, con el gancho en un caso concreto, una persona o una anécdota (esquí en V, pelotón, Fosbury, golf, tenis, balones). Historia, ingeniería y astronomía: máximo 3 por semana en total, y solo con un protagonista o una paradoja clara; las excepciones fuertes (Luna se aleja 915, Eratóstenes 474) tuvieron un gancho con un objeto o persona concreta. **Partes 2 solo de videos con ≥500 vistas en YouTube** (ver 12.4). No repetir el enfoque de Hielo ni de Moneda.
 2b. **Duración**: estándar de ≈65 s, con holgura de 45 s a 1:30 si el tema lo necesita.
 2c. **Frecuencia**: 2 videos al día, a las 14:00 y a las 18:00.
 3. **Gancho (primeros 3 s)**: abrir con la imagen o la pregunta más llamativa. Comparar la apertura de los mejores (Básquetbol, F1, Roberto Carlos, Luna, Jabón) con los peores (Viento, Atardecer, Hielo, Avión) y escribir una fórmula. Meta en Instagram: más del 65% pasa los 3 s y un tiempo medio visto sobre 13 s. Meta en YouTube: subir el 62,2% que se queda a mirar.
@@ -313,7 +313,7 @@ Zapier y Zernio leen el video y la portada desde la URL pública del repo (rama 
 
 ### 7.7 Riesgos y pendientes del sistema
 
-- **Zapier**: el usuario está en una prueba gratis de Pro que **termina el 4/12/2026** (28 de 1.000 tareas usadas al 21/11; cada llamada gasta 2). Después hay que verificar qué permite el plan gratuito (las subidas a YouTube seguirían necesitando tareas: ≈2 por video, 180 al mes con 3 videos diarios) o cambiar de método. Alternativa de respaldo ya construida: `scripts/youtube_scheduler.py` más GitHub Actions, que requiere un proyecto de Google Cloud; **el usuario no quiere usar Google Cloud**, por lo que solo usarla si él lo autoriza.
+- **Zapier (actualizado el 4/12)**: la prueba Pro termina el 4/12/2026. Según la página de precios de Zapier (consultada el 4/12), el plan gratis incluye 100 tareas al mes y las llamadas de herramientas MCP gastan 0 tareas hasta el 5/1/2027 y 1 tarea cada una después (lo que se observó antes, 2 por llamada, era durante la prueba; confirmar). Con 2 videos al día son ≈60 subidas al mes y quedan ≈40 llamadas para reprogramar o leer métricas: **desde el 5/1 evitar leer métricas de YouTube por Zapier más de lo necesario (una lectura semanal con todos los IDs en una sola llamada) y no volver a subir un video por un error de texto (corregir con un solo PUT).** Si el plan gratis falla tras el fin de la prueba, el usuario decide entre plan Professional (≈20 USD/mes anual, 750 tareas), subir a mano o el respaldo con Google Cloud (que no quiere). Alternativa de respaldo ya construida: `scripts/youtube_scheduler.py` más GitHub Actions, que requiere Google Cloud; solo usarla si el usuario lo autoriza.
 - **Zernio**: plan gratis (2 primeras cuentas conectadas, posts ilimitados, programación). Revisar si cambia el plan.
 - **Windsor.ai**: solo se usa para el primer comentario de Instagram. Publica al momento (no programa).
 - **Sin primer comentario** en YouTube y TikTok.
@@ -360,7 +360,7 @@ Revisar el 5/12: vistas de los videos del 28/11 al 4/12 (incluyendo Olbers, Gran
 ## 10. Horario ajustado y prueba de actualidad (decidido el 29/11)
 
 **Horario (según la revisión del 28/11):**
-- **14:00 es la franja preferida para los videos más fuertes** (no se reemplazan videos ya programados): actualidad, deporte y partes 2. En YouTube las 14:00 rinden más (≈570 frente a ≈344), aunque con confusión de tema.
+- **[Corregido el 4/12, ver 12.2]** Se pensaba que 14:00 es la franja preferida para los videos más fuertes. Con los datos del 4/12, la diferencia de la franja viene del tema (en 14:00 salieron 6 de los 8 deportes), no de la hora: sin contar deportes, 18:00 rinde igual o más. Se mantienen 14:00 y 18:00 y el deporte se reparte entre ambas. En YouTube las 14:00 rinden más (≈570 frente a ≈344), aunque con confusión de tema.
 - **18:00 lleva historia, ingeniería y videojuegos**, que son los que convierten suscriptores pero no dan más vistas.
 - No se programa nada a las 10:00; se mantienen 2 videos diarios.
 - **Decisión del usuario (29/11): no se reemplazan videos programados.** Los videos de actualidad se agregan como **tercer video extra** del día, en una hora libre (p. ej. 16:00, sin coincidir con otro), hasta que el calendario normal tenga hueco; así no se desplaza nada. (Reprogramar en YouTube es posible con el PUT de `status.publishAt` y en Zernio con `posts_update`; ver el registro.)
@@ -379,6 +379,72 @@ Revisar el 5/12: vistas de los videos del 28/11 al 4/12 (incluyendo Olbers, Gran
 - Cuarto video de la prueba: **agujero negro primordial dentro de estrellas** (MIT, 19/11/2026), sale el **4/12 a las 16:00** como tercer extra (YouTube 0veU5dfqqRM). Con él ya hay 4 videos de actualidad (Voyager 1/12, gravedad 2/12, positrón 3/12, agujero negro 4/12); evaluar el 8/12.
 - Quinto video de la prueba: **relatividad y el color del oro / triple enlace del bismuto** (Universidad Brown, Science, nota del 21/11/2026), sale el **5/12 a las 16:00** como tercer extra (YouTube aP63UL4b0Ws). Además, el cupo normal del 5/12 14:00 lo ocupa el **traje LZR Racer** (YouTube IMKEgKrdewo). Evaluación de actualidad: 8/12.
 
-## 11. Próxima revisión
+## 11. Revisión de la prueba de actualidad (pendiente 8/12)
 
-Revisar el 5/12 (ver la sección 9) y añadir: rendimiento de Voyager 1 (sale el 1/12) frente a astronomía y partes 2.
+Con 3 de 5 videos ya medidos (ver 12.3), la evaluación formal sigue el 8/12, cuando estén los 5.
+
+## 12. Revisión del 4/12 (videos del 21/11 al 3/12; con 12 horas a 13 días de vida)
+
+**Fuentes**: API de YouTube (Zapier), Zernio (TikTok) y Windsor.ai (Instagram, 28/11 al 3/12). Muestras pequeñas: diferencias menores a 30% son ruido; los videos del 3/12 tienen menos de 12 horas.
+
+**Estado del canal al 4/12**: YouTube 59 suscriptores (eran 29 el 14/11), 46.596 vistas totales y 53 videos; TikTok 15 seguidores (7 el 16/11); Instagram 5 (4 el 16/11). Los requisitos de monetización (sección 2) siguen lejos: faltan ≈440 suscriptores para el Nivel 1 y, sobre todo, ≈3 millones de vistas de Shorts en 90 días.
+
+### 12.1 YouTube: vistas por video (4/12 01:30)
+
+| Tema | Videos (vistas) | Promedio | Mediana |
+|---|---|---|---|
+| **Deporte** (8) | Golf 670, balón sin giro 744, tenis 870, básquetbol efecto 941, Fosbury 939, frenada F1 **104**, esquí en V 762, pelotón 892 | **740** | **816** |
+| Actualidad (3) | Voyager 82, gravedad por un muro 509, positrón 402 | 331 | 402 |
+| Astronomía (5) | Estrella fugaz 319, Saturno 53, Luna se aleja 915, Pale Blue Dot 59, Olbers 174 | 304 | 174 |
+| Física varia (3) | Bumerán 118, Moneda 11, Microondas parte 2 665 | 265 | 118 |
+| Historia / ingeniería (6) | Eclipse 181, Apolo 13 filtro 47, Eratóstenes 474, Semmelweis 73, Gran Hedor 37, Moai 281 (solo 5 h) | 182 | 127 |
+| Videojuegos (2) | Space Invaders 163, Atari 19 | 91 | 91 |
+
+Sin deportes, el promedio es 235 y la mediana 163. **Las distribuciones son bimodales**: o pasan de 400 vistas o se quedan bajo 200, y no hay casi puntos intermedios. Las excepciones fuera del deporte (Luna se aleja 915, Microondas parte 2 665, gravedad 509, Eratóstenes 474, positrón 402) tienen un gancho con un objeto concreto o una paradoja.
+
+### 12.2 Horario
+
+| Franja | Videos | Promedio | Mediana | Promedio sin deportes |
+|---|---|---|---|---|
+| 14:00 | 12 | 433 | 396 | ≈163 (6 videos) |
+| 18:00 | 12 (sin Moai) | ≈350 | ≈172 | ≈250 (10 videos) |
+| 16:00 (actualidad) | 3 | 331 | 402 | 331 |
+
+El 14:00 parece mejor, pero en esa franja salieron 6 de los 8 deportes. **Sin deportes, el 18:00 rinde igual o más.** Conclusión: la hora no explica las diferencias; el tema sí. Se mantienen 14:00 y 18:00 y se reparte el deporte en ambas.
+
+### 12.3 Prueba de actualidad (3 de 5 medidos)
+
+- YouTube: Voyager 82 (es parte 2 de Pale Blue Dot, que hizo 59), gravedad 509 y positrón 402. Promedio 331 y mediana 402, sobre el promedio sin deportes (235) y el 16:00 no tiene otra comparación. **Los dos de física de laboratorio (gravedad, positrón) funcionan; el de astronomía no.**
+- Instagram: Voyager 312 vistas (el segundo mejor de la semana), gravedad 108 y positrón 116 (normal, ≈120).
+- TikTok: plano (Voyager 227, gravedad 437, positrón 204).
+- Faltan agujero negro (4/12 16:00) y relatividad del oro (5/12 16:00). **Evaluar el 8/12 con los 5.** Mientras tanto, seguir con la prueba solo si las noticias son de física, y no repetir astronomía de actualidad si no tiene un caso concreto.
+
+### 12.4 Partes 2
+
+- Microondas parte 2: 665 vistas (el original hizo 980). **Funciona** porque el original fue fuerte.
+- Voyager 1 (parte 2 de Pale Blue Dot, 59): 82. No funciona si el original fue flojo.
+- **Regla nueva: parte 2 solo de videos con ≥500 vistas en YouTube.** Elegibles hoy: golf, balón sin giro, tenis, básquetbol efecto, Fosbury, Luna se aleja, esquí en V, pelotón, microondas, Eratóstenes, gravedad, positrón.
+- **Alerta sobre el calendario**: Apolo 13 parte 2 (7/12 14:00) es parte 2 de «filtro de CO2», que solo hizo 47 vistas en YouTube, y se programó en el cupo más fuerte por la regla anterior. Se deja programado porque ya está subido; si el usuario prefiere, se puede mover al 18:00 de otro día y poner un deporte en el 14:00 (reprogramación por `PUT status.publishAt` y `posts_update`).
+
+### 12.5 Instagram y TikTok
+
+- **Instagram** (reels del 28/11 al 3/12): esquí en V 891 vistas (32 me gusta, 31% se salta los primeros 3 s, 21 s de tiempo medio visto), Eratóstenes 320 (30,5% se salta), Voyager 312 (52% se salta); los demás ≈95 a 160. Los dos mejores por retención (≈69% pasa los 3 s) tuvieron un gancho con una persona y una contradicción o un objeto simple («Se rieron de él por saltar con los esquís en V», «con un palo y una sombra»). Los más débiles: Gran Hedor 26 y Moai 27 (solo ≈4 y 12 horas). Compartidos: 0 en los 15 reels.
+- **TikTok**: sigue plano (≈400 a 460 la mayoría; pelotón 99, Moai 65 recién publicado, Voyager 227). El pelotón, que en YouTube hizo 892, aquí fue el más bajo de los publicados hace más de un día: el algoritmo de TikTok no premia lo mismo. Compartidos: 0 en los 15 videos. Seguidores: de 7 (16/11) a 15 (3/12).
+- Con estos números, **YouTube es la única red donde el tema mueve las vistas**; en Instagram y TikTok el reparto es casi uniforme salvo picos aislados.
+
+### 12.6 Autocrítica del calendario de esta semana
+
+- Los 15 videos del 28/11 al 3/12 incluyeron solo 3 deportes (20%), por debajo del objetivo de 1 de cada 3. Los 14:00 del 30/11, 1/12 y 3/12 fueron Atari, Semmelweis y Gran Hedor (historia y videojuegos), contra la regla de reservar el 14:00 a lo más fuerte. Resultado de esos tres: 19, 73 y 37 vistas.
+- Los videos ya programados hasta el 7/12 son mayormente historia e ingeniería (Apolo 15, concreto romano, Apolo 13 parte 2, Pisa), con dos deportes (traje LZR, Bob Beamon). Se compensa a partir del 8/12.
+- **Calendario nuevo**: del 8/12 en adelante, al menos 1 deporte por día (alternando 14:00 y 18:00); historia o ingeniería solo en el otro cupo y con gancho de objeto o persona; partes 2 solo de la lista del 12.4.
+- Ideas de deporte pendientes (no repetir las ya usadas): béisbol (curva y efecto Magnus), voleibol (saque flotante), natación (viraje y delfín), atletismo (jabalina, 100 m con ayuda del viento), tenis (saque), boxeo, gimnasia (giros), surf (olas), patinaje de velocidad, curling.
+- **Anomalías**: Moneda (11) y Saturno (53) siguen sin explicación. El video del tren (12/11) sigue pendiente de revisar en YouTube Studio por el usuario.
+
+### 12.7 Servicios
+
+- Zapier: ver 7.7 (límite del plan gratis tras el 4/12). **Probar una llamada después de que termine la prueba, antes de subir el siguiente video.**
+- Comentarios de Instagram: el primer comentario de varios reels recientes sigue pendiente (reels públicos desde el 27/11).
+
+## 13. Próxima revisión
+
+Revisar el 8/12: (1) los 5 videos de actualidad (con agujero negro y relatividad); (2) los deportes del 5 al 7/12 (LZR, Bob Beamon) frente al promedio del 12.1; (3) Moai y Gran Hedor con 5 días de vida; (4) si el nuevo calendario con deporte diario sube el promedio de YouTube por encima de ≈400; (5) el estado de Zapier tras el fin de la prueba.
