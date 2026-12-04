@@ -1,0 +1,175 @@
+{
+ "titulo": "DatoPixel · ¿Por qué cambiaron la jabalina? (Deporte e historia)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Jabalina: Uwe Hohn lanzó 104,80 m en 1984 (primer lanzamiento sobre 100 m) y en 1986 se cambió el diseño del implemento"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Nadie había lanzado la jabalina más allá de cien metros… hasta que Uwe Hohn lo hizo. Y después cambiaron la jabalina.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien practique atletismo. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "El récord",
+   "Visual": "Lanzador low-poly azul lanza la jabalina por encima de un marcador luminoso; sensación de distancia nunca vista.",
+   "Cámara": "Cámara fija lateral.",
+   "Eventos sincronizados": "Jabalina pasa el marcador hacia el 5.º segundo.",
+   "Sonido": "Ambiente de estadio suave, viento."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Hohn y los cien metros",
+   "Visual": "La jabalina queda clavada más allá del marcador brillante.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Marcador se enciende al aterrizar.",
+   "Sonido": "Pings suaves."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Caídas planas",
+   "Visual": "Una jabalina cae plana; dos jueces con banderas roja y blanca discuten si vale.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Banderas se levantan alternadas.",
+   "Sonido": "Campanilla suave."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Centro de gravedad",
+   "Visual": "Escena nocturna: una bola dorada (centro de gravedad) se desliza 3 cm hacia la punta sobre la jabalina con regla.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Desplazamiento de la bola dorada.",
+   "Sonido": "Tono ascendente suave."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Vuela menos",
+   "Visual": "Dos trayectorias: la jabalina antigua (gris) llega más lejos que la nueva (dorada).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Trazos aparecen en secuencia.",
+   "Sonido": "Whoosh suaves."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Récords reiniciados",
+   "Visual": "El marcador se desliza hasta la marca de Zelezny; jabalina dorada sobre una figura.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Marcador se detiene en 98,48 m.",
+   "Sonido": "Campanilla final."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Nadie había lanzado la jabalina más allá de cien metros… hasta que Uwe Hohn lo hizo. Y después cambiaron la jabalina.",
+   "7.03 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "En mil novecientos ochenta y cuatro, Hohn lanzó ciento cuatro metros con ochenta. Fue el primer hombre en pasar los cien metros.",
+   "7.81 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Pero las jabalinas empezaban a caer planas, sin clavarse. Eso causaba discusiones: ¿el lanzamiento era válido o no?",
+   "7.53 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "En mil novecientos ochenta y seis se cambió el diseño: el centro de gravedad se movió tres centímetros hacia adelante.",
+   "7.46 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Con ese cambio la jabalina vuela menos. En una prueba de aquel año, la antigua llegó entre seis y ocho por ciento más lejos.",
+   "7.98 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Los récords se reiniciaron. Con la jabalina nueva, la mejor marca es de noventa y ocho metros con cuarenta y ocho, de Jan Zelezny.",
+   "8.17 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien practique atletismo. Sigue a DatoPixel.",
+   "4.26 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "¿Por qué cambiaron la jabalina? 🎯🤔",
+   "Descripción": "Uwe Hohn lanzó 104,80 m en 1984 y dos años después cambiaron la jabalina 👇 Mándaselo a quien practique atletismo. Sígueme para más.",
+   "Hashtags": "#jabalina #atletismo #deportes #historiadeldeporte #datopixel",
+   "Primer comentario": "¿Qué récord deportivo quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "¿Por qué cambiaron la jabalina? Uwe Hohn y los 104 metros #Shorts",
+   "Descripción": "En 1984 el alemán Uwe Hohn lanzó la jabalina 104,80 m, el primer lanzamiento por encima de los cien metros. Las jabalinas empezaban a caer planas, sin clavarse, y eso causaba discusiones sobre si el lanzamiento era válido. En 1986 se cambió el diseño: el centro de gravedad se movió tres centímetros hacia adelante. En una prueba de 1986 la jabalina antigua llegó entre 6 y 8 % más lejos. Los récords se reiniciaron; la mejor marca con la jabalina actual es 98,48 m, de Jan Železný. Mándaselo a quien practique atletismo y sigue a DatoPixel. Activa las notificaciones.\\n\\n#Shorts #jabalina #atletismo #deportes #datopixel",
+   "Tags de YouTube": "jabalina, Uwe Hohn, 104,80 metros, Jan Železný, atletismo, récord, centro de gravedad, historia del deporte, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué récord deportivo quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Por qué cambiaron la jabalina? 🎯",
+   "Descripción": "Uwe Hohn lanzó 104,80 m en 1984 y dos años después cambiaron la jabalina. Mándaselo a quien practique atletismo. 🏅\\n\\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#jabalina #atletismo #deportes #datopixel #historiadeldeporte",
+   "Primer comentario": "¿Qué récord deportivo quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Por qué cambiaron la jabalina? y ¿Cuál vuela más lejos?) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "⚠ VERIFICACIÓN DÉBIL: casi todo proviene de una sola fuente (World Athletics, historia de las especificaciones del implemento). El intento de contrastar con Sports Illustrated Vault no pudo completarse (límite de uso).",
+  "Hecho: Uwe Hohn lanzó 104,80 m en junio de 1984, primer lanzamiento sobre 100 m. ✔ World Athletics (lugar y fecha exacta no verificados; el video dice solo «mil novecientos ochenta y cuatro»).",
+  "Hecho: el cambio se debió a caídas planas y discusiones de validez, no a la distancia del récord. ✔ World Athletics (causa según una sola fuente).",
+  "Hecho: en 1986 se movió el centro de gravedad 3 cm hacia adelante. ✔ World Athletics.",
+  "Hecho: prueba de 1986 (Nordic Sport): la jabalina antigua llegó 5,9 % (cañón) / 8,1 % (atletas) más lejos; el video dice «entre seis y ocho por ciento» (redondeo). ✔ World Athletics.",
+  "Hecho: los récords se reiniciaron; mejor marca actual 98,48 m, Jan Železný (1996); antes Petranoff 99,72 m (1983). ✔ World Athletics; «mejor marca actual» no se revisó contra fecha de hoy."
+ ],
+ "fuentes": "Fuentes: World Athletics, historia de las especificaciones del implemento de jabalina (única fuente consultada).",
+ "voz_continuo": "Nadie había lanzado la jabalina más allá de cien metros… hasta que Uwe Hohn lo hizo. Y después cambiaron la jabalina. En mil novecientos ochenta y cuatro, Hohn lanzó ciento cuatro metros con ochenta. Fue el primer hombre en pasar los cien metros. Pero las jabalinas empezaban a caer planas, sin clavarse. Eso causaba discusiones: ¿el lanzamiento era válido o no? En mil novecientos ochenta y seis se cambió el diseño: el centro de gravedad se movió tres centímetros hacia adelante. Con ese cambio la jabalina vuela menos. En una prueba de aquel año, la antigua llegó entre seis y ocho por ciento más lejos. Los récords se reiniciaron. Con la jabalina nueva, la mejor marca es de noventa y ocho metros con cuarenta y ocho, de Jan Zelezny. Mándaselo a quien practique atletismo. Sigue a DatoPixel."
+}
