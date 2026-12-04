@@ -1,0 +1,177 @@
+{
+ "titulo": "DatoPixel · ¿Por qué se curva la piedra de curling? (Deporte y física)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Curling: por qué la piedra se curva (aún sin explicación definitiva) y por qué se barre el hielo"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«La piedra de curling gira en sentido de las agujas del reloj y se curva hacia la derecha. Los científicos todavía no saben bien por qué.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien vea curling. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "La curva",
+   "Visual": "Vista cenital de la pista; una piedra gira en sentido horario y se curva a la derecha dejando una estela dorada hacia la casa.",
+   "Cámara": "Cámara fija cenital.",
+   "Eventos sincronizados": "Curva progresiva hacia la derecha.",
+   "Sonido": "Ambiente de hielo, deslizamiento suave."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Idea antigua",
+   "Visual": "Dos piedras: una fantasma roja se curva al lado contrario y se desvanece; la real se curva a la derecha.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Fantasma se desvanece hacia el segundo 8.",
+   "Sonido": "Pings suaves."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Rayas del hielo",
+   "Visual": "El borde delantero deja rayitas en el hielo; una bola dorada en el borde trasero las sigue y se desvía.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Rayas aparecen tras el borde delantero.",
+   "Sonido": "Tono suave."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Varios modelos",
+   "Visual": "Tres piedras (azul, verde, violeta) siguen curvas distintas con estelas de colores; ninguna destaca.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Las tres avanzan en paralelo.",
+   "Sonido": "Pings sucesivos."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Hielo con bultos",
+   "Visual": "Vista lateral: gotitas congeladas (bultos) en el hielo; la piedra, con centro rebajado, apoya solo en las puntas, que brillan.",
+   "Cámara": "Cámara fija lateral.",
+   "Eventos sincronizados": "Piedra baja hasta tocar a los 3 s.",
+   "Sonido": "Clic suave al contacto."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Barrer",
+   "Visual": "Dos barredores corren delante de la piedra frotando con escobas; el hielo se calienta (halo naranja). Una piedra gris fantasma se detiene antes.",
+   "Cámara": "Cámara fija cenital.",
+   "Eventos sincronizados": "La piedra real llega a la casa.",
+   "Sonido": "Roce suave de escobas."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "La piedra de curling gira en sentido de las agujas del reloj y se curva hacia la derecha. Los científicos todavía no saben bien por qué.",
+   "8.43 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Se pensó que la fricción era distinta en cada lado de la piedra. Pero esa idea predice una curva hacia el lado contrario.",
+   "7.62 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Otra teoría, de un equipo de Uppsala, dice que el borde delantero deja rayas en el hielo que guían al borde trasero.",
+   "6.98 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Un estudio japonés de dos mil veinte comparó varios modelos, y ninguno ganó con claridad. La piedra apenas da un par de vueltas.",
+   "8.51 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "El hielo tampoco es liso: se rocía con gotitas de agua que forman pequeños bultos, y la piedra solo toca las puntas.",
+   "7.41 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Por eso se barre delante de ella: las escobas calientan el hielo, reducen la fricción, y la piedra llega más lejos y más recta.",
+   "7.66 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien vea curling. Sigue a DatoPixel.",
+   "3.84 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "¿Por qué se curva la piedra de curling? 🥌🤔",
+   "Descripción": "Gira en sentido horario, se curva a la derecha… y los científicos aún no saben bien por qué 👇 Mándaselo a quien vea curling. Sígueme para más.",
+   "Hashtags": "#curling #fisica #deportes #juegosolimpicos #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "¿Por qué se curva la piedra de curling? La ciencia aún lo discute #Shorts",
+   "Descripción": "Una piedra de curling que gira en sentido horario se curva hacia la derecha, y los científicos todavía no saben bien por qué: la idea clásica de la fricción desigual predice la curva contraria, un equipo de Uppsala propone que el borde delantero deja rayas que guían al trasero, y un estudio japonés de 2020 comparó varios modelos sin un ganador claro. El hielo se rocía con gotitas que forman pequeños bultos, y por eso se barre delante de la piedra: las escobas calientan el hielo y reducen la fricción, de modo que llega más lejos y más recta. Mándaselo a quien vea curling y sigue a DatoPixel. Activa las notificaciones.\\n\\n#Shorts #curling #fisica #deportes #datopixel",
+   "Tags de YouTube": "curling, piedra de curling, física del curling, por qué barren en curling, fricción, hielo, Juegos Olímpicos de Invierno, deportes, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Por qué se curva la piedra? 🥌",
+   "Descripción": "La piedra gira en sentido horario y se curva a la derecha… y la ciencia aún discute por qué. Mándaselo a quien vea curling. 🧹\\n\\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#curling #fisica #deportes #datopixel #juegosolimpicos",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Por qué se curva la piedra? y ¿Por qué barren el hielo?) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "⚠ VERIFICACIÓN DÉBIL: sustento principal en una nota divulgativa de UNSW (2022) y una explicación de McGill; no se leyeron los artículos científicos originales (Uppsala, estudio japonés de 2020).",
+  "Hecho: los científicos no están seguros de qué produce la curva; el estudio japonés de 2020 no encontró un modelo ganador entre pivote-deslizamiento, evaporación-abrasión y «quitanieves». ✔ UNSW. El video dice «comparó varios modelos».",
+  "Hecho: una piedra que gira en sentido horario se desvía a la derecha. ✔ UNSW; McGill.",
+  "Hecho: la teoría de fricción asimétrica predice la dirección equivocada. ✔ UNSW (según el resumen leído; no se verificó contra la fuente primaria).",
+  "Hecho: equipo de Uppsala: el borde delantero deja rayas que guían al borde trasero. ✔ UNSW. Se presenta como teoría, no como hecho.",
+  "Hecho: giran muy lento, solo un par de vueltas. ✔ UNSW.",
+  "Hecho: el hielo se rocía con gotitas que forman bultos y la piedra toca solo las puntas. ✔ UNSW; McGill.",
+  "Hecho: las escobas calientan el hielo y reducen la fricción; la piedra llega más lejos y más recta. ✔ UNSW. McGill explica el mecanismo como película de agua por fricción y dice que barrer reduce la curva (coherente con «más recta»). No se encontró cifra de cuánto más lejos; el video no la da."
+ ],
+ "fuentes": "Fuentes: UNSW, «The slippery science of Olympic curling: we still don't know how it works» (https://www.unsw.edu.au/newsroom/news/2022/02/the-slippery-science-of-olympic-curling--we-still-dont-know-how-); McGill Office for Science and Society, «Why do curlers sweep?» (https://www.mcgill.ca/oss/article/technology-you-asked/why-do-curlers-sweep).",
+ "voz_continuo": "La piedra de curling gira en sentido de las agujas del reloj y se curva hacia la derecha. Los científicos todavía no saben bien por qué. Se pensó que la fricción era distinta en cada lado de la piedra. Pero esa idea predice una curva hacia el lado contrario. Otra teoría, de un equipo de Uppsala, dice que el borde delantero deja rayas en el hielo que guían al borde trasero. Un estudio japonés de dos mil veinte comparó varios modelos, y ninguno ganó con claridad. La piedra apenas da un par de vueltas. El hielo tampoco es liso: se rocía con gotitas de agua que forman pequeños bultos, y la piedra solo toca las puntas. Por eso se barre delante de ella: las escobas calientan el hielo, reducen la fricción, y la piedra llega más lejos y más recta. Mándaselo a quien vea curling. Sigue a DatoPixel."
+}
