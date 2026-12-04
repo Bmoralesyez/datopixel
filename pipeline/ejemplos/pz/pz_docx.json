@@ -1,0 +1,177 @@
+{
+ "titulo": "DatoPixel · ¿Cómo se salvó la Torre de Pisa? (Ingeniería e historia)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Estabilización de la Torre de Pisa (1990–2001): contrapesos de plomo y extracción de tierra bajo el lado norte"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre), dentro del rango recomendado de 60 a 75 s."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«La Torre de Pisa estuvo a punto de caerse en mil novecientos noventa, y la salvaron sacando tierra de debajo.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien arregla cosas imposibles. Sigue a DatoPixel.» (llamado a compartir con una persona concreta)"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Ejemplo: la torre inclinada",
+   "Visual": "Torre low-poly de ocho pisos inclinada sobre pasto y tierra, cielo de tarde.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Sin eventos; plano de apertura.",
+   "Sonido": "Ambiente suave."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Arcillas blandas",
+   "Visual": "Corte del terreno: pasto, arcilla blanda y tierra; la torre se inclina un poco más y se hunde levemente.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Hundimiento entre 0 y 6 s.",
+   "Sonido": "Pings suaves."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Contrapeso de plomo",
+   "Visual": "Lingotes grises se apilan al lado izquierdo (norte, lado alto) de la torre: primero un grupo, luego otro.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Primer grupo 0,5–5 s; segundo 6–9 s.",
+   "Sonido": "Golpes sordos suaves."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Extracción por tubos",
+   "Visual": "Corte del subsuelo: tubos inclinados bajo los cimientos y bolitas de tierra que salen hacia la izquierda.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Flujo continuo de tierra.",
+   "Sonido": "Arrastre suave."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "La torre gira hacia atrás",
+   "Visual": "La torre reduce su inclinación mientras sale tierra del lado norte.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Giro entre 1 y 9 s.",
+   "Sonido": "Campanillas ascendentes."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Antes y después",
+   "Visual": "Dos torres lado a lado: la gris (antes) inclinada; la clara (después) algo más derecha, con una línea de puntos verdes.",
+   "Cámara": "Cámara frontal fija.",
+   "Eventos sincronizados": "Cambio entre 0 y 4 s; puntos verdes 4–6 s.",
+   "Sonido": "Cierre tonal."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Isotipo DatoPixel low-poly con ondas y fundido.",
+   "Cámara": "Cámara frontal.",
+   "Eventos sincronizados": "Logo a 1,5 s.",
+   "Sonido": "Arpegio de campanillas."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "La Torre de Pisa estuvo a punto de caerse en mil novecientos noventa, y la salvaron sacando tierra de debajo.",
+   "6.60 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Se inclina porque está sobre arcillas blandas. En mil novecientos noventa la cerraron: sus cimientos estaban a punto de volverse inestables.",
+   "9.21 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Primero le pusieron lingotes de plomo en el lado norte, el lado alto: hasta novecientas toneladas de contrapeso.",
+   "6.75 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Después, por tubos inclinados, fueron sacando tierra de debajo de los cimientos del lado norte.",
+   "5.84 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Al quitar tierra, ese lado fue bajando poco a poco y la torre giró hacia atrás. Sacar tierra del sur, en cambio, podía hacerla caer.",
+   "8.24 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "En dos mil uno la torre había recuperado medio grado: unos cuarenta y cuatro centímetros en su séptimo piso. Y sigue inclinada.",
+   "8.78 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien arregla cosas imposibles. Sigue a DatoPixel.",
+   "4.61 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05; plano 7 a 1,07).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "¿Cómo se salvó la Torre de Pisa? Sacando tierra 🇮🇹",
+   "Descripción": "En 1990 la cerraron porque sus cimientos estaban a punto de volverse inestables. La salvaron con plomo y sacando tierra de debajo 👇 Mándaselo a quien arregla cosas imposibles. Sígueme para más.",
+   "Hashtags": "#torredepisa #italia #ingenieria #historia #datopixel",
+   "Primer comentario": "¿Qué construcción famosa quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "¿Cómo se salvó la Torre de Pisa? Sacando tierra #Shorts",
+   "Descripción": "La Torre de Pisa se inclina porque está sobre suelos débiles y compresibles. En 1990 la cerraron porque sus cimientos estaban a punto de volverse inestables. Para salvarla primero le pusieron contrapesos de plomo en el lado norte (hasta 900 toneladas en 1995) y luego extrajeron tierra por debajo de ese lado, de modo que la torre giró hacia atrás. En septiembre de 2001 se había reducido su inclinación en unos 0,5 grados, unos 44 cm en el séptimo piso. Mándaselo a quien arregla cosas imposibles y sigue a DatoPixel.",
+   "Hashtags": "#Shorts #torredepisa #italia #ingenieria #historia #datopixel",
+   "Tags de YouTube": "Torre de Pisa, ingeniería, cimientos, contrapeso de plomo, extracción de tierra, Italia, historia, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué construcción famosa quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Cómo se salvó la Torre de Pisa? 🇮🇹",
+   "Descripción": "La cerraron en 1990 porque estaba a punto de caer. La salvaron con plomo y sacando tierra de debajo de sus cimientos. Mándaselo a quien arregla cosas imposibles. 🏗️\n\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#torredepisa #italia #ingenieria #datopixel #historia",
+   "Primer comentario": "¿Qué construcción famosa quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución ya integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Cómo se salvó la Torre de Pisa? y ¿Sacar tierra salvó a Pisa?) en 1080x1920. Llamado a activar notificaciones solo en YouTube; en TikTok e Instagram, texto corto y llamado a compartir/seguir.",
+  "Responde los primeros comentarios en la primera hora para empujar el alcance."
+ ],
+ "verificacion": [
+  "Hecho: la torre está sobre «suelos débiles y muy compresibles» (arcillas blandas); su inclinación creció hasta un estado de inestabilidad. ✔ Ingenia, «The stabilisation of the Leaning Tower of Pisa».",
+  "Hecho: la torre se cerró en 1990 porque «sus cimientos estaban a punto de volverse inestables». ✔ Ingenia.",
+  "Hecho: se colocaron contrapesos de plomo en el lado norte en 1993 (600 toneladas) y en septiembre de 1995 la carga subió a 900 toneladas. ✔ Ingenia. ⚠ NOVA/PBS no da masas, solo el periodo (mayo de 1993 a enero de 1994).",
+  "Hecho: se extrajo tierra por tubos bajo el lado norte de los cimientos, de modo que el lado alto bajó y la torre giró hacia atrás; la extracción debía hacerse solo al norte de una línea crítica, porque hacerlo al sur podía provocar el colapso. ✔ Ingenia. ✔ NOVA/PBS (taladro inclinado y cavidades que se cierran, febrero de 1999).",
+  "Hecho: en septiembre de 2001 la reducción total era de 1830 segundos de arco (≈0,5°), es decir, 440 mm de movimiento al norte del séptimo piso. ✔ Ingenia.",
+  "Afirmación de cámara: «y sigue inclinada» se apoya en que la meta era reducir medio grado, no enderezarla del todo (Ingenia).",
+  "Débil: Ingenia no confirma que la torre haya reabierto al público (solo que se esperaba otoño de 2001); el video no lo afirma. No se verificó la inclinación actual ni se contrastó con el artículo original del comité (Burland et al.). El video no cita la inclinación en grados antes de la intervención."
+ ],
+ "fuentes": "Fuentes: Ingenia, «The stabilisation of the Leaning Tower of Pisa» (https://ingenia.org.uk/articles/the-stabilisation-of-the-leaning-tower-of-pisa/); NOVA/PBS, «Leaning Tower of Pisa: interventions» (https://www.pbs.org/wgbh/nova/pisa/interventions2.html).",
+ "voz_continuo": "La Torre de Pisa estuvo a punto de caerse en mil novecientos noventa, y la salvaron sacando tierra de debajo. Se inclina porque está sobre arcillas blandas. En mil novecientos noventa la cerraron: sus cimientos estaban a punto de volverse inestables. Primero le pusieron lingotes de plomo en el lado norte, el lado alto: hasta novecientas toneladas de contrapeso. Después, por tubos inclinados, fueron sacando tierra de debajo de los cimientos del lado norte. Al quitar tierra, ese lado fue bajando poco a poco y la torre giró hacia atrás. Sacar tierra del sur, en cambio, podía hacerla caer. En dos mil uno la torre había recuperado medio grado: unos cuarenta y cuatro centímetros en su séptimo piso. Y sigue inclinada. Mándaselo a quien arregla cosas imposibles. Sigue a DatoPixel."
+}
