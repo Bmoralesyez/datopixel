@@ -119,6 +119,7 @@ def _phon_syl(s, prev_char, next_syl_first):
 
 
 NOMBRES = {
+ "abebe": "aβˈeβe", "bikila": "bikˈila", "rhadi": "ɾˈadi", "abdesselem": "aβðeselˈem", "axum": "ˈaksum", "constantino": "konstantˈino", "ben": "bˈen",
  "tiento": "tjˈento", "langenus": "laŋɡˈenus", "mánchester": "mˈanʧesteɾ", "centenario": "senteɴˈaɾjo",
  "comăneci": "komanˈeʧ", "comaneci": "komanˈeʧ", "nadia": "nˈaðja", "montreal": "montɾeˈal", "omega": "omˈeɣa",
  "kipchoge": "kipʧˈoɡe", "eliud": "eljˈuð", "duplantis": "duplˈantis", "armand": "aɾmˈand", "mondo": "mˈondo",
