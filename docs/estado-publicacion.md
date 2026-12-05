@@ -57,6 +57,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Pong primera maquina monedas - 26-11-2026 | incompleto | programado | pendiente | pendiente | 04/12/2026 18:00 |
 | Positron antimateria atrapado meses - 29-11-2026 | programado | programado | programado | programado | 03/12/2026 16:00 |
 | SUBIDO - Puente Tacoma Narrows - 11-11-2026 | publicado en las 3 | publicado | publicado | publicado | 12/11/2026 18:04 |
+| Quan Hongchan clavados y entrada sin salpicar - 04-12-2026 | programado | programado | programado | programado | 11/12/2026 18:00 |
 | Relatividad cambia triple enlace y color del oro - 30-11-2026 | programado | programado | programado | programado | 05/12/2026 16:00 |
 | Salida en falso Devon Allen y Bolt - 04-12-2026 | programado | programado | programado | programado | 11/12/2026 14:00 |
 | Salto Fosbury - 21-11-2026 | programado | programado | programado | programado | 27/11/2026 14:00 |
