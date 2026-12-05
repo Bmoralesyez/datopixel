@@ -1,0 +1,176 @@
+{
+ "titulo": "DatoPixel · Quan Hongchan y la entrada sin salpicadura (Deporte y física)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Quan Hongchan (oro en plataforma 10 m, Tokio 2020, 466,20 pts) y la física de la «entrada rasgada» (cavidad de aire que evita la salpicadura)"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«A los catorce años, Quan Hongchan ganó el oro olímpico en plataforma de diez metros, con cuatrocientos sesenta y seis puntos con veinte.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien practique clavados. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Oro a los 14",
+   "Visual": "Piscina en corte: clavadista roja salta desde la plataforma de 10 m, gira y entra; medalla de oro aparece arriba a la derecha.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Salto 1–6 s; medalla 7–9 s.",
+   "Sonido": "Ambiente de piscina."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Veinte dieces",
+   "Visual": "Siete paletas de jueces que se encienden en dorado; tres bloques de barras doradas: 7, 7 y 6.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Paletas se encienden en secuencia; barras aparecen a los 4, 5,4 y 6,8 s.",
+   "Sonido": "Pings."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Entrada rasgada",
+   "Visual": "Clavadista entra de cabeza con anillos de agua mínimos y líneas que sugieren el sonido de papel rasgado.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Entrada ~4 s.",
+   "Sonido": "Sonido de papel rasgándose."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Modelo articulado",
+   "Visual": "Pecera con agua; un modelo de dos segmentos articulados cae y se dobla en la «cintura».",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Caída 0,8–4 s; doblez 4,2–7 s.",
+   "Sonido": "Splash y burbujas."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Cavidad de aire",
+   "Visual": "Bajo el agua el modelo se dobla; un halo claro (cavidad) crece detrás con burbujas.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Doblez 3–7 s.",
+   "Sonido": "Burbujas."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Sin chorros",
+   "Visual": "Dos piscinas: a la izquierda, chorros altos; a la derecha, cavidad y casi sin salpicadura.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Chorros ~2,8 s; cavidad 2,8–5 s.",
+   "Sonido": "Splash suave."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "A los catorce años, Quan Hongchan ganó el oro olímpico en plataforma de diez metros, con cuatrocientos sesenta y seis puntos con veinte.",
+   "8.39 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Los siete jueces le dieron diez perfecto en dos de sus saltos, y seis dieces más en el último: veinte en total.",
+   "6.87 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Entrar al agua casi sin salpicar, la llamada entrada rasgada, puede dar más puntos. Suena como papel que se rasga.",
+   "7.62 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "¿Cómo se logra? Un estudio de dos mil veintidós dejó caer al agua modelos articulados que se doblan en la cintura, como un clavadista.",
+   "8.73 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Al doblarse bajo el agua, el cuerpo arrastra aire y forma una gran cavidad llena de aire.",
+   "5.51 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Esa cavidad evita que se formen los chorros que subirían y salpicarían. El clavadista no mete la salpicadura: no llega a formarse.",
+   "8.36 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien practique clavados. Sigue a DatoPixel.",
+   "4.24 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "Oro a los 14 años: ¿cómo se entra sin salpicar? 🏊😮",
+   "Descripción": "Quan Hongchan ganó el oro en plataforma de 10 m y la física de la entrada sin salpicadura 👇 Mándaselo a quien practique clavados. Sígueme para más.",
+   "Hashtags": "#clavados #quanhongchan #juegosolimpicos #fisica #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "Quan Hongchan y la entrada sin salpicadura: la física #Shorts",
+   "Descripción": "A los 14 años, Quan Hongchan ganó el oro olímpico en plataforma de 10 m en Tokio 2020 con 466,20 puntos; los siete jueces le dieron 10 perfecto en dos de sus saltos y seis dieces más en el último, 20 en total. Entrar al agua casi sin salpicar, la llamada entrada rasgada, puede dar más puntos y suena como papel que se rasga. Un estudio presentado en 2022 por Elizabeth Gregorio (Universidad George Washington) usó modelos articulados que se doblan en la cintura: al doblarse bajo el agua arrastran aire y forman una cavidad que evita los chorros que salpicarían. Mándaselo a quien practique clavados y sigue a DatoPixel. Activa las notificaciones.\\n\\n#Shorts #clavados #quanhongchan #juegosolimpicos #datopixel",
+   "Tags de YouTube": "Quan Hongchan, clavados, plataforma 10 metros, Tokio 2020, entrada rasgada, salpicadura, física de fluidos, Juegos Olímpicos, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Cómo se entra sin salpicar? 🏊",
+   "Descripción": "Quan Hongchan ganó el oro olímpico a los 14 años. Y la física detrás de entrar al agua sin salpicar. Mándaselo a quien practique clavados. 💦\\n\\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#clavados #quanhongchan #juegosolimpicos #datopixel #fisica",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Cómo se entra sin salpicar? y ¿Por qué no salpica?) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "VERIFICACIÓN MEDIA: CBC (hechos de Quan) y Science News (física); una fuente por tema. El video no afirma que los dieces de Quan se deban a entradas sin salpicadura (la fuente no lo dice).",
+  "Hecho: Quan tenía 14 años; oro en plataforma de 10 m con 466,20 pts; plata Chen Yuxi 425,40. ✔ CBC.",
+  "Hecho: los siete jueces dieron 10 perfecto a su 2.º y 4.º salto; en el último hubo «seis 10 más»; 20 en total. ✔ CBC (dieces individuales por juez, no «saltos perfectos»; otros titulares hablan de «dos» o «tres» saltos perfectos, por eso el video cuenta jueces).",
+  "Hecho: la «entrada rasgada» es una entrada casi sin salpicadura que suena como papel rasgándose y puede dar más puntos. ✔ Science News (30/11/2022).",
+  "Hecho: Elizabeth Gregorio (George Washington University) usó modelos articulados que se doblan en la mitad; doblarse tras entrar arrastra aire y crea una cavidad que evita los chorros. ✔ Science News (presentado en la reunión de la APS-DFD, noviembre 2022; el video dice «un estudio de dos mil veintidós»).",
+  "El preprint/resumen original de la APS no se leyó; no hay cifras de velocidad ni fuerza en la fuente.",
+  "Fecha de la final: la fuente no da fecha exacta (Tokio 2020, día 13); el video no la menciona."
+ ],
+ "fuentes": "Fuentes: CBC Sports, «Perfect 10s: China's Quan, 14, dominates for Olympic diving gold» (https://amp.cbc.ca/sports/olympics/summer/aquatics/diving/perfect-10-chinas-quan-dominates-diving-olympic-gold-1.6130323); Science News, «Physicists explain how to execute a nearly splashless dive» (https://www.sciencenews.org/article/physicists-explain-execute-splashless-dive).",
+ "voz_continuo": "A los catorce años, Quan Hongchan ganó el oro olímpico en plataforma de diez metros, con cuatrocientos sesenta y seis puntos con veinte. Los siete jueces le dieron diez perfecto en dos de sus saltos, y seis dieces más en el último: veinte en total. Entrar al agua casi sin salpicar, la llamada entrada rasgada, puede dar más puntos. Suena como papel que se rasga. ¿Cómo se logra? Un estudio de dos mil veintidós dejó caer al agua modelos articulados que se doblan en la cintura, como un clavadista. Al doblarse bajo el agua, el cuerpo arrastra aire y forma una gran cavidad llena de aire. Esa cavidad evita que se formen los chorros que subirían y salpicarían. El clavadista no mete la salpicadura: no llega a formarse. Mándaselo a quien practique clavados. Sigue a DatoPixel."
+}
