@@ -1,0 +1,176 @@
+{
+ "titulo": "DatoPixel · Nadia Comăneci y el marcador que mostró 1.00 (Deporte)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "El primer 10 perfecto olímpico (Nadia Comăneci, barras asimétricas, Montreal 1976, 18 de julio) y el marcador que no tenía espacio para mostrar «10.00»"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Un marcador olímpico mostró uno punto cero cero cuando una gimnasta de catorce años logró un diez perfecto.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien practique gimnasia. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Marcador de tres dígitos",
+   "Visual": "Marcador de cuatro posiciones: se encienden tres bloques dorados (el cuarto espacio no existe) sobre un fondo de gimnasio con público.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Dígitos 0,5–3 s.",
+   "Sonido": "Ambiente de gimnasio, pings suaves."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Barras asimétricas",
+   "Visual": "Barras asimétricas: gimnasta azul da giros alrededor de la barra alta, se suelta, vuela hacia la baja y cae con brazos arriba.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Giros 0,4–5 s; vuelo 5–7,2 s; caída 7,2–8,2 s.",
+   "Sonido": "Ambiente de gimnasio, pings suaves."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Nota máxima",
+   "Visual": "Cinco paletas de jueces que se encienden en dorado en secuencia; aparece una medalla dorada arriba.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Paletas cada 0,5 s desde 1 s; medalla 4,5–6,5 s.",
+   "Sonido": "Ambiente de gimnasio, pings suaves."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Sin espacio",
+   "Visual": "Marcador con tres dígitos dorados; aparece un cuarto espacio fantasma y una barra roja lo bloquea.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Cuarto espacio 0,5–2,5 s; bloqueo 4–6 s.",
+   "Sonido": "Ambiente de gimnasio, pings suaves."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "La pregunta de la empresa",
+   "Visual": "Dos figuras (una de la empresa, otra de organizadores): globo con cuatro barritas y luego un bloque rojo de «no».",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Globos 0,5–2 s; bloque rojo 4–6 s.",
+   "Sonido": "Ambiente de gimnasio, pings suaves."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Siete dieces y tres oros",
+   "Visual": "Gimnasta de pie frente al marcador levanta los brazos; aparecen siete barritas doradas y tres medallas de oro.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Barritas desde 4 s; medallas desde 7 s.",
+   "Sonido": "Ambiente de gimnasio, pings suaves."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Un marcador olímpico mostró uno punto cero cero cuando una gimnasta de catorce años logró un diez perfecto. Montreal, mil novecientos setenta y seis.",
+   "9.23 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Era Nadia Comăneci, en las barras asimétricas. Los jueces le dieron la nota máxima, algo que nadie había logrado en unos Juegos.",
+   "7.87 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Pero el marcador no tenía espacio para cuatro dígitos: solo podía mostrar tres. Por eso marcó uno punto cero cero.",
+   "7.35 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Antes de los Juegos, la empresa de los marcadores preguntó si había que cambiarlos para cuatro dígitos. Le dijeron que no hacía falta.",
+   "8.13 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Nadia no se dio cuenta. Pensó que le habían puesto un nueve punto nueve, y no sabía que era el primer diez olímpico.",
+   "7.2 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "En total logró siete dieces en esos Juegos y ganó tres oros: all around, barras asimétricas y viga.",
+   "5.96 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien practique gimnasia. Sigue a DatoPixel.",
+   "4.26 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05–1,08).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "¿Por qué el marcador mostró 1.00? 🤸😮",
+   "Descripción": "El primer 10 perfecto olímpico y el marcador que no sabía mostrarlo 👇 Mándaselo a quien practique gimnasia. Sígueme para más.",
+   "Hashtags": "#gimnasia #nadiacomaneci #juegosolimpicos #historia #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "Nadia Comăneci y el marcador que mostró 1.00 #Shorts",
+   "Descripción": "En Montreal 1976, Nadia Comăneci, de 14 años, logró el primer diez perfecto de la gimnasia olímpica en las barras asimétricas, pero el marcador mostró 1.00 porque solo tenía espacio para tres dígitos. Según el Comité Olímpico Internacional, la empresa de los marcadores había preguntado antes de los Juegos si debía actualizarlos para cuatro dígitos y le dijeron que no hacía falta. Nadia pensó que le habían puesto un 9.9. En total logró siete dieces y ganó tres oros: all around, barras asimétricas y viga. Mándaselo a quien practique gimnasia y sigue a DatoPixel. Activa las notificaciones.\\n\\n#Shorts #gimnasia #nadiacomaneci #juegosolimpicos #datopixel",
+   "Tags de YouTube": "Nadia Comăneci, gimnasia, Montreal 1976, diez perfecto, barras asimétricas, Juegos Olímpicos, marcador, historia del deporte, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Por qué el marcador mostró 1.00? 🤸",
+   "Descripción": "El primer 10 perfecto olímpico y el marcador que no sabía mostrarlo. Mándaselo a quien practique gimnasia. 🥇\\n\\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#gimnasia #nadiacomaneci #juegosolimpicos #historia #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Por qué el marcador mostró 1.00? y ¿Quién logró el primer 10 perfecto?) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "VERIFICACIÓN MEDIA-BUENA: tres fuentes (Olympics.com ×2 y Britannica) coinciden en lo central. Las fuentes difieren en cómo se repartieron los siete dieces entre el equipo y los aparatos, por eso el video solo dice «siete dieces» en total.",
+  "Hecho: 18 de julio de 1976, barras asimétricas, Montreal; primer 10 perfecto de la gimnasia olímpica; Nadia tenía 14 años. ✔ Olympics.com («This week in Olympic history»).",
+  "Hecho: el marcador mostró 1.00 porque no estaba diseñado para mostrar 10.00. ✔ Olympics.com y Britannica.",
+  "Hecho: antes de los Juegos, la empresa de cronometraje (OMEGA) preguntó si había que actualizar los marcadores a cuatro dígitos y le dijeron que no hacía falta. ✔ Olympics.com (una sola fuente; el video no nombra la marca).",
+  "Hecho: Nadia pensó que le habían puesto un 9.9 y no sabía que era el primer 10 olímpico. ✔ Olympics.com (declaración suya).",
+  "Hecho: siete dieces en total en Montreal; oros en all around, barras asimétricas y viga (también un bronce en suelo y plata por equipos). ✔ Olympics.com y Britannica.",
+  "No se verificó el número de jueces ni su puntuación; en la animación se muestran cinco paletas de forma ilustrativa. La mención de la empresa de marcadores no se contrastó con una segunda fuente."
+ ],
+ "fuentes": "Fuentes: Olympics.com, «Snapped: reflections and revelations on Comăneci's perfect 10» (https://www.olympics.com/ioc/news/snapped-reflections-and-revelations-on-comaneci-s-perfect-10); Olympics.com, «This week in Olympic history: Nadia Comăneci scores the first perfect 10 in gymnastics» (https://olympics.com/en/news/this-week-in-olympic-history-july-15-21-nadia-comaneci-scores-the-first-perfect-10-in-gymnastics); Britannica, «Nadia Comăneci: Perfection» (https://www.britannica.com/topic/Nadia-Comaneci-Perfection).",
+ "voz_continuo": "Un marcador olímpico mostró uno punto cero cero cuando una gimnasta de catorce años logró un diez perfecto. Montreal, mil novecientos setenta y seis. Era Nadia Comăneci, en las barras asimétricas. Los jueces le dieron la nota máxima, algo que nadie había logrado en unos Juegos. Pero el marcador no tenía espacio para cuatro dígitos: solo podía mostrar tres. Por eso marcó uno punto cero cero. Antes de los Juegos, la empresa de los marcadores preguntó si había que cambiarlos para cuatro dígitos. Le dijeron que no hacía falta. Nadia no se dio cuenta. Pensó que le habían puesto un nueve punto nueve, y no sabía que era el primer diez olímpico. En total logró siete dieces en esos Juegos y ganó tres oros: all around, barras asimétricas y viga. Mándaselo a quien practique gimnasia. Sigue a DatoPixel."
+}
