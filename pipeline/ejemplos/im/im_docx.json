@@ -1,0 +1,177 @@
+{
+ "titulo": "DatoPixel · Isner contra Mahut, el partido de tenis más largo (Deporte)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Isner–Mahut, primera ronda de Wimbledon 2010 (22–24 de junio): 11 h 5 min, 6-4 3-6 6-7 7-6 70-68, 183 juegos; el marcador se detuvo en 47-47 y desde 2019 Wimbledon desempata a 12-12"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Wimbledon, dos mil diez. Un partido de primera ronda duró once horas y cinco minutos, repartidas en tres días.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien juega tenis. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Once horas y cinco minutos",
+   "Visual": "Dos jugadores intercambian la pelota; un reloj con manecilla que gira rápido y marcas doradas que suman horas.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de cancha, pelotazos suaves."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "70-68",
+   "Visual": "Cuatro barras de sets cortas y una barra altísima (70 contra 68, dorada y roja).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de cancha, pelotazos suaves."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Un solo set de 8 h 11 min",
+   "Visual": "Una barra azul corta (un partido normal) frente a una barra dorada larguísima (un solo set) con pelotitas debajo.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de cancha, pelotazos suaves."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "47-47",
+   "Visual": "Marcador de diez columnas que se llena hasta 47 y se apaga con una marca roja.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de cancha, pelotazos suaves."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Oscuridad y aces",
+   "Visual": "El cielo pasa de día a noche; sol y luna; dos filas de pelotas (aces de cada jugador).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de cancha, pelotazos suaves."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Desempate a 12-12",
+   "Visual": "Dos pilares iguales (azul y rojo) a 12-12 y una bola dorada arriba (el desempate).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de cancha, pelotazos suaves."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Wimbledon, dos mil diez. Un partido de primera ronda duró once horas y cinco minutos, repartidas en tres días.",
+   "7.27 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Era John Isner contra Nicolas Mahut. El quinto set terminó setenta a sesenta y ocho.",
+   "5.65 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Ese solo set duró ocho horas y once minutos: más que cualquier partido completo de tenis profesional.",
+   "6.17 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "El marcador electrónico se detuvo en cuarenta y siete iguales. No estaba hecho para tantos juegos.",
+   "6.3 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "La oscuridad paró el juego dos veces. Isner hizo ciento trece aces, y Mahut, ciento tres.",
+   "5.87 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Desde dos mil diecinueve, Wimbledon define el set final con un desempate a doce iguales. Un partido así ya no puede repetirse.",
+   "8.28 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien juega tenis. Sigue a DatoPixel.",
+   "3.81 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "¿Cuánto duró el partido de tenis más largo? 🎾😵",
+   "Descripción": "Isner contra Mahut, Wimbledon 2010: 11 horas y 5 minutos, y un marcador que se rindió 👇 Mándaselo a quien juega tenis. Sígueme para más.",
+   "Hashtags": "#tenis #wimbledon #isner #mahut #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "El partido de tenis más largo: Isner vs Mahut #Shorts",
+   "Descripción": "En la primera ronda de Wimbledon 2010, John Isner y Nicolas Mahut jugaron un partido de 11 horas y 5 minutos repartidas en tres días. El quinto set terminó 70-68 y duró 8 horas y 11 minutos, más que cualquier partido completo de tenis profesional. El marcador electrónico se detuvo en 47-47, la oscuridad paró el juego dos veces e Isner hizo 113 aces contra 103 de Mahut. Desde 2019, Wimbledon define el set final con un desempate a 12-12. Mándaselo a quien juega tenis y sigue a DatoPixel. Activa las notificaciones.\\n\\n#Shorts #tenis #wimbledon #isner #mahut #datopixel",
+   "Tags de YouTube": "Isner, Mahut, Wimbledon 2010, partido más largo, tenis, 70-68, desempate, historia del tenis, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Cuánto duró el partido de tenis más largo? 🎾",
+   "Descripción": "Isner contra Mahut, Wimbledon 2010: 11 horas y 5 minutos. Mándaselo a quien juega tenis. 🎾\\n\\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#tenis #wimbledon #isner #mahut #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Cuánto duró el partido más largo? y El marcador se rindió en 47-47) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "VERIFICACIÓN BUENA: Olympics.com y Tennis Majors coinciden en todas las cifras usadas.",
+  "Hecho: 22–24 de junio de 2010, primera ronda de Wimbledon; Isner ganó 6-4 3-6 6-7(7-9) 7-6(7-3) 70-68; 11 h 5 min (665 min) de juego; 183 juegos. ✔ Olympics.com y Tennis Majors.",
+  "Hecho: el quinto set duró 8 h 11 min y «fue más largo que cualquier partido completo jamás jugado en el tenis profesional». ✔ Tennis Majors (frase del autor; Olympics.com da la duración).",
+  "Hecho: el marcador electrónico se detuvo en 47-47 del quinto set. ✔ Olympics.com y Tennis Majors (Olympics.com agrega que no estaba hecho para mostrar más).",
+  "Hecho: la oscuridad detuvo el juego dos veces (miércoles con 59-59). ✔ Olympics.com / Tennis Majors.",
+  "Hecho: aces: Isner 113, Mahut 103. ✔ Tennis Majors (Olympics.com dice «más de 100 cada uno»).",
+  "Hecho: desde 2019 Wimbledon juega un desempate a 12-12 en el set final. ✔ Tennis Majors y Olympics.com.",
+  "No se consultaron las estadísticas oficiales de Wimbledon. «Tres días» sigue la fuente (22–24 de junio)."
+ ],
+ "fuentes": "Fuentes: Olympics.com, «Longest tennis match in history» (https://olympics.com/en/news/longest-tennis-match-history-grand-slam-record); Tennis Majors, «When Isner beat Mahut 70-68 in the fifth» (https://www.tennismajors.com/wimbledon-news/when-isner-beat-mahut-fifth-wimbledons-11-hour-epic-defies-belief-decade-266996.html).",
+ "voz_continuo": "Wimbledon, dos mil diez. Un partido de primera ronda duró once horas y cinco minutos, repartidas en tres días. Era John Isner contra Nicolas Mahut. El quinto set terminó setenta a sesenta y ocho. Ese solo set duró ocho horas y once minutos: más que cualquier partido completo de tenis profesional. El marcador electrónico se detuvo en cuarenta y siete iguales. No estaba hecho para tantos juegos. La oscuridad paró el juego dos veces. Isner hizo ciento trece aces, y Mahut, ciento tres. Desde dos mil diecinueve, Wimbledon define el set final con un desempate a doce iguales. Un partido así ya no puede repetirse. Mándaselo a quien juega tenis. Sigue a DatoPixel."
+}
