@@ -19,6 +19,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | SUBIDO - Como vuelan los aviones - 12-11-2026 | publicado en las 3 | publicado | publicado | publicado | 13/11/2026 18:04 |
 | Concreto romano que se cura solo Panteon - 02-12-2026 | programado | programado | programado | programado | 06/12/2026 18:00 |
 | Curling por que se curva la piedra y se barre - 04-12-2026 | programado | programado | programado | programado | 09/12/2026 14:00 |
+| Duplantis garrocha record 6-31 y fisica del salto - 04-12-2026 | programado | programado | programado | programado | 10/12/2026 18:00 |
 | Eclipse 1919 Einstein - 22-11-2026 | incompleto | pendiente | pendiente | pendiente | 27/11/2026 18:00 |
 | SUBIDO - Efecto Doppler - 12-11-2026 | publicado en las 3 | publicado | publicado | publicado | 14/11/2026 14:09 |
 | SUBIDO - Efecto Magnus - 11-11-2026 | publicado en las 3 | publicado | publicado | publicado | 11/11/2026 10:04 |
