@@ -1,4 +1,4 @@
-# Publicación: Salida en falso Devon Allen y Bolt
+# Publicación: Quan Hongchan clavados y entrada sin salpicar
 
 Estados válidos: `pendiente`, `pendiente`, `publicado`. Cuando las 3 redes estén en `publicado`, la carpeta se marca con el prefijo "SUBIDO - " (`python3 scripts/publicacion.py marcar --aplicar`). No renombrar la carpeta antes: los posts pendientes leen el video por URL.
 
