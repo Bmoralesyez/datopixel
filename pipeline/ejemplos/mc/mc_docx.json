@@ -1,0 +1,176 @@
+{
+ "titulo": "DatoPixel · ¿Por qué siguen radiactivos los cuadernos de Marie Curie? (Física e historia)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Marie Curie: sus papeles, muebles y libros de cocina siguen contaminados; sus manuscritos están en cajas forradas de plomo en la Biblioteca Nacional de Francia"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Los cuadernos de Marie Curie siguen siendo radiactivos, más de cien años después. Para leerlos hay que firmar un permiso.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien ame la ciencia. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Cuaderno radiactivo",
+   "Visual": "Un cuaderno brillante en verde sobre una mesa, con partículas verdes; un investigador con bata blanca sostiene un permiso.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparece el permiso hacia el segundo 2.",
+   "Sonido": "Zumbido suave y pings."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Frascos sin protección",
+   "Visual": "Curie (vestido oscuro, moño) con un frasco verde brillante en el bolsillo; otro grupo de frascos en un cajón.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Brillo pulsante de los frascos.",
+   "Sonido": "Pings suaves."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Objetos contaminados",
+   "Visual": "Mesa, silla y libro de cocina rojo con halo verde pulsante.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Halos pulsan al ritmo de la locución.",
+   "Sonido": "Tono suave."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Cajas de plomo",
+   "Visual": "Estantería con cajas grises (forradas de plomo) con un tenue brillo verde interior.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Brillos suaves intermitentes.",
+   "Sonido": "Eco de sala."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Permiso y ropa de protección",
+   "Visual": "Investigador con bata, guantes y visor azul; escribe con un bolígrafo dorado sobre un permiso; una caja gris al lado.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Bolígrafo se mueve firmando.",
+   "Sonido": "Roce de lápiz."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Vida media",
+   "Visual": "32 átomos verdes; en pasos de 2 s la mitad se apaga (gris); reloj de arena debajo.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "1/2, 1/4, 1/8, 1/16 se mantienen encendidos.",
+   "Sonido": "Pings descendentes."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Los cuadernos de Marie Curie siguen siendo radiactivos, más de cien años después. Para leerlos hay que firmar un permiso.",
+   "7.57 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Curie trabajó con radio y polonio sin protección. Llevaba frascos en el bolsillo del abrigo y los guardaba en un cajón del escritorio.",
+   "8.56 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Por eso sus papeles, sus muebles e incluso sus libros de cocina todavía están contaminados.",
+   "5.83 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Hoy sus manuscritos están guardados en cajas forradas de plomo, en la Biblioteca Nacional de Francia.",
+   "6.28 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Quien quiera abrirlas debe usar ropa de protección y firmar una renuncia de responsabilidad.",
+   "5.69 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "El radio más común tiene una vida media de mil seiscientos un años: ese es el tiempo que tarda en reducirse a la mitad.",
+   "7.10 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien ame la ciencia. Sigue a DatoPixel.",
+   "3.84 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "Los cuadernos de Marie Curie siguen radiactivos ☢️📓",
+   "Descripción": "Más de cien años después, para leerlos hay que firmar un permiso 👇 Mándaselo a quien ame la ciencia. Sígueme para más.",
+   "Hashtags": "#mariecurie #radiactividad #fisica #historiadelaciencia #datopixel",
+   "Primer comentario": "¿Qué científico o científica quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "¿Por qué siguen radiactivos los cuadernos de Marie Curie? #Shorts",
+   "Descripción": "Los papeles de Marie Curie siguen siendo radiactivos más de cien años después. Ella trabajó con radio y polonio sin protección: llevaba frascos en el bolsillo del abrigo y los guardaba en un cajón del escritorio. Por eso sus papeles, sus muebles y hasta sus libros de cocina quedaron contaminados. Hoy sus manuscritos están en cajas forradas de plomo en la Biblioteca Nacional de Francia, y para abrirlas hay que usar ropa de protección y firmar una renuncia de responsabilidad. El radio más común tiene una vida media de 1.601 años: el tiempo que tarda en reducirse a la mitad. Mándaselo a quien ame la ciencia y sigue a DatoPixel. Activa las notificaciones.\\n\\n#Shorts #mariecurie #radiactividad #fisica #datopixel",
+   "Tags de YouTube": "Marie Curie, radiactividad, radio, polonio, vida media, Biblioteca Nacional de Francia, historia de la ciencia, física, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué científico o científica quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Por qué siguen radiactivos? ☢️",
+   "Descripción": "Los cuadernos de Marie Curie siguen siendo radiactivos más de cien años después. Mándaselo a quien ame la ciencia. 📓\\n\\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#mariecurie #radiactividad #fisica #datopixel #historiadelaciencia",
+   "Primer comentario": "¿Qué científico o científica quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Por qué siguen radiactivos? y ¿Qué hay en esas cajas?) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "⚠ VERIFICACIÓN MEDIA-DÉBIL: dos notas divulgativas (CS Monitor 2011 y Gizmodo) que se repiten entre sí; no se consultó la Biblioteca Nacional de Francia ni un artículo científico.",
+  "Hecho: los papeles de Curie siguen siendo radiactivos más de 100 años después. ✔ CS Monitor.",
+  "Hecho: llevaba frascos de polonio y radio en el bolsillo del abrigo y los guardaba en un cajón del escritorio. ✔ CS Monitor.",
+  "Hecho: papeles, muebles y libros de cocina siguen contaminados. ✔ CS Monitor; Gizmodo (muebles y cocina en la colección Pierre y Marie Curie).",
+  "Hecho: los manuscritos están en cajas forradas de plomo en la Biblioteca Nacional de Francia. ✔ CS Monitor; Gizmodo (habla de los cuadernos).",
+  "Hecho: hay que usar ropa de protección y firmar una renuncia de responsabilidad. ✔ CS Monitor; Gizmodo. El video dice «renuncia de responsabilidad» (liability waiver); no se verificó el procedimiento vigente hoy.",
+  "Hecho: el isótopo más común del radio tiene vida media de 1.601 años. ✔ CS Monitor y Gizmodo; ninguna nombra el isótopo como radio-226 ni afirma que fue el que contaminó sus pertenencias, y el video no lo afirma. Se definió «vida media» como el tiempo en que se reduce a la mitad (definición estándar)."
+ ],
+ "fuentes": "Fuentes: CS Monitor, «Marie Curie: Why her papers are still radioactive» (https://www.csmonitor.com/Innovation/Horizons/2011/1107/Marie-Curie-Why-her-papers-are-still-radioactive); Gizmodo, «Marie Curie's 100-year-old notebook is still too radioactive to handle» (https://gizmodo.com/marie-curies-100-year-old-notebook-is-still-too-radioac-1615847891).",
+ "voz_continuo": "Los cuadernos de Marie Curie siguen siendo radiactivos, más de cien años después. Para leerlos hay que firmar un permiso. Curie trabajó con radio y polonio sin protección. Llevaba frascos en el bolsillo del abrigo y los guardaba en un cajón del escritorio. Por eso sus papeles, sus muebles e incluso sus libros de cocina todavía están contaminados. Hoy sus manuscritos están guardados en cajas forradas de plomo, en la Biblioteca Nacional de Francia. Quien quiera abrirlas debe usar ropa de protección y firmar una renuncia de responsabilidad. El radio más común tiene una vida media de mil seiscientos un años: ese es el tiempo que tarda en reducirse a la mitad. Mándaselo a quien ame la ciencia. Sigue a DatoPixel."
+}
