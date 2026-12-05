@@ -1,0 +1,176 @@
+{
+ "titulo": "DatoPixel · Kipchoge: el maratón bajo dos horas que no es récord (Deporte)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Eliud Kipchoge, Ineos 1:59 Challenge (Viena, 12/10/2019): 1:59:40,2 que no se ratificó como récord; el efecto de correr a rebufo"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Eliud Kipchoge corrió un maratón en una hora, cincuenta y nueve minutos y cuarenta segundos. Y no cuenta como récord mundial.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien corra maratones. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Meta y récord descartado",
+   "Visual": "Vista cenital: corredor azul cruza una meta roja; trofeo dorado con una X roja al costado.",
+   "Cámara": "Cámara fija cenital con avance de ruta.",
+   "Eventos sincronizados": "La X roja aparece al cruzar la meta (~7 s).",
+   "Sonido": "Pasos suaves, viento."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Viena 2019",
+   "Visual": "Corredor azul por una ruta con árboles; arco dorado de salida, trofeo y un calendario.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Árboles desfilan.",
+   "Sonido": "Ambiente de parque."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Nueve equipos de liebres",
+   "Visual": "Nueve equipos de colores se turnan pasando al frente del corredor azul.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Equipos entran y salen escalonados.",
+   "Sonido": "Pasos en grupo."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Formación en V y láser",
+   "Visual": "Cinco liebres en V delante, dos a cada lado; auto eléctrico al frente proyectando un láser verde.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Láser parpadea.",
+   "Sonido": "Zumbido del auto."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Ahorro de energía",
+   "Visual": "Dos columnas: corredor solo con viento fuerte y barra de energía que cae rápido; corredor tras un compañero con viento desviado y barra que cae poco.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Barras bajan entre 1 s y 9 s.",
+   "Sonido": "Viento y whoosh."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Berlín 2022",
+   "Visual": "Tres liebres al frente se apartan; el corredor azul sigue solo hacia la meta; trofeo dorado con brillo.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Liebres se apartan hacia el segundo 5.",
+   "Sonido": "Ovación suave."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Eliud Kipchoge corrió un maratón en una hora, cincuenta y nueve minutos y cuarenta segundos. Y no cuenta como récord mundial.",
+   "8.02 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Fue el doce de octubre de dos mil diecinueve, en Viena. El récord oficial era suyo: dos horas, un minuto y treinta y nueve segundos.",
+   "8.40 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "¿Por qué no contó? Porque fue un evento preparado, no una carrera oficial. Cuarenta y un liebres se turnaban en nueve equipos.",
+   "8.38 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Cinco corrían delante en forma de V, con otros dos a cada lado. Un auto eléctrico marcaba el ritmo con un láser verde.",
+   "7.46 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Correr detrás de otros ahorra energía: según un estudio, entre tres minutos cuarenta y dos y cinco minutos veintinueve para alguien como él.",
+   "8.79 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "En dos mil veintidós, con solo tres liebres al inicio, bajó su propio récord oficial a dos horas, un minuto y nueve segundos.",
+   "7.89 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien corra maratones. Sigue a DatoPixel.",
+   "3.96 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "Kipchoge corrió bajo dos horas… y no es récord 🏃⏱️",
+   "Descripción": "1:59:40 en Viena y no cuenta como récord mundial. ¿Por qué? 👇 Mándaselo a quien corra maratones. Sígueme para más.",
+   "Hashtags": "#kipchoge #maraton #atletismo #deportes #datopixel",
+   "Primer comentario": "¿Qué récord deportivo quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "Kipchoge corrió bajo dos horas y no cuenta como récord #Shorts",
+   "Descripción": "El 12 de octubre de 2019, en Viena, Eliud Kipchoge corrió un maratón en 1:59:40, pero no se ratificó como récord mundial: fue un evento preparado, no una carrera oficial. Lo acompañaron 41 liebres en nueve equipos, cinco corrían delante en forma de V con otros dos a cada lado, y un auto eléctrico marcaba el ritmo con un láser verde. Correr detrás de otros ahorra energía: un estudio calculó un ahorro de 3:42 a 5:29 para alguien de su tamaño y velocidad. En 2022, con solo tres liebres al inicio, bajó su propio récord oficial a 2:01:09. Mándaselo a quien corra maratones y sigue a DatoPixel. Activa las notificaciones.\\n\\n#Shorts #kipchoge #maraton #atletismo #datopixel",
+   "Tags de YouTube": "Eliud Kipchoge, maratón, Ineos 1:59, Viena 2019, récord mundial, liebres, rebufo, atletismo, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué récord deportivo quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Por qué no es récord? 🏃",
+   "Descripción": "Kipchoge corrió el maratón en 1:59:40 y no cuenta como récord mundial. Mándaselo a quien corra maratones. ⏱️\\n\\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#kipchoge #maraton #atletismo #datopixel #deportes",
+   "Primer comentario": "¿Qué récord deportivo quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Por qué no es récord? y ¿Menos de dos horas?) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "VERIFICACIÓN BUENA PARA LOS DATOS DE VIENA (World Athletics) y MEDIA PARA EL ESTUDIO (CU Boulder, nota divulgativa).",
+  "Hecho: 12/10/2019, Ineos 1:59 Challenge, Viena; tiempo 1:59:40,2; no se ratificará como récord mundial. ✔ World Athletics.",
+  "Hecho: 41 liebres en nueve equipos; cinco en V delante y dos a cada lado, un poco más atrás; auto eléctrico con láser verde (2:50 por km). ✔ World Athletics. La fuente no describe la rotación; el video dice «se turnaban» (se vio en la cobertura general, no en esta fuente).",
+  "Hecho: récord oficial previo de Kipchoge 2:01:39 (Berlín 2018). ✔ World Athletics.",
+  "Hecho: «el evento fue preparado, no una carrera oficial». ✔ CU Boulder (cita a World Athletics). La regla específica (liebres rotativas, vehículo) no se verificó en el reglamento.",
+  "Hecho: ahorro por correr a rebufo de 3:42 a 5:29 «para el tamaño y velocidad de Kipchoge». ✔ CU Boulder (modelo de un estudio con 12 corredores en cinta; extrapolación, no medición en carrera).",
+  "Hecho: Berlín 2022, 2:01:09, mejora de 30 s; tres liebres hasta la milla 15. ✔ CU Boulder (el tiempo está en el artículo; «tres liebres al inicio» es una simplificación)."
+ ],
+ "fuentes": "Fuentes: World Athletics, «Eliud Kipchoge breaks two hours in Vienna» (https://worldathletics.org/awards/news/eliud-kipchoge-breaks-two-hours-vienna); CU Boulder Today, «Drafting can save minutes for marathoners» (https://www.colorado.edu/today/2022/10/06/drafting-can-save-minutes-marathoners-times-make-official-sub-2-possible).",
+ "voz_continuo": "Eliud Kipchoge corrió un maratón en una hora, cincuenta y nueve minutos y cuarenta segundos. Y no cuenta como récord mundial. Fue el doce de octubre de dos mil diecinueve, en Viena. El récord oficial era suyo: dos horas, un minuto y treinta y nueve segundos. ¿Por qué no contó? Porque fue un evento preparado, no una carrera oficial. Cuarenta y un liebres se turnaban en nueve equipos. Cinco corrían delante en forma de V, con otros dos a cada lado. Un auto eléctrico marcaba el ritmo con un láser verde. Correr detrás de otros ahorra energía: según un estudio, entre tres minutos cuarenta y dos y cinco minutos veintinueve para alguien como él. En dos mil veintidós, con solo tres liebres al inicio, bajó su propio récord oficial a dos horas, un minuto y nueve segundos. Mándaselo a quien corra maratones. Sigue a DatoPixel."
+}
