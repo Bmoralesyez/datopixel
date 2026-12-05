@@ -27,7 +27,7 @@ _more = {"A": 24, "I": 25, "O": 28, "Q": 31, "S": 35, "T": 36, "W": 39, "Y": 41,
 VOCAB.update(_more)
 
 V = "aeiouáéíóúü"
-WEAK = set("el la los las un una unos unas de del al en y o u a e que se su sus mi mis tu tus por con sin para como pero si no le les lo me te nos es son fue ya muy más mas ni".split())
+WEAK = set("el la los las un una unos unas de del al en y o u a e que se su sus mi mis tu tus por con sin para como si no le les lo me te nos es son fue ya muy más mas ni ha he has han hay al del tras".split())
 
 
 def _syllables(w):
@@ -118,12 +118,22 @@ def _phon_syl(s, prev_char, next_syl_first):
     return out
 
 
+NOMBRES = {
+ "kipchoge": "kipʧˈoɡe", "eliud": "eljˈuð", "duplantis": "duplˈantis", "armand": "aɾmˈand", "mondo": "mˈondo",
+ "hongchan": "xˈoŋʧan", "quan": "kwˈan", "chen": "ʧˈen", "yuxi": "ʝuʃˈi", "zelezny": "ʒelˈezni", "železný": "ʒelˈezni",
+ "jan": "ʝˈan", "uwe": "ˈuβe", "hohn": "xˈon", "lavillenie": "laβilenˈi", "renaud": "renˈo", "uppsala": "upsˈala",
+ "marie": "maɾˈi", "curie": "kuɾˈi", "devon": "dˈeβon", "allen": "ˈalen", "usain": "usˈajn", "bolt": "bˈolt",
+ "yohan": "ʝoˈan", "blake": "blˈejk", "daegu": "dˈeɡu", "viena": "βjˈena", "ineos": "ˈineos", "gregorio": "ɡɾeɡˈoɾjo",
+ "elizabeth": "elisˈaβet", "petranoff": "petɾanˈof", "nordic": "nˈoɾðik", "hohn,": "xˈon", "arxiv": "ˈaɾkaiβ",
+ "marmo": "mˈaɾmo", "finlandeses": "finlandˈeses", "ísis": "ˈisis",
+}
 def word_ipa(w):
     w = w.lower()
+    if w in NOMBRES: return NOMBRES[w]
     w = w.replace("ü", "ü")
     syl = _syllables(w)
     si = _stress_index(w, syl)
-    stressed = not (len(syl) == 1 and w in WEAK)
+    stressed = w not in WEAK
     res = []; prev = ""
     for k, s in enumerate(syl):
         ph = _phon_syl(s, prev, syl[k + 1][0] if k + 1 < len(syl) else "")
@@ -132,7 +142,9 @@ def word_ipa(w):
             before = ph[j - 1] if j > 0 else (res[-1] if res else "")
             if p in ("b", "d", "ɡ") and before and before[-1] in "aeiouwj" and k + 0 >= 0 and not (k == 0 and j == 0):
                 ph[j] = {"b": "β", "d": "ð", "ɡ": "ɣ"}[p]
-        if k == si and stressed: res.append("ˈ")
+        if k == si and stressed:
+            pos = next((q for q, x in enumerate(ph) if x in "aeiou"), 0)
+            ph = ph[:pos] + ["ˈ"] + ph[pos:]
         res.extend(ph); prev = s[-1:]
     return "".join(res)
 
@@ -145,6 +157,11 @@ def g2p_es(text):
         else: out.append(tok)
     s = " ".join(out)
     s = re.sub(r" ([;:,.!?…\"”)])", r"\1", s)
+    # b d g iniciales de palabra tras vocal/semivocal (sin pausa): oclusiva -> aproximante
+    def _sp(m):
+        return m.group(1) + " " + {"b": "β", "d": "ð", "ɡ": "ɣ"}[m.group(2)]
+    s = re.sub(r"([aeiouwj]) ([bdɡ])", _sp, s)
+    s = re.sub(r"([aeiouwj]) (ˈ)([bdɡ])", lambda m: m.group(1) + " " + {"b": "β", "d": "ð", "ɡ": "ɣ"}[m.group(3)] + "ˈ", s) if False else s
     return s
 
 
@@ -169,7 +186,7 @@ def synth(text, speed=1.0, voice="em_santa", pad=0.0):
         style = voices[voice][len(ids)]
         a = sess.run(None, {"tokens": np.array([[0] + ids + [0]], dtype=np.int64), "style": style.astype(np.float32),
                             "speed": np.array([speed], dtype=np.float32)})[0]
-        wavs.append(a.astype(np.float32)); wavs.append(np.zeros(int(24000 * 0.12), np.float32))
+        wavs.append(a.astype(np.float32)); wavs.append(np.zeros(int(24000 * 0.26), np.float32))
     return np.concatenate(wavs[:-1]) if wavs else np.zeros(1, np.float32)
 
 
