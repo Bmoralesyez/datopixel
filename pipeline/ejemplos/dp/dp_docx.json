@@ -1,0 +1,175 @@
+{
+ "titulo": "DatoPixel · Duplantis y la física de la garrocha (Deporte)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Armand Duplantis: 15 récords mundiales de garrocha (último 6,31 m, 12/03/2026, Uppsala) y la física del salto (energía cinética, elástica y química)"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Armand Duplantis ha batido el récord mundial de salto con garrocha quince veces. La última vez fue por un solo centímetro.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien practique atletismo. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Quince récords",
+   "Visual": "Saltador azul y amarillo salta sobre una barra dorada; 15 marcas doradas a la izquierda se encienden una a una.",
+   "Cámara": "Cámara fija frontal.",
+   "Eventos sincronizados": "Marcas se encienden cada 0,5 s desde el 1.º segundo.",
+   "Sonido": "Aplausos suaves."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Uppsala 6,31",
+   "Visual": "Barra dorada (6,31) sobre una gris (6,30); recuadro con la diferencia exagerada (1 cm).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Recuadro aparece hacia el 3.º segundo.",
+   "Sonido": "Pings suaves."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Lavillenie",
+   "Visual": "Tres barras: roja (6,16), gris (6,30) y dorada (6,31); dos atletas al pie (rojo y azul).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Barras aparecen en secuencia.",
+   "Sonido": "Pings ascendentes."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Energía en la garrocha",
+   "Visual": "Corredor con estela azul; la garrocha se planta y se dobla con halo naranja (energía elástica).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Garrocha se dobla del 4.º al 5,5 s.",
+   "Sonido": "Pasos rápidos y crujido suave."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Cinco metros diez",
+   "Visual": "Columna azul que sube hasta 5,1 m; línea dorada en 6,31 y bloque naranja en el espacio que falta.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Columna sube 0,5–3,5 s; bloque naranja aparece 4–6 s.",
+   "Sonido": "Tono ascendente."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Músculos",
+   "Visual": "Atleta sobre la garrocha con chispas doradas, sube y cruza la barra.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Chispas pulsan.",
+   "Sonido": "Chispas suaves."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Armand Duplantis ha batido el récord mundial de salto con garrocha quince veces. La última vez fue por un solo centímetro.",
+   "7.66 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "En marzo de dos mil veintiséis saltó seis metros con treinta y uno, en Uppsala, Suecia. Su marca anterior era de seis metros con treinta.",
+   "9.03 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Antes de él, el récord era del francés Renaud Lavillenie: seis metros con dieciséis, de dos mil catorce.",
+   "6.48 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "La física: el saltador corre a unos diez metros por segundo. Esa energía se guarda en la garrocha, que se dobla como un resorte.",
+   "8.08 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Con solo esa energía, un cálculo da unos cinco metros con diez de altura, aun sin perder nada. Es casi un metro menos que el récord.",
+   "8.41 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Lo que falta lo pone el atleta, con la energía química de sus músculos al plantar la garrocha y empujar.",
+   "6.13 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien practique atletismo. Sigue a DatoPixel.",
+   "4.26 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "Duplantis ya batió el récord 15 veces 🏅🤯",
+   "Descripción": "Su último récord fue por un solo centímetro: 6,31 m. Y la física de por qué vuela tan alto 👇 Mándaselo a quien practique atletismo. Sígueme para más.",
+   "Hashtags": "#duplantis #garrocha #atletismo #deportes #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "Duplantis ha batido el récord de garrocha 15 veces #Shorts",
+   "Descripción": "Armand Duplantis ha batido el récord mundial de salto con garrocha quince veces; la última, el 12 de marzo de 2026 en Uppsala (Suecia), con 6,31 m, un centímetro más que su marca anterior de 6,30 m (Tokio, septiembre de 2025). Antes de él, el récord era de Renaud Lavillenie: 6,16 m, en 2014. La física: un saltador corre a unos 10 m/s, esa energía se guarda en la garrocha como en un resorte, y un cálculo con solo esa energía da unos 5,1 m, casi un metro menos que el récord; el resto lo aporta la energía química de los músculos. Mándaselo a quien practique atletismo y sigue a DatoPixel. Activa las notificaciones.\\n\\n#Shorts #duplantis #garrocha #atletismo #datopixel",
+   "Tags de YouTube": "Armand Duplantis, Mondo Duplantis, salto con garrocha, récord mundial, 6,31, Renaud Lavillenie, física del deporte, atletismo, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) 15 récords 🏅",
+   "Descripción": "Duplantis batió el récord mundial de garrocha 15 veces. La última, por un solo centímetro. Mándaselo a quien practique atletismo. 💪\\n\\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#duplantis #garrocha #atletismo #datopixel #deportes",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Cuántos récords ha batido? y ¿De dónde sale el metro extra?) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora. Si Duplantis bate otro récord antes de publicar, la locución quedará desactualizada («la última vez»)."
+ ],
+ "verificacion": [
+  "VERIFICACIÓN MEDIA: récord y fechas desde Sky Sports (nota del 13/03/2026) y resultados de búsqueda de World Athletics (informe del 12/03/2026, no leído en su totalidad); física desde una sola nota divulgativa (Popular Science, 2009).",
+  "Hecho: 6,31 m el 12/03/2026 en Uppsala (Mondo Classic), su 15.º récord mundial; marca anterior 6,30 m (Tokio, 15/09/2025); mejora de 1 cm. ✔ Sky Sports.",
+  "Hecho: el récord previo a Duplantis era de Renaud Lavillenie, 6,16 m de 2014. ✔ Sky Sports. (El año 2014 viene de esa misma nota.)",
+  "Hecho: velocidad de carrera ~10 m/s; energía cinética → elástica en la garrocha → gravitatoria; con solo esa energía ½mv² = mgh da ≈5,1 m. ✔ Popular Science (2009). Es un cálculo simplificado: la altura es del centro de masa y la nota dice que faltaría «un metro» respecto al récord de la época.",
+  "Hecho: la energía faltante viene de energía química de los músculos al plantar la garrocha. ✔ Popular Science. El video lo dice de forma simplificada («al plantar y empujar»).",
+  "Búsqueda de récords posteriores a marzo de 2026: no se encontró ninguno en los resultados. El texto fija la fecha («en marzo de dos mil veintiséis»), pero si hubo otro récord después, «la última vez» podría quedar desactualizado."
+ ],
+ "fuentes": "Fuentes: Sky Sports, «Mondo Duplantis sets 15th world record» (https://www.skysports.com/more-sports/athletics/news/29876/13519023/mondo-duplantis-pole-vaulter-sets-15th-world-record-as-he-registers-jump-of-6-31m-in-sweden); World Athletics, «Duplantis breaks world pole vault record in Uppsala» (https://worldathletics.org/news/report/duplantis-breaks-world-pole-vault-record-in-uppsala, solo título/resumen); Popular Science, «Pole Power» (https://www.popsci.com/scitech/article/2009-01/pole-power/).",
+ "voz_continuo": "Armand Duplantis ha batido el récord mundial de salto con garrocha quince veces. La última vez fue por un solo centímetro. En marzo de dos mil veintiséis saltó seis metros con treinta y uno, en Uppsala, Suecia. Su marca anterior era de seis metros con treinta. Antes de él, el récord era del francés Renaud Lavillenie: seis metros con dieciséis, de dos mil catorce. La física: el saltador corre a unos diez metros por segundo. Esa energía se guarda en la garrocha, que se dobla como un resorte. Con solo esa energía, un cálculo da unos cinco metros con diez de altura, aun sin perder nada. Es casi un metro menos que el récord. Lo que falta lo pone el atleta, con la energía química de sus músculos al plantar la garrocha y empujar. Mándaselo a quien practique atletismo. Sigue a DatoPixel."
+}
