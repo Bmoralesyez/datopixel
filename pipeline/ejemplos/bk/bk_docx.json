@@ -1,0 +1,177 @@
+{
+ "titulo": "DatoPixel · Abebe Bikila, el maratón descalzo de Roma 1960 (Deporte)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Abebe Bikila ganó el maratón olímpico de Roma 1960 descalzo (2:15:16.2, récord mundial) y repitió en Tokio 1964 con zapatos (2:12:11.2)"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Ganó el maratón olímpico descalzo y rompió el récord del mundo. Roma, mil novecientos sesenta: Abebe Bikila.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien corre maratones. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Descalzo en Roma",
+   "Visual": "Corredor de camiseta verde, descalzo, cruza la pantalla bajo un sol bajo naranja.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Los zapatos no le quedaban",
+   "Visual": "Zapatos azules que se alejan; aparece un pie descalzo; ampollas rojas que desaparecen.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Carrera de noche",
+   "Visual": "Atardecer que oscurece y antorchas que se encienden a lo largo de la ruta.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Arco de Constantino",
+   "Visual": "Corredor llega al Arco de Constantino (de noche, con antorchas); una barra dorada marca el tiempo y el arco brilla.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Veinticinco segundos y un oro",
+   "Visual": "Dos corredores: el ganador (verde) y el segundo (gris, con zapatos), con una línea roja que mide la diferencia; aparece una medalla de oro.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Tokio 1964",
+   "Visual": "Corredor con zapatos; dos barras de tiempo (la más corta, dorada, es la de Tokio); 40 cuadritos que se llenan y una cruz roja.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Ganó el maratón olímpico descalzo y rompió el récord del mundo. Roma, mil novecientos sesenta: Abebe Bikila.",
+   "7.12 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Los zapatos que probó no le quedaban bien y le dieron ampollas. Así que decidió correr como en sus entrenamientos: sin ellos.",
+   "7.4 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "La carrera empezó a las cinco y media de la tarde, y terminó de noche: cientos de soldados iluminaron la ruta con antorchas.",
+   "7.11 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Bikila se escapó cerca del obelisco de Axum y llegó al Arco de Constantino en dos horas, quince minutos y dieciséis segundos: récord del mundo.",
+   "8.28 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Ganó por veinticinco segundos y fue el primer atleta del África subsahariana en ganar un oro olímpico.",
+   "6.0 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Cuatro años después, en Tokio, volvió a ganar, esta vez con zapatos y con otro récord, cuarenta días después de operarse del apéndice.",
+   "7.84 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien corre maratones. Sigue a DatoPixel.",
+   "3.93 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "¿Por qué corrió el maratón descalzo? 👣🥇",
+   "Descripción": "Abebe Bikila ganó el maratón olímpico de Roma 1960 descalzo y con récord del mundo 👇 Mándaselo a quien corre maratones. Sígueme para más.",
+   "Hashtags": "#maraton #abebebikila #juegosolimpicos #atletismo #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "Abebe Bikila: el maratón olímpico descalzo, Roma 1960 #Shorts",
+   "Descripción": "En Roma 1960, Abebe Bikila ganó el maratón olímpico descalzo y rompió el récord mundial con 2:15:16.2. Los zapatos que probó no le quedaban bien y le dieron ampollas, así que corrió como en sus entrenamientos. La carrera empezó a las 17:30 y terminó de noche, con soldados iluminando la ruta con antorchas hasta el Arco de Constantino. Ganó por 25 segundos y fue el primer atleta del África subsahariana en ganar un oro olímpico. Cuatro años después, en Tokio, volvió a ganar con zapatos y otro récord (2:12:11.2), 40 días después de operarse del apéndice. Mándaselo a quien corre maratones y sigue a DatoPixel. Activa las notificaciones.\\n\\n#Shorts #maraton #abebebikila #juegosolimpicos #atletismo #datopixel",
+   "Tags de YouTube": "Abebe Bikila, maratón, Roma 1960, descalzo, Juegos Olímpicos, Tokio 1964, atletismo, historia del deporte, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Por qué corrió el maratón descalzo? 👣",
+   "Descripción": "Abebe Bikila ganó el maratón olímpico de Roma 1960 descalzo y con récord del mundo. Mándaselo a quien corre maratones. 🥇\\n\\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#maraton #abebebikila #juegosolimpicos #atletismo #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Por qué corrió el maratón descalzo? y Ganó un maratón sin zapatos) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "VERIFICACIÓN BUENA en lo central (World Athletics y Olympics.com coinciden); el motivo de no usar zapatos varía entre fuentes.",
+  "Hecho: Roma 1960, maratón ganado por Bikila en 2:15:16.2, récord mundial y olímpico (0,8 s menos que el récord de Popov). ✔ World Athletics.",
+  "Hecho: la carrera empezó a las 17:30 y terminó después del atardecer; cientos de soldados italianos iluminaron la ruta con antorchas; llegada en el Arco de Constantino; ataque cerca del obelisco de Axum. ✔ World Athletics.",
+  "Hecho: ganó por unos 25 s al marroquí Rhadi ben Abdesselem. ✔ World Athletics y Olympics.com.",
+  "Controvertido (motivo de ir descalzo): World Athletics dice que sus zapatos se rompieron días antes y unos comprados allí le dieron ampollas; Olympics.com dice que no había zapatos que le quedaran y que corría descalzo en los entrenamientos. El video dice solo que los zapatos no le quedaban bien y le dieron ampollas, y que corría descalzo en los entrenamientos (esto último según Olympics.com).",
+  "Hecho: primer atleta del África subsahariana en ganar un oro olímpico (Olympics.com); World Athletics lo describe como el primer africano negro en ganar el maratón olímpico.",
+  "Hecho: Tokio 1964, volvió a ganar con zapatos, récord mundial 2:12:11.2, a pesar de una apendicectomía 40 días antes. ✔ World Athletics.",
+  "No se verificó la fecha exacta de la carrera (el video no la menciona) ni el uso de una marca concreta de zapatos. No se consultó Olympedia."
+ ],
+ "fuentes": "Fuentes: World Athletics, «Abebe Bikila wins the marathon at the 1960 Olympic Games in Rome» (https://worldathletics.org/heritage/news/abebe-bikila-1960-olympic-marathon-victory); Olympics.com, «Barefooted Bikila steps in for heroic marathon triumph» (https://olympics.com/en/news/barefooted-bikila-steps-in-for-heroic-marathon-triumph).",
+ "voz_continuo": "Ganó el maratón olímpico descalzo y rompió el récord del mundo. Roma, mil novecientos sesenta: Abebe Bikila. Los zapatos que probó no le quedaban bien y le dieron ampollas. Así que decidió correr como en sus entrenamientos: sin ellos. La carrera empezó a las cinco y media de la tarde, y terminó de noche: cientos de soldados iluminaron la ruta con antorchas. Bikila se escapó cerca del obelisco de Axum y llegó al Arco de Constantino en dos horas, quince minutos y dieciséis segundos: récord del mundo. Ganó por veinticinco segundos y fue el primer atleta del África subsahariana en ganar un oro olímpico. Cuatro años después, en Tokio, volvió a ganar, esta vez con zapatos y con otro récord, cuarenta días después de operarse del apéndice. Mándaselo a quien corre maratones. Sigue a DatoPixel."
+}
