@@ -1,0 +1,176 @@
+{
+ "titulo": "DatoPixel · El mecanismo de Antikythera, la máquina de engranajes de hace 2000 años (Historia/Ciencia)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Mecanismo de Antikythera: naufragio hallado por buzos en 1900, mecanismo sacado en 1901, engranaje notado en 1902, ~30 engranajes vistos con rayos X, predice posiciones astronómicas y eclipses, siglo II a. C."
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Hace dos mil años alguien construyó una máquina de engranajes para predecir eclipses. La encontraron en un naufragio.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien ama la astronomía. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Máquina de eclipses",
+   "Visual": "Tres engranajes de bronce que giran; un eclipse (disco oscuro sobre el Sol).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente submarino y tictac de engranajes suaves."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Buzos y naufragio",
+   "Visual": "Fondo marino con restos de un barco y un buzo que desciende con burbujas.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente submarino y tictac de engranajes suaves."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Engranaje en la roca",
+   "Visual": "Roca gris de la que emerge un engranaje de bronce.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente submarino y tictac de engranajes suaves."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Radiografías",
+   "Visual": "Rejilla de 30 engranajes azules (imagen de rayos X) que aparecen uno a uno.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente submarino y tictac de engranajes suaves."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "La manivela",
+   "Visual": "Caja de bronce con engranajes, Sol y Luna, un dial en espiral y una manivela que gira.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente submarino y tictac de engranajes suaves."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Primer computador analógico",
+   "Visual": "Línea de tiempo (siglo II a. C. → hoy), un engranaje y un pórtico de museo.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente submarino y tictac de engranajes suaves."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Hace dos mil años alguien construyó una máquina de engranajes para predecir eclipses. La encontraron en un naufragio.",
+   "7.3 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Buzos que buscaban esponjas hallaron el barco hundido cerca de la isla de Antikythera en mil novecientos. Un año después sacaron el mecanismo.",
+   "8.8 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Estaba dentro de una roca. En mil novecientos dos, un arqueólogo notó un engranaje incrustado en ella.",
+   "6.5 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Radiografías de los años setenta revelaron unos treinta engranajes de bronce distintos, escondidos dentro.",
+   "6.36 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Al girar una manivela, mostraba la posición del Sol, la Luna y los planetas, y predecía eclipses con un dial en espiral.",
+   "6.68 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Se construyó hacia el siglo dos antes de Cristo. Hoy se le considera el primer computador analógico de la historia.",
+   "7.24 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien ama la astronomía. Sigue a DatoPixel.",
+   "4.11 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "¿Qué hay dentro de esta roca? ⚙️🌊",
+   "Descripción": "Hace 2000 años alguien construyó una máquina de engranajes que predecía eclipses 👇 Mándaselo a quien ama la astronomía. Sígueme para más.",
+   "Hashtags": "#antikythera #historia #astronomia #ciencia #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "El mecanismo de Antikythera: engranajes que predecían eclipses #Shorts",
+   "Descripción": "Buzos que buscaban esponjas hallaron en 1900 un naufragio cerca de la isla de Antikythera; en 1901 sacaron del mar el mecanismo, y en 1902 un arqueólogo notó un engranaje incrustado en la roca. Radiografías de los años setenta revelaron unos 30 engranajes de bronce. Al girar una manivela mostraba la posición del Sol, la Luna y los planetas y predecía eclipses con un dial en espiral. Se construyó hacia el siglo II a. C. y hoy se le considera el primer computador analógico de la historia. Mándaselo a quien ama la astronomía y sigue a DatoPixel. Activa las notificaciones.\\n\\n#Shorts #antikythera #historia #astronomia #ciencia #datopixel",
+   "Tags de YouTube": "mecanismo de Antikythera, engranajes, eclipses, antigua Grecia, astronomía, computador analógico, naufragio, historia de la ciencia, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué tema quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Qué hay dentro de esta roca? ⚙️",
+   "Descripción": "Hace 2000 años alguien construyó una máquina de engranajes que predecía eclipses. Mándaselo a quien ama la astronomía. 🌑\\n\\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#antikythera #historia #astronomia #ciencia #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Qué hay dentro de esta roca? y La máquina que predecía eclipses) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "VERIFICACIÓN MEDIA: tres fuentes (Scientific American, Linda Hall Library y Euronews) coinciden en lo central, pero difieren en cifras (engranajes, fecha).",
+  "Hecho: buzos de esponjas hallaron el naufragio en 1900; el objeto salió en 1901; el 17/05/1902 el arqueólogo Valerios Stais notó el engranaje incrustado. ✔ Linda Hall Library (Scientific American confirma el hallazgo de 1900; Euronews dice «1901»).",
+  "Hecho: radiografías de los años setenta revelaron «30 engranajes distintos: 27 en el fragmento mayor y uno en cada uno de otros tres». ✔ Scientific American. Otras fuentes hablan de «unos 30 (o 37)» ruedas supuestas (Linda Hall) o «más de 30» (Euronews). El video dice «unos treinta».",
+  "Hecho: una manivela permitía ver las posiciones astronómicas para una fecha; el dial en espiral de Saros predice meses de eclipses. ✔ Scientific American y Euronews.",
+  "Controvertido: fecha de construcción. Linda Hall: probablemente principios del siglo II a. C.; Euronews: entre 150 y 100 a. C.; Scientific American: naufragio de 60–70 a. C., aparato quizás de ~200 a. C. El video dice «hacia el siglo dos antes de Cristo».",
+  "Hecho: hoy se lo considera el primer computador analógico de la historia. ✔ Euronews (20/07/2026).",
+  "No se verificó la dimensión del mecanismo. La imagen de la animación (rejilla de 30 engranajes, caja de bronce) es ilustrativa y no reproduce el diseño real."
+ ],
+ "fuentes": "Fuentes: Scientific American, «An Ancient Greek Astronomical Calculation Machine Reveals New Secrets» (https://scientificamerican.com/article/an-ancient-greek-astronomical-calculation-machine-reveals-new-secrets); Linda Hall Library, «The Antikythera Mechanism» (https://www.lindahall.org/about/news/scientist-of-the-day/the-antikythera-mechanism/); Euronews, «The Antikythera mechanism: ancient Greek computer that predicted eclipses» (https://www.euronews.com/culture/2026/07/20/the-antikythera-mechanism-ancient-greek-computer-that-predicted-eclipses).",
+ "voz_continuo": "Hace dos mil años alguien construyó una máquina de engranajes para predecir eclipses. La encontraron en un naufragio. Buzos que buscaban esponjas hallaron el barco hundido cerca de la isla de Antikythera en mil novecientos. Un año después sacaron el mecanismo. Estaba dentro de una roca. En mil novecientos dos, un arqueólogo notó un engranaje incrustado en ella. Radiografías de los años setenta revelaron unos treinta engranajes de bronce distintos, escondidos dentro. Al girar una manivela, mostraba la posición del Sol, la Luna y los planetas, y predecía eclipses con un dial en espiral. Se construyó hacia el siglo dos antes de Cristo. Hoy se le considera el primer computador analógico de la historia. Mándaselo a quien ama la astronomía. Sigue a DatoPixel."
+}
