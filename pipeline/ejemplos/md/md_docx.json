@@ -1,0 +1,177 @@
+{
+ "titulo": "DatoPixel · El gol del siglo de Maradona, estadio Azteca 1986 (Deporte)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Argentina 2-1 Inglaterra, cuartos de final del Mundial 1986, estadio Azteca (22/06/1986): la Mano de Dios y el gol de 11 segundos desde su propio campo"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Veintidós de junio de mil novecientos ochenta y seis, estadio Azteca. En once segundos, Maradona recorrió media cancha y marcó el gol del siglo.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien ama el fútbol. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Once segundos",
+   "Visual": "Reloj de once segundos y Maradona (camiseta celeste y blanca) que empieza a correr.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de estadio y público."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Cuartos de final",
+   "Visual": "Estadio que se llena (cuadritos rojos) y los dos equipos, celeste-blanco y rojo-blanco.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de estadio y público."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "La Mano de Dios",
+   "Visual": "Maradona levanta el brazo; el balón entra al arco; destello dorado (Mano de Dios).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de estadio y público."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "El regate",
+   "Visual": "Maradona avanza con el balón esquivando a cuatro rivales de rojo.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de estadio y público."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Tiron de camiseta y gol",
+   "Visual": "Un rival lo agarra de la camiseta (línea roja), rodea al portero (amarillo) y marca.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de estadio y público."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "2-1",
+   "Visual": "Marcador: dos barras celestes y una roja corta; medalla dorada; Maradona con los brazos arriba.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de estadio y público."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Veintidós de junio de mil novecientos ochenta y seis, estadio Azteca. En once segundos, Maradona recorrió media cancha y marcó el gol del siglo.",
+   "9.01 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Era un cuarto de final del Mundial: Argentina contra Inglaterra, con ciento catorce mil ochocientos espectadores.",
+   "6.58 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Cuatro minutos antes, Maradona había marcado otro gol, con la mano: la Mano de Dios. El árbitro lo validó.",
+   "6.71 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Recibió el balón en su propio campo, giró y dejó atrás a varios ingleses, uno tras otro.",
+   "5.11 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Antes de entrar al área, Fenwick lo agarró de la camiseta. Siguió, rodeó al portero Shilton y marcó.",
+   "6.16 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Argentina ganó dos a uno. Maradona dijo que, al verlo de nuevo, casi no podía creer que lo hubiera hecho.",
+   "6.7 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien ama el fútbol. Sigue a DatoPixel.",
+   "3.91 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "¿Cómo fue el gol del siglo? ⚽🇦🇷",
+   "Descripción": "Maradona, estadio Azteca 1986: once segundos que hicieron historia 👇 Mándaselo a quien ama el fútbol. Sígueme para más.",
+   "Hashtags": "#maradona #mundial1986 #futbol #estadioazteca #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "Maradona: el gol del siglo en 11 segundos, Azteca 1986 #Shorts",
+   "Descripción": "El 22 de junio de 1986, en el estadio Azteca, Argentina venció 2-1 a Inglaterra en cuartos de final del Mundial, ante 114.800 espectadores. Cuatro minutos después de su gol con la mano (la «Mano de Dios»), Maradona recibió el balón en su propio campo, giró, dejó atrás a varios ingleses, rodeó al portero Shilton y marcó en 11 segundos: el «gol del siglo». Antes de entrar al área, Fenwick lo agarró de la camiseta. Maradona dijo que, al verlo de nuevo, casi no podía creer que lo hubiera hecho. Mándaselo a quien ama el fútbol y sigue a DatoPixel. Activa las notificaciones.\\n\\n#Shorts #maradona #mundial1986 #futbol #estadioazteca #datopixel",
+   "Tags de YouTube": "Maradona, gol del siglo, Mano de Dios, Argentina Inglaterra 1986, estadio Azteca, Mundial 1986, historia del fútbol, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Cómo fue el gol del siglo? ⚽",
+   "Descripción": "Maradona, estadio Azteca 1986: once segundos que hicieron historia. Mándaselo a quien ama el fútbol. ⚽\\n\\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#maradona #mundial1986 #futbol #estadioazteca #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Cómo se hizo el gol del siglo? y 11 segundos que hicieron historia) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "VERIFICACIÓN MEDIA-BUENA: ESPN, FIFA y Goal.com coinciden en lo central; la lista de rivales superados difiere, por eso el video dice «varios ingleses».",
+  "Hecho: 22/06/1986, estadio Azteca, cuartos de final, Argentina 2-1 Inglaterra, asistencia de 114.800. ✔ ESPN.",
+  "Hecho: gol con la mano a los 6 minutos del segundo tiempo; el árbitro lo validó; «un poco con la cabeza de Maradona y un poco con la mano de Dios». ✔ ESPN.",
+  "Hecho: el segundo gol llegó cuatro minutos después; empezó en su propio campo y duró unos 11 segundos. ✔ FIFA y Goal.com (Goal.com: minuto 55).",
+  "Hecho: Fenwick lo agarró de la camiseta al entrar al área; rodeó al portero Shilton; Lineker descontó a los 81 minutos. ✔ ESPN.",
+  "Controvertido: rivales superados — ESPN nombra a Beardsley, Reid, Butcher y Fenwick; Goal.com cita a Stevens, Reid, Fenwick y Butcher; FIFA habla de dos y luego un tercero. El video dice «varios ingleses» y no da número.",
+  "Hecho: Maradona dijo que al verlo de nuevo apenas podía creer que lo hubiera hecho. ✔ FIFA.",
+  "No se encontraron distancia ni número de toques en las fuentes; el video no los menciona. Se saltó el dato de Lineker por brevedad."
+ ],
+ "fuentes": "Fuentes: ESPN, «Argentina 2-1 England, 1986 World Cup» (https://africa.espn.com/football/story/_/id/37372670/argentina-2-1-england-1986-world-cup); FIFA, «Maradona's immortal 11-second dash» (https://inside.fifa.com/en/tournaments/mens/worldcup/1986mexico/news/maradona-s-immortal-11-second-dash-2802747); Goal.com, «Revisiting Diego Maradona's Goal of the Century» (https://www.goal.com/en/news/revisiting-diego-maradona-s-goal-of-the-century-on-its-36th/blt29715b88c60e1fb3).",
+ "voz_continuo": "Veintidós de junio de mil novecientos ochenta y seis, estadio Azteca. En once segundos, Maradona recorrió media cancha y marcó el gol del siglo. Era un cuarto de final del Mundial: Argentina contra Inglaterra, con ciento catorce mil ochocientos espectadores. Cuatro minutos antes, Maradona había marcado otro gol, con la mano: la Mano de Dios. El árbitro lo validó. Recibió el balón en su propio campo, giró y dejó atrás a varios ingleses, uno tras otro. Antes de entrar al área, Fenwick lo agarró de la camiseta. Siguió, rodeó al portero Shilton y marcó. Argentina ganó dos a uno. Maradona dijo que, al verlo de nuevo, casi no podía creer que lo hubiera hecho. Mándaselo a quien ama el fútbol. Sigue a DatoPixel."
+}
