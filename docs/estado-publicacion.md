@@ -41,6 +41,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Luna cara oculta - 15-11-2026 | incompleto | pendiente | pendiente | pendiente |  |
 | SUBIDO - Luna gigante horizonte - 14-11-2026 | publicado en las 3 | publicado | publicado | publicado | 19/11/2026 21:11 |
 | Luna se aleja - 15-11-2026 | programado | programado | programado | programado | 26/11/2026 18:00 |
+| Maradona gol del siglo estadio Azteca 1986 - 06-12-2026 | incompleto | pendiente | programado | programado | 15/12/2026 18:00 |
 | Marie Curie cuadernos radiactivos - 04-12-2026 | programado | programado | programado | programado | 09/12/2026 18:00 |
 | Martillo y pluma en la Luna Apolo 15 - 30-11-2026 | programado | programado | programado | programado | 05/12/2026 18:00 |
 | Mecanismo de Antikythera maquina de engranajes - 06-12-2026 | incompleto | pendiente | programado | programado | 15/12/2026 14:00 |
