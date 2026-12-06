@@ -119,6 +119,7 @@ def _phon_syl(s, prev_char, next_syl_first):
 
 
 NOMBRES = {
+ "antikythera": "antikˈiteɾa", "antiquitera": "antikˈiteɾa", "atenas": "atˈenas", "esponjas": "espˈoŋxas",
  "chamberlain": "ʧˈambeɾlin", "wilt": "wˈilt", "hershey": "xˈeɾʃi", "knicks": "nˈiks", "warriors": "wˈarjoɾs", "nba": "ˈene βe ˈa", "ap": "ˈa ˈpe",
  "costar": "kˈostaɾ", "hubble": "ˈuβel", "nasa": "nˈasa",
  "isner": "ˈisneɾ", "mahut": "maˈut", "wimbledon": "wˈimbeldon", "nicolas": "nikolˈas", "aces": "ˈejses",
