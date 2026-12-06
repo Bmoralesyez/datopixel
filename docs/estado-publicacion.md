@@ -43,6 +43,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Luna se aleja - 15-11-2026 | programado | programado | programado | programado | 26/11/2026 18:00 |
 | Marie Curie cuadernos radiactivos - 04-12-2026 | programado | programado | programado | programado | 09/12/2026 18:00 |
 | Martillo y pluma en la Luna Apolo 15 - 30-11-2026 | programado | programado | programado | programado | 05/12/2026 18:00 |
+| Mecanismo de Antikythera maquina de engranajes - 06-12-2026 | incompleto | pendiente | programado | programado | 15/12/2026 14:00 |
 | Mensaje por gravedad a traves de un muro - 29-11-2026 | programado | programado | programado | programado | 02/12/2026 16:00 |
 | SUBIDO - Microondas - 14-11-2026 | publicado en las 3 | publicado | publicado | publicado | 15/11/2026 10:04 |
 | Microondas parte 2 uvas plasma - 25-11-2026 | incompleto | programado | pendiente | pendiente | 01/12/2026 18:00 |
