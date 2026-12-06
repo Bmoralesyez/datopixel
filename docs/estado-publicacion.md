@@ -13,7 +13,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Balon sin giro zigzag - 15-11-2026 | programado | programado | programado | programado | 23/11/2026 14:00 |
 | SUBIDO - Barco de acero flota - 13-11-2026 | publicado en las 3 | publicado | publicado | publicado | 20/11/2026 14:00 |
 | Basquetbol efecto tiro libre - 15-11-2026 | programado | programado | programado | programado | 25/11/2026 18:00 |
-| Bikila maraton descalzo Roma 1960 - 05-12-2026 | incompleto | pendiente | programado | programado | 13/12/2026 14:00 |
+| Bikila maraton descalzo Roma 1960 - 05-12-2026 | programado | programado | programado | programado | 13/12/2026 14:00 |
 | Bob Beamon salto largo Mexico 1968 - 02-12-2026 | programado | programado | programado | programado | 06/12/2026 14:00 |
 | Bumeran - 15-11-2026 | programado | programado | programado | programado | 23/11/2026 18:00 |
 | SUBIDO - Cielo azul - 12-11-2026 | publicado en las 3 | publicado | publicado | publicado | 13/11/2026 10:04 |
@@ -33,7 +33,8 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | SUBIDO - Gatos caen de pie - 12-11-2026 | publicado en las 3 | publicado | publicado | publicado | 15/11/2026 14:08 |
 | Gran Hedor de Londres - 26-11-2026 | incompleto | programado | pendiente | pendiente | 03/12/2026 14:00 |
 | SUBIDO - Hielo - 09-11-2026 | publicado en las 3 | publicado | publicado | publicado | 11/11/2026 10:04 |
-| Isner Mahut partido mas largo Wimbledon 2010 - 05-12-2026 | incompleto | pendiente | programado | programado | 13/12/2026 18:00 |
+| Hubble espejo defectuoso anteojos COSTAR - 06-12-2026 | programado | programado | programado | programado | 14/12/2026 14:00 |
+| Isner Mahut partido mas largo Wimbledon 2010 - 05-12-2026 | programado | programado | programado | programado | 13/12/2026 18:00 |
 | Javelina Uwe Hohn 104 metros y cambio de 1986 - 04-12-2026 | programado | programado | programado | programado | 08/12/2026 14:00 |
 | Kipchoge maraton bajo dos horas no es record - 04-12-2026 | programado | programado | programado | programado | 10/12/2026 14:00 |
 | SUBIDO - Luna - 10-11-2026 | publicado en las 3 | publicado | publicado | publicado | 10/11/2026 21:04 |
@@ -47,7 +48,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Microondas parte 2 uvas plasma - 25-11-2026 | incompleto | programado | pendiente | pendiente | 01/12/2026 18:00 |
 | Moai que caminaron - 26-11-2026 | incompleto | programado | pendiente | pendiente | 03/12/2026 18:00 |
 | Moneda girando - 15-11-2026 | programado | programado | programado | programado | 24/11/2026 18:00 |
-| Mundial 1930 final dos balones leyenda - 05-12-2026 | incompleto | pendiente | programado | programado | 12/12/2026 18:00 |
+| Mundial 1930 final dos balones leyenda - 05-12-2026 | programado | programado | programado | programado | 12/12/2026 18:00 |
 | Nadia Comaneci primer 10 perfecto marcador 1-00 - 05-12-2026 | programado | programado | programado | programado | 12/12/2026 14:00 |
 | SUBIDO - Pac-Man - 09-11-2026 | publicado en las 3 | publicado | publicado | publicado | 09/11/2026 23:03 |
 | Pale Blue Dot Voyager - 24-11-2026 | incompleto | programado | pendiente | pendiente | 30/11/2026 18:00 |
