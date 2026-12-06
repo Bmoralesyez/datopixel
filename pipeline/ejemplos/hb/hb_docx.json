@@ -1,0 +1,176 @@
+{
+ "titulo": "DatoPixel · El Hubble y su espejo defectuoso: los anteojos de COSTAR (Astronomía/Ingeniería)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "El espejo principal del Hubble (lanzado el 24/04/1990) salió pulido ligeramente demasiado plano en los bordes; la NASA anunció el defecto el 27/06/1990 y COSTAR («anteojos») se instaló en la primera misión de servicio (dic. 1993)"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«El telescopio Hubble salió al espacio con un defecto en el espejo, y sus primeras imágenes salieron borrosas.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien usa anteojos. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Hubble borroso",
+   "Visual": "Hubble en órbita sobre la Tierra; estrellas como manchas borrosas.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente espacial suave, pings."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Lanzamiento y anuncio",
+   "Visual": "Línea de tiempo: punto dorado (lanzamiento, cohete) y punto rojo dos meses después (alerta).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente espacial suave, pings."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Bordes demasiado planos",
+   "Visual": "Fila de piezas que forma el espejo; los bordes se levantan (demasiado planos) con marcas rojas; barra verde corta (tolerancia) frente a barra roja larga (10 veces).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente espacial suave, pings."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Instrumento de medición",
+   "Visual": "Instrumento de medición con dos lentes; una se desplaza un poco y una barra roja marca la separación.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente espacial suave, pings."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Anteojos (COSTAR)",
+   "Visual": "Hubble en primer plano; un astronauta se acerca y aparece un par de anteojos dorados sobre el telescopio.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente espacial suave, pings."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Imágenes nítidas",
+   "Visual": "Estrellas borrosas que se vuelven puntos nítidos; los anteojos se desvanecen (COSTAR retirado).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente espacial suave, pings."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "El telescopio Hubble salió al espacio con un defecto en el espejo, y sus primeras imágenes salieron borrosas.",
+   "6.13 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Lo lanzaron el veinticuatro de abril de mil novecientos noventa. Dos meses después, la NASA anunció el problema.",
+   "7.01 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Los bordes del espejo estaban pulidos un poco demasiado planos: un error diez veces mayor que la tolerancia permitida.",
+   "6.98 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "La causa fue un instrumento de medición mal armado mientras pulían el espejo: una lente estaba mal separada por un milímetro y tres décimas.",
+   "8.16 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "No se podía cambiar el espejo en órbita. En diciembre de mil novecientos noventa y tres, astronautas instalaron COSTAR, que funcionó como unos anteojos.",
+   "9.37 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Con esa corrección, las imágenes se volvieron nítidas. Los instrumentos nuevos traían la corrección integrada, y COSTAR se retiró en dos mil nueve.",
+   "9.17 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien usa anteojos. Sigue a DatoPixel.",
+   "3.96 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05; P5 1,09).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "¿Por qué el Hubble necesitó anteojos? 🔭👓",
+   "Descripción": "El Hubble salió con el espejo mal pulido y su arreglo fue ponerle anteojos 👇 Mándaselo a quien usa anteojos. Sígueme para más.",
+   "Hashtags": "#hubble #astronomia #nasa #espacio #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "El Hubble y sus anteojos: el espejo defectuoso #Shorts",
+   "Descripción": "El telescopio Hubble fue lanzado el 24 de abril de 1990 y dos meses después la NASA anunció que su espejo tenía un defecto: los bordes estaban pulidos un poco demasiado planos, un error diez veces mayor que la tolerancia. Según la NASA, la causa fue un instrumento de medición mal armado durante el pulido (una lente mal separada por 1,3 mm). No se podía cambiar el espejo en órbita, así que en diciembre de 1993 astronautas instalaron COSTAR, que funcionó como unos anteojos. Los instrumentos posteriores traían la corrección integrada y COSTAR se retiró en 2009. Mándaselo a quien usa anteojos y sigue a DatoPixel. Activa las notificaciones.\\n\\n#Shorts #hubble #astronomia #nasa #espacio #datopixel",
+   "Tags de YouTube": "Hubble, telescopio espacial, espejo defectuoso, COSTAR, NASA, astronomía, anteojos, historia de la ciencia, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué tema quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Por qué el Hubble necesitó anteojos? 🔭",
+   "Descripción": "El Hubble salió con el espejo mal pulido y su arreglo fue ponerle anteojos. Mándaselo a quien usa anteojos. 👓\\n\\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#hubble #astronomia #nasa #espacio #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Por qué el Hubble necesitó anteojos? y El telescopio que salió borroso) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "VERIFICACIÓN MEDIA-BUENA: NASA y ESA coinciden en lo central; la causa exacta se describe distinto.",
+  "Hecho: lanzamiento el 24/04/1990; la NASA anunció el defecto el 27/06/1990. ✔ NASA (Hubble's Mirror Flaw).",
+  "Hecho: bordes pulidos «muy ligeramente demasiado planos»; error 10 veces mayor que la tolerancia especificada. ✔ NASA y ESA.",
+  "Hecho: causa — instrumento de medición (null corrector) mal armado; error de 1,3 mm en la separación de una lente. ✔ NASA. ESA solo dice «mal funcionamiento de un instrumento de medición usado durante el pulido»; el video dice «mal armado» y «un milímetro y tres décimas» (cifra solo de NASA).",
+  "Hecho: primera misión de servicio, diciembre de 1993: COSTAR actuó como «anteojos» para los instrumentos restantes; WFPC2 traía la corrección integrada. ✔ NASA y ESA.",
+  "Hecho: COSTAR se retiró en 2009 para instalar COS. ✔ ESA.",
+  "No se incluyó el tamaño en micras del error (la fuente consultada no lo da). El video dice «no se podía cambiar el espejo en órbita» (inferencia aceptada, no citada literalmente por las fuentes consultadas)."
+ ],
+ "fuentes": "Fuentes: NASA Science, «Hubble's Mirror Flaw» (https://science.nasa.gov/mission/hubble/overview/hubbles-mirror-flaw); ESA/Hubble, «History: The Spherical Aberration Problem» (https://esahubble.org/about/history/aberration_problem/).",
+ "voz_continuo": "El telescopio Hubble salió al espacio con un defecto en el espejo, y sus primeras imágenes salieron borrosas. Lo lanzaron el veinticuatro de abril de mil novecientos noventa. Dos meses después, la NASA anunció el problema. Los bordes del espejo estaban pulidos un poco demasiado planos: un error diez veces mayor que la tolerancia permitida. La causa fue un instrumento de medición mal armado mientras pulían el espejo: una lente estaba mal separada por un milímetro y tres décimas. No se podía cambiar el espejo en órbita. En diciembre de mil novecientos noventa y tres, astronautas instalaron COSTAR, que funcionó como unos anteojos. Con esa corrección, las imágenes se volvieron nítidas. Los instrumentos nuevos traían la corrección integrada, y COSTAR se retiró en dos mil nueve. Mándaselo a quien usa anteojos. Sigue a DatoPixel."
+}
