@@ -75,3 +75,4 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | SUBIDO - Tren ruedas conicas - 11-11-2026 | publicado en las 3 | publicado | publicado | publicado | 12/11/2026 10:06 |
 | Velero contra el viento - 26-11-2026 | incompleto | programado | pendiente | pendiente | 04/12/2026 14:00 |
 | Voyager 1 un dia luz - 28-11-2026 | programado | programado | programado | programado | 01/12/2026 16:00 |
+| Wilt Chamberlain 100 puntos sin television - 06-12-2026 | programado | programado | programado | programado | 14/12/2026 18:00 |
