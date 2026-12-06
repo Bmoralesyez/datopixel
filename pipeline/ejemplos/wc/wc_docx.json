@@ -1,0 +1,177 @@
+{
+ "titulo": "DatoPixel · Wilt Chamberlain y los 100 puntos sin televisión (Deporte)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Wilt Chamberlain anota 100 puntos el 2 de marzo de 1962 en Hershey (Warriors 169, Knicks 147), sin cobertura de televisión"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Cien puntos en un solo partido de la NBA. Pasó el dos de marzo de mil novecientos sesenta y dos, y casi nadie lo vio: no hubo televisión.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien juega básquetbol. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Sin televisión",
+   "Visual": "Cámara de televisión tachada con una X roja.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de gimnasio y público."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Hershey",
+   "Visual": "Estadio de hockey (hielo) con gradas que se llenan de espectadores (puntos morados).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de gimnasio y público."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "36/63 y 28/32",
+   "Visual": "Tres barras: 36 de 63 tiros de campo, 28 de 32 libres y una barra roja corta del 51 % de carrera.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de gimnasio y público."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Faltas",
+   "Visual": "Jugador alto morado con el balón y dos rivales azules; marcas rojas de falta.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de gimnasio y público."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "El tiro 100",
+   "Visual": "Balón hacia el aro; reloj rojo que se acorta; el público corre a la cancha.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de gimnasio y público."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "La foto del cartel",
+   "Visual": "Jugador con una hoja en blanco (el cartel) y una cámara con flash; cuadritos dorados.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente de gimnasio y público."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Cien puntos en un solo partido de la NBA. Pasó el dos de marzo de mil novecientos sesenta y dos, y casi nadie lo vio: no hubo televisión.",
+   "8.69 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Wilt Chamberlain lo hizo en Hershey, Pensilvania, ante cuatro mil ciento veinticuatro espectadores, en un estadio usado sobre todo para hockey.",
+   "8.02 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Metió treinta y seis de sesenta y tres tiros de campo y veintiocho de treinta y dos libres. En su carrera, acertaba cincuenta y uno por ciento de los libres.",
+   "9.47 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "En el último cuarto, los Knicks hacían faltas a otros jugadores para alejarle el balón, y los Warriors hacían faltas para recuperarlo.",
+   "7.62 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Llegó a cien con un tiro corto, a cuarenta y seis segundos del final, y el público invadió la cancha.",
+   "5.79 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "La famosa foto con el cartel de cien la tomó un fotógrafo de la agencia AP que estaba en las gradas. El cartel era una hoja de papel.",
+   "8.32 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien juega básquetbol. Sigue a DatoPixel.",
+   "4.13 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05; P3 1,10).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "¿Quién vio los 100 puntos de Wilt? 🏀📸",
+   "Descripción": "Wilt Chamberlain anotó 100 puntos en 1962 y casi nadie lo vio 👇 Mándaselo a quien juega básquetbol. Sígueme para más.",
+   "Hashtags": "#nba #wiltchamberlain #basquetbol #historia #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "Wilt Chamberlain: 100 puntos sin televisión, 1962 #Shorts",
+   "Descripción": "El 2 de marzo de 1962, Wilt Chamberlain anotó 100 puntos en un partido de la NBA en Hershey, Pensilvania (Warriors 169, Knicks 147), ante 4.124 espectadores y sin cobertura de televisión. Metió 36 de 63 tiros de campo y 28 de 32 libres, cuando su promedio de carrera en libres era de 51 %. En el último cuarto los Knicks hacían faltas a otros jugadores para alejarle el balón y los Warriors hacían faltas para recuperarlo. Llegó a 100 con un tiro corto a 46 segundos del final y el público invadió la cancha. La famosa foto con el cartel de 100 la tomó un fotógrafo de AP desde las gradas y el cartel era una hoja de papel. Mándaselo a quien juega básquetbol y sigue a DatoPixel. Activa las notificaciones.\\n\\n#Shorts #nba #wiltchamberlain #basquetbol #historia #datopixel",
+   "Tags de YouTube": "Wilt Chamberlain, 100 puntos, NBA, 1962, Hershey, Warriors, Knicks, historia del básquetbol, datos curiosos, DatoPixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título: usa esta frase como texto de portada) ¿Quién vio los 100 puntos de Wilt? 🏀",
+   "Descripción": "Wilt Chamberlain anotó 100 puntos en 1962 y casi nadie lo vio. Mándaselo a quien juega básquetbol. 🏀\\n\\nSíguenos para más ciencia e historia.",
+   "Hashtags": "#nba #wiltchamberlain #basquetbol #historia #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Quién vio los 100 puntos de Wilt? y 100 puntos y sin televisión) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "VERIFICACIÓN BUENA: NBA.com y History.com coinciden en todo lo usado.",
+  "Hecho: 2 de marzo de 1962, Hershey (Pensilvania), Warriors 169 – Knicks 147; 100 puntos; 36 de 63 tiros de campo y 28 de 32 libres. ✔ NBA.com (y History.com para los libres y el marcador).",
+  "Hecho: asistencia de 4.124 espectadores; el estadio se usaba sobre todo para hockey. ✔ History.com.",
+  "Hecho: no hubo televisión («There was no television coverage»). ✔ History.com. (Existe una grabación de radio parcial, pero ninguna fuente consultada la menciona; el video no habla de radio.)",
+  "Hecho: promedio de carrera en libres 51,1 %. ✔ History.com.",
+  "Hecho: en el cuarto período los Knicks hacían faltas a otros jugadores para alejar el balón de Chamberlain y los Warriors respondían con faltas; llegó a 100 con un tiro corto a 46 s del final tras un pase de Joe Ruklick; el público invadió la cancha. ✔ NBA.com.",
+  "Hecho: la foto del cartel «100» la tomó el fotógrafo de AP Paul Vathis, que estaba como aficionado en las gradas; el cartel era una hoja de papel. ✔ History.com.",
+  "No se verificó la fecha en una tercera fuente primaria; el video no menciona minutos jugados ni la grabación de radio."
+ ],
+ "fuentes": "Fuentes: NBA.com, «Wilt Chamberlain scores 100 points» (https://www.nba.com/history/top-moments/1962-wilt-chamberlain-100-points); History.com, «Wilt Chamberlain's epic evening» (https://www.history.com/articles/wilt-chamberlains-epic-evening).",
+ "voz_continuo": "Cien puntos en un solo partido de la NBA. Pasó el dos de marzo de mil novecientos sesenta y dos, y casi nadie lo vio: no hubo televisión. Wilt Chamberlain lo hizo en Hershey, Pensilvania, ante cuatro mil ciento veinticuatro espectadores, en un estadio usado sobre todo para hockey. Metió treinta y seis de sesenta y tres tiros de campo y veintiocho de treinta y dos libres. En su carrera, acertaba cincuenta y uno por ciento de los libres. En el último cuarto, los Knicks hacían faltas a otros jugadores para alejarle el balón, y los Warriors hacían faltas para recuperarlo. Llegó a cien con un tiro corto, a cuarenta y seis segundos del final, y el público invadió la cancha. La famosa foto con el cartel de cien la tomó un fotógrafo de la agencia AP que estaba en las gradas. El cartel era una hoja de papel. Mándaselo a quien juega básquetbol. Sigue a DatoPixel."
+}
