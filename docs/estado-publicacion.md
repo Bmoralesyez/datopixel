@@ -11,6 +11,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | SUBIDO - Arcoiris - 13-11-2026 | publicado en las 3 | publicado | publicado | publicado | 14/11/2026 18:03 |
 | Atari cartuchos enterrados - 24-11-2026 | incompleto | pendiente | pendiente | pendiente | 30/11/2026 14:00 |
 | Balon sin giro zigzag - 15-11-2026 | programado | programado | programado | programado | 23/11/2026 14:00 |
+| Bannister milla bajo cuatro minutos Oxford 1954 - 07-12-2026 | incompleto | pendiente | programado | programado | 16/12/2026 14:00 |
 | SUBIDO - Barco de acero flota - 13-11-2026 | publicado en las 3 | publicado | publicado | publicado | 20/11/2026 14:00 |
 | Basquetbol efecto tiro libre - 15-11-2026 | programado | programado | programado | programado | 25/11/2026 18:00 |
 | Bikila maraton descalzo Roma 1960 - 05-12-2026 | programado | programado | programado | programado | 13/12/2026 14:00 |
