@@ -127,6 +127,7 @@ NOMBRES = {
  "bannister": "bˈanisteɾ", "brasher": "bɾˈaʃeɾ", "chataway": "ʧˈatawei", "landy": "lˈandi", "john": "ʝˈon", "chris": "kɾˈis", "oxford": "ˈoksfoɾd",
  "brinicle": "bɾˈinikol", "bbc": "bˈe bˈe sˈe",
  "owens": "ˈowens", "jesse": "ʝˈesi", "ann": "ˈan", "arbor": "ˈaɾboɾ", "big": "bˈig",
+ "marey": "maɾˈei", "etienne": "etjˈen", "jules": "ʝˈul", "kane": "kˈan", "scher": "eskˈeɾ",
  "isner": "ˈisneɾ", "mahut": "maˈut", "wimbledon": "wˈimbeldon", "nicolas": "nikolˈas", "aces": "ˈejses",
  "abebe": "aβˈeβe", "bikila": "bikˈila", "rhadi": "ɾˈadi", "abdesselem": "aβðeselˈem", "axum": "ˈaksum", "constantino": "konstantˈino", "ben": "bˈen",
  "tiento": "tjˈento", "langenus": "laŋɡˈenus", "mánchester": "mˈanʧesteɾ", "centenario": "senteɴˈaɾjo",
