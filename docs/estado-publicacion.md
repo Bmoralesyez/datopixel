@@ -33,6 +33,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Frenada F1 - 22-11-2026 | incompleto | pendiente | pendiente | pendiente | 28/11/2026 14:00 |
 | GPS y relatividad - 13-11-2026 | programado | programado | programado | programado | 22/11/2026 18:00 |
 | SUBIDO - Gatos caen de pie - 12-11-2026 | publicado en las 3 | publicado | publicado | publicado | 15/11/2026 14:08 |
+| Gatos caen de pie fisica Marey 1894 - 08-12-2026 | incompleto | pendiente | programado | programado | 17/12/2026 18:00 |
 | Gran Hedor de Londres - 26-11-2026 | incompleto | programado | pendiente | pendiente | 03/12/2026 14:00 |
 | SUBIDO - Hielo - 09-11-2026 | publicado en las 3 | publicado | publicado | publicado | 11/11/2026 10:04 |
 | Hubble espejo defectuoso anteojos COSTAR - 06-12-2026 | programado | programado | programado | programado | 14/12/2026 14:00 |

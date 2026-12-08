@@ -5,5 +5,5 @@ Estados válidos: `pendiente`, `programado`, `publicado`. Cuando las 3 redes est
 | Plataforma | Estado | Fecha y hora (Santiago) | Herramienta | ID o enlace | Primer comentario |
 |---|---|---|---|---|---|
 | YouTube | pendiente | 17/12/2026 18:00 | Zapier (privado + publishAt) | PENDIENTE (Zapier throttled) | sin resolver |
-| TikTok | pendiente | 17/12/2026 18:00 | Zernio | PENDIENTE | no se puede |
-| Instagram | pendiente | 17/12/2026 18:00 | Zernio | PENDIENTE | pendiente (Windsor `create_comment`) |
+| TikTok | programado | 17/12/2026 18:00 | Zernio | 6b185ad00c8bee8b5f43ce1a | no se puede |
+| Instagram | programado | 17/12/2026 18:00 | Zernio | 6b185ad1eebbaee97b104208 | pendiente (Windsor `create_comment`) |
