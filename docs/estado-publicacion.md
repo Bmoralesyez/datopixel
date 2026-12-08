@@ -38,6 +38,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Hubble espejo defectuoso anteojos COSTAR - 06-12-2026 | programado | programado | programado | programado | 14/12/2026 14:00 |
 | Isner Mahut partido mas largo Wimbledon 2010 - 05-12-2026 | programado | programado | programado | programado | 13/12/2026 18:00 |
 | Javelina Uwe Hohn 104 metros y cambio de 1986 - 04-12-2026 | programado | programado | programado | programado | 08/12/2026 14:00 |
+| Jesse Owens 45 minutos Ann Arbor 1935 - 08-12-2026 | incompleto | pendiente | programado | programado | 17/12/2026 14:00 |
 | Kipchoge maraton bajo dos horas no es record - 04-12-2026 | programado | programado | programado | programado | 10/12/2026 14:00 |
 | SUBIDO - Luna - 10-11-2026 | publicado en las 3 | publicado | publicado | publicado | 10/11/2026 21:04 |
 | Luna cara oculta - 15-11-2026 | incompleto | pendiente | pendiente | pendiente |  |
