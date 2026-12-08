@@ -16,6 +16,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Basquetbol efecto tiro libre - 15-11-2026 | programado | programado | programado | programado | 25/11/2026 18:00 |
 | Bikila maraton descalzo Roma 1960 - 05-12-2026 | programado | programado | programado | programado | 13/12/2026 14:00 |
 | Bob Beamon salto largo Mexico 1968 - 02-12-2026 | programado | programado | programado | programado | 06/12/2026 14:00 |
+| Brinicle dedo de hielo bajo el mar - 08-12-2026 | incompleto | pendiente | programado | programado | 16/12/2026 18:00 |
 | Bumeran - 15-11-2026 | programado | programado | programado | programado | 23/11/2026 18:00 |
 | SUBIDO - Cielo azul - 12-11-2026 | publicado en las 3 | publicado | publicado | publicado | 13/11/2026 10:04 |
 | SUBIDO - Como vuelan los aviones - 12-11-2026 | publicado en las 3 | publicado | publicado | publicado | 13/11/2026 18:04 |
