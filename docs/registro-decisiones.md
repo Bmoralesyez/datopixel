@@ -208,3 +208,5 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 08/12 23:30: nuevo video "Balón NFL espiral física Tim Gay" (deporte/física de la técnica), cupo 17/12 18:00, TT/IG programados (verificación media: 2 fuentes, UNL y OSTI). Se añadieron nombres a NOMBRES (tim, gay, willie, moss, richard, price, nebraska, american, journal, physics, nfl).
 
 - 08/12 23:50: video "Saque flotante de voleibol" (deporte/física de la técnica), cupo 18/12 14:00, TT/IG programados (verificación media: Frontiers/PMC 2020 + ScienceDaily/Tsukuba 2019). Nombres añadidos a NOMBRES: tsukuba, asai. YouTube pendientes: Owens (17/12 14:00), Espiral NFL (17/12 18:00), Saque flotante (18/12 14:00). Siguiente cupo libre: 18/12 18:00.
+
+- 09/12 00:10: video "Petricor, olor a lluvia" (ciencia/química), cupo 18/12 18:00, TT/IG programados (verificación media: Wikipedia + Smithsonian sobre estudio MIT 2015). Añadidos a NOMBRES: bear, joy, thomas, mit. YouTube pendientes: Owens (17/12 14:00), Espiral NFL (17/12 18:00), Saque flotante (18/12 14:00), Petricor (18/12 18:00). Siguiente cupo libre: 19/12 14:00 (deporte).

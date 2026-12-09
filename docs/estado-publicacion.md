@@ -64,6 +64,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Pelotas de golf hoyuelos - 13-11-2026 | programado | programado | programado | programado | 22/11/2026 14:00 |
 | Peloton ciclista estela - 25-11-2026 | incompleto | programado | pendiente | pendiente | 02/12/2026 14:00 |
 | SUBIDO - Pendulo de Foucault - 13-11-2026 | publicado en las 3 | publicado | publicado | publicado | 21/11/2026 14:00 |
+| Petricor olor a lluvia - 09-12-2026 | incompleto | pendiente | programado | programado | 18/12/2026 18:00 |
 | Phelps gana por una centesima Pekin 2008 - 04-12-2026 | programado | programado | programado | programado | 07/12/2026 14:00 |
 | Pong primera maquina monedas - 26-11-2026 | incompleto | programado | pendiente | pendiente | 04/12/2026 18:00 |
 | Positron antimateria atrapado meses - 29-11-2026 | programado | programado | programado | programado | 03/12/2026 16:00 |
