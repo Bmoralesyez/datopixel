@@ -10,13 +10,14 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Apolo 13 parte 2 navegar con la sombra de la Tierra - 03-12-2026 | programado | programado | programado | programado | 08/12/2026 18:00 |
 | SUBIDO - Arcoiris - 13-11-2026 | publicado en las 3 | publicado | publicado | publicado | 14/11/2026 18:03 |
 | Atari cartuchos enterrados - 24-11-2026 | incompleto | pendiente | pendiente | pendiente | 30/11/2026 14:00 |
+| Balon NFL espiral fisica Tim Gay - 08-12-2026 | incompleto | pendiente | programado | programado | 17/12/2026 18:00 |
 | Balon sin giro zigzag - 15-11-2026 | programado | programado | programado | programado | 23/11/2026 14:00 |
-| Bannister milla bajo cuatro minutos Oxford 1954 - 07-12-2026 | incompleto | pendiente | programado | programado | 16/12/2026 14:00 |
+| Bannister milla bajo cuatro minutos Oxford 1954 - 07-12-2026 | programado | programado | programado | programado | 16/12/2026 14:00 |
 | SUBIDO - Barco de acero flota - 13-11-2026 | publicado en las 3 | publicado | publicado | publicado | 20/11/2026 14:00 |
 | Basquetbol efecto tiro libre - 15-11-2026 | programado | programado | programado | programado | 25/11/2026 18:00 |
 | Bikila maraton descalzo Roma 1960 - 05-12-2026 | programado | programado | programado | programado | 13/12/2026 14:00 |
 | Bob Beamon salto largo Mexico 1968 - 02-12-2026 | programado | programado | programado | programado | 06/12/2026 14:00 |
-| Brinicle dedo de hielo bajo el mar - 08-12-2026 | incompleto | pendiente | programado | programado | 16/12/2026 18:00 |
+| Brinicle dedo de hielo bajo el mar - 08-12-2026 | programado | programado | programado | programado | 16/12/2026 18:00 |
 | Bumeran - 15-11-2026 | programado | programado | programado | programado | 23/11/2026 18:00 |
 | SUBIDO - Cielo azul - 12-11-2026 | publicado en las 3 | publicado | publicado | publicado | 13/11/2026 10:04 |
 | SUBIDO - Como vuelan los aviones - 12-11-2026 | publicado en las 3 | publicado | publicado | publicado | 13/11/2026 18:04 |
@@ -44,10 +45,10 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Luna cara oculta - 15-11-2026 | incompleto | pendiente | pendiente | pendiente |  |
 | SUBIDO - Luna gigante horizonte - 14-11-2026 | publicado en las 3 | publicado | publicado | publicado | 19/11/2026 21:11 |
 | Luna se aleja - 15-11-2026 | programado | programado | programado | programado | 26/11/2026 18:00 |
-| Maradona gol del siglo estadio Azteca 1986 - 06-12-2026 | incompleto | pendiente | programado | programado | 15/12/2026 18:00 |
+| Maradona gol del siglo estadio Azteca 1986 - 06-12-2026 | programado | programado | programado | programado | 15/12/2026 18:00 |
 | Marie Curie cuadernos radiactivos - 04-12-2026 | programado | programado | programado | programado | 09/12/2026 18:00 |
 | Martillo y pluma en la Luna Apolo 15 - 30-11-2026 | programado | programado | programado | programado | 05/12/2026 18:00 |
-| Mecanismo de Antikythera maquina de engranajes - 06-12-2026 | incompleto | pendiente | programado | programado | 15/12/2026 14:00 |
+| Mecanismo de Antikythera maquina de engranajes - 06-12-2026 | programado | programado | programado | programado | 15/12/2026 14:00 |
 | Mensaje por gravedad a traves de un muro - 29-11-2026 | programado | programado | programado | programado | 02/12/2026 16:00 |
 | SUBIDO - Microondas - 14-11-2026 | publicado en las 3 | publicado | publicado | publicado | 15/11/2026 10:04 |
 | Microondas parte 2 uvas plasma - 25-11-2026 | incompleto | programado | pendiente | pendiente | 01/12/2026 18:00 |
