@@ -73,6 +73,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Salida en falso Devon Allen y Bolt - 04-12-2026 | programado | programado | programado | programado | 11/12/2026 14:00 |
 | Salto Fosbury - 21-11-2026 | programado | programado | programado | programado | 27/11/2026 14:00 |
 | Salto de esqui V - 23-11-2026 | incompleto | pendiente | pendiente | pendiente | 29/11/2026 18:00 |
+| Saque flotante voleibol fisica - 08-12-2026 | incompleto | pendiente | programado | programado | 18/12/2026 14:00 |
 | Semmelweis lavado de manos - 24-11-2026 | incompleto | programado | pendiente | pendiente | 01/12/2026 14:00 |
 | Space Invaders acelera - 14-11-2026 | programado | programado | programado | programado | 21/11/2026 18:00 |
 | SUBIDO - Tetris - 09-11-2026 | publicado en las 3 | publicado | publicado | publicado | 09/11/2026 21:04 |
