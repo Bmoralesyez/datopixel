@@ -126,7 +126,7 @@ NOMBRES = {
  "phelps": "fˈelps", "cavic": "ʧˈavik", "haise": "xˈejs", "swigert": "swˈigeɾt", "lovell": "lˈoβel", "fred": "fɾˈed", "jack": "ʝˈak",
  "bannister": "bˈanisteɾ", "brasher": "bɾˈaʃeɾ", "chataway": "ʧˈatawei", "landy": "lˈandi", "john": "ʝˈon", "chris": "kɾˈis", "oxford": "ˈoksfoɾd",
  "tim": "tˈim", "gay": "ɡˈei", "willie": "wˈili", "moss": "mˈos", "richard": "ɾˈiʧaɾd", "price": "pɾˈajs", "nebraska": "neβɾˈaska", "american": "amˈeɾikan", "journal": "ʝˈoɾnal", "physics": "fˈisiks", "nfl": "ˈene ˈefe ˈele",
- "tsukuba": "tsukˈuβa", "asai": "asˈai", "brinicle": "bɾˈinikol", "bbc": "bˈe bˈe sˈe",
+ "tsukuba": "tsukˈuβa", "asai": "asˈai", "bear": "bˈeɾ", "joy": "ʝˈoi", "thomas": "tˈomas", "mit": "ˈeme ˈi tˈe", "brinicle": "bɾˈinikol", "bbc": "bˈe bˈe sˈe",
  "owens": "ˈowens", "jesse": "ʝˈesi", "ann": "ˈan", "arbor": "ˈaɾboɾ", "big": "bˈig",
  "marey": "maɾˈei", "etienne": "etjˈen", "jules": "ʝˈul", "kane": "kˈan", "scher": "eskˈeɾ",
  "isner": "ˈisneɾ", "mahut": "maˈut", "wimbledon": "wˈimbeldon", "nicolas": "nikolˈas", "aces": "ˈejses",
