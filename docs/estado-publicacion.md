@@ -15,6 +15,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Bannister milla bajo cuatro minutos Oxford 1954 - 07-12-2026 | programado | programado | programado | programado | 16/12/2026 14:00 |
 | SUBIDO - Barco de acero flota - 13-11-2026 | publicado en las 3 | publicado | publicado | publicado | 20/11/2026 14:00 |
 | Basquetbol efecto tiro libre - 15-11-2026 | programado | programado | programado | programado | 25/11/2026 18:00 |
+| Berkoff natacion espalda bajo el agua - 10-12-2026 | incompleto | pendiente | programado | programado | 20/12/2026 14:00 |
 | Bikila maraton descalzo Roma 1960 - 05-12-2026 | programado | programado | programado | programado | 13/12/2026 14:00 |
 | Bob Beamon salto largo Mexico 1968 - 02-12-2026 | programado | programado | programado | programado | 06/12/2026 14:00 |
 | Brinicle dedo de hielo bajo el mar - 08-12-2026 | programado | programado | programado | programado | 16/12/2026 18:00 |
