@@ -10,7 +10,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Apolo 13 parte 2 navegar con la sombra de la Tierra - 03-12-2026 | programado | programado | programado | programado | 08/12/2026 18:00 |
 | SUBIDO - Arcoiris - 13-11-2026 | publicado en las 3 | publicado | publicado | publicado | 14/11/2026 18:03 |
 | Atari cartuchos enterrados - 24-11-2026 | incompleto | pendiente | pendiente | pendiente | 30/11/2026 14:00 |
-| Balon NFL espiral fisica Tim Gay - 08-12-2026 | incompleto | pendiente | programado | programado | 17/12/2026 18:00 |
+| Balon NFL espiral fisica Tim Gay - 08-12-2026 | programado | programado | programado | programado | 17/12/2026 18:00 |
 | Balon sin giro zigzag - 15-11-2026 | programado | programado | programado | programado | 23/11/2026 14:00 |
 | Bannister milla bajo cuatro minutos Oxford 1954 - 07-12-2026 | programado | programado | programado | programado | 16/12/2026 14:00 |
 | SUBIDO - Barco de acero flota - 13-11-2026 | publicado en las 3 | publicado | publicado | publicado | 20/11/2026 14:00 |
@@ -56,7 +56,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Moneda girando - 15-11-2026 | programado | programado | programado | programado | 24/11/2026 18:00 |
 | Mundial 1930 final dos balones leyenda - 05-12-2026 | programado | programado | programado | programado | 12/12/2026 18:00 |
 | Nadia Comaneci primer 10 perfecto marcador 1-00 - 05-12-2026 | programado | programado | programado | programado | 12/12/2026 14:00 |
-| Ollie skate fisica Gelfand - 10-12-2026 | incompleto | pendiente | programado | programado | 19/12/2026 14:00 |
+| Ollie skate fisica Gelfand - 10-12-2026 | programado | programado | programado | programado | 19/12/2026 14:00 |
 | SUBIDO - Pac-Man - 09-11-2026 | publicado en las 3 | publicado | publicado | publicado | 09/11/2026 23:03 |
 | Pale Blue Dot Voyager - 24-11-2026 | incompleto | programado | pendiente | pendiente | 30/11/2026 18:00 |
 | Paradoja de Olbers noche oscura - 25-11-2026 | incompleto | programado | pendiente | pendiente | 02/12/2026 18:00 |
@@ -65,7 +65,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Pelotas de golf hoyuelos - 13-11-2026 | programado | programado | programado | programado | 22/11/2026 14:00 |
 | Peloton ciclista estela - 25-11-2026 | incompleto | programado | pendiente | pendiente | 02/12/2026 14:00 |
 | SUBIDO - Pendulo de Foucault - 13-11-2026 | publicado en las 3 | publicado | publicado | publicado | 21/11/2026 14:00 |
-| Petricor olor a lluvia - 09-12-2026 | incompleto | pendiente | programado | programado | 18/12/2026 18:00 |
+| Petricor olor a lluvia - 09-12-2026 | programado | programado | programado | programado | 18/12/2026 18:00 |
 | Phelps gana por una centesima Pekin 2008 - 04-12-2026 | programado | programado | programado | programado | 07/12/2026 14:00 |
 | Pong primera maquina monedas - 26-11-2026 | incompleto | programado | pendiente | pendiente | 04/12/2026 18:00 |
 | Positron antimateria atrapado meses - 29-11-2026 | programado | programado | programado | programado | 03/12/2026 16:00 |
@@ -75,7 +75,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Salida en falso Devon Allen y Bolt - 04-12-2026 | programado | programado | programado | programado | 11/12/2026 14:00 |
 | Salto Fosbury - 21-11-2026 | programado | programado | programado | programado | 27/11/2026 14:00 |
 | Salto de esqui V - 23-11-2026 | incompleto | pendiente | pendiente | pendiente | 29/11/2026 18:00 |
-| Saque flotante voleibol fisica - 08-12-2026 | incompleto | pendiente | programado | programado | 18/12/2026 14:00 |
+| Saque flotante voleibol fisica - 08-12-2026 | programado | programado | programado | programado | 18/12/2026 14:00 |
 | Semmelweis lavado de manos - 24-11-2026 | incompleto | programado | pendiente | pendiente | 01/12/2026 14:00 |
 | Space Invaders acelera - 14-11-2026 | programado | programado | programado | programado | 21/11/2026 18:00 |
 | SUBIDO - Tetris - 09-11-2026 | publicado en las 3 | publicado | publicado | publicado | 09/11/2026 21:04 |
