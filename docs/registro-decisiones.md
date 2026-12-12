@@ -222,3 +222,5 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 12/12 03:10: YouTube subido (privado + publishAt) para Teflón (iiYkVPadF-Q) y Berkoff (qsR8ShLxJbw). Sin videos pendientes en YouTube. Siguiente cupo libre: 20/12 18:00 (no deporte).
 
 - 12/12 04:10: video "Luciérnaga y la luz fría" (ciencia/química, gancho: luz tan fría que un foco destruiría su órgano luminoso), cupo 20/12 18:00; YouTube Or1FGYTzVk0, TT 6b1ce5bed5b461b2c05e4be6, IG 6b1ce5c0197041d7425df3ad. Verificación media (2 notas de Scientific American; no se leyó el artículo de Science; no se cita el ion ni el % de eficiencia). Sin pendientes en YouTube. Siguiente cupo libre: 21/12 14:00 (deporte; ya van 18/12-20/12 con 4 deportes en 5 cupos, 21/12 puede ser deporte o actualidad).
+
+- 12/12 12:58 PFAS (actualidad, 13/12 16:00): programado en las 3 redes. Error: copié el video mientras mk_final aún escribía (truncado, 2 MiB) y la primera subida a YouTube falló; lección: verificar con ffprobe la duración de video.mp4 antes de subir. Verificación media-buena (ASU 19/10 + ScienceDaily 7/12; PNAS no leído).

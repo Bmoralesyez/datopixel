@@ -59,6 +59,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Mundial 1930 final dos balones leyenda - 05-12-2026 | programado | programado | programado | programado | 12/12/2026 18:00 |
 | Nadia Comaneci primer 10 perfecto marcador 1-00 - 05-12-2026 | programado | programado | programado | programado | 12/12/2026 14:00 |
 | Ollie skate fisica Gelfand - 10-12-2026 | programado | programado | programado | programado | 19/12/2026 14:00 |
+| PFAS quimicos eternos membrana paladio - 12-12-2026 | programado | programado | programado | programado | 13/12/2026 16:00 |
 | SUBIDO - Pac-Man - 09-11-2026 | publicado en las 3 | publicado | publicado | publicado | 09/11/2026 23:03 |
 | Pale Blue Dot Voyager - 24-11-2026 | incompleto | programado | pendiente | pendiente | 30/11/2026 18:00 |
 | Paradoja de Olbers noche oscura - 25-11-2026 | incompleto | programado | pendiente | pendiente | 02/12/2026 18:00 |
