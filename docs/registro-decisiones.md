@@ -226,3 +226,5 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 12/12 12:58 PFAS (actualidad, 13/12 16:00): programado en las 3 redes. Error: copié el video mientras mk_final aún escribía (truncado, 2 MiB) y la primera subida a YouTube falló; lección: verificar con ffprobe la duración de video.mp4 antes de subir. Verificación media-buena (ASU 19/10 + ScienceDaily 7/12; PNAS no leído).
 
 - 12/12 16:00 Bumerán (deporte/física, gancho: palo curvo que vuelve a la mano), cupo 21/12 14:00. Fuentes: Penn State (Maughmer) y HyperPhysics; verificación media (sin cifras). Video verificado con ffprobe antes de subir.
+
+- 12/12 16:30 Deep Blue vs Kasparov (historia/tecnología, gancho: jugada sin sentido por un error), cupo 21/12 18:00. Fuentes: NPR, NBC, IBM; verificación media (testimonio de Campbell; el equipo de Kasparov lo niega). YouTube PENDIENTE (throttled): reintentar con SHA 29a18cc9e7b57b9212d64815dd63079cf592735b, publish_at 2026-12-21T18:00:00-03:00.
