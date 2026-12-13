@@ -231,3 +231,5 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 
 - 13/12 20:40 Jabalina (Uwe Hohn, deporte), cupo 22/12 14:00. World Athletics y Olympics.com (discrepan 3 vs 4 cm: el video dice «unos centímetros»). Deep Blue subido a YouTube (vQm1PcLijmc). YouTube de la jabalina pendiente: SHA 9ec4cdeb6fe731ef4bc1f0c65bb8c72050950583, publish_at 2026-12-22T14:00:00-03:00.
 - 13/12 20:45 Jabalina subida a YouTube (rJvObA9hmC0). Sin pendientes de YouTube. Siguiente cupo libre: 22/12 18:00.
+
+- 13/12 21:30 Enigma (historia, 2.º de la semana 21/12), cupo 22/12 18:00. Fuentes: Wikipedia (Cryptanalysis of the Enigma) y Mental Floss; verificación buena. Programado en las 3 redes. Siguiente cupo libre: 23/12 14:00 (deporte).
