@@ -230,3 +230,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 12/12 16:30 Deep Blue vs Kasparov (historia/tecnología, gancho: jugada sin sentido por un error), cupo 21/12 18:00. Fuentes: NPR, NBC, IBM; verificación media (testimonio de Campbell; el equipo de Kasparov lo niega). YouTube PENDIENTE (throttled): reintentar con SHA 29a18cc9e7b57b9212d64815dd63079cf592735b, publish_at 2026-12-21T18:00:00-03:00.
 
 - 13/12 20:40 Jabalina (Uwe Hohn, deporte), cupo 22/12 14:00. World Athletics y Olympics.com (discrepan 3 vs 4 cm: el video dice «unos centímetros»). Deep Blue subido a YouTube (vQm1PcLijmc). YouTube de la jabalina pendiente: SHA 9ec4cdeb6fe731ef4bc1f0c65bb8c72050950583, publish_at 2026-12-22T14:00:00-03:00.
+- 13/12 20:45 Jabalina subida a YouTube (rJvObA9hmC0). Sin pendientes de YouTube. Siguiente cupo libre: 22/12 18:00.

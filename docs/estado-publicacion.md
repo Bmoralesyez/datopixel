@@ -25,7 +25,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | SUBIDO - Como vuelan los aviones - 12-11-2026 | publicado en las 3 | publicado | publicado | publicado | 13/11/2026 18:04 |
 | Concreto romano que se cura solo Panteon - 02-12-2026 | programado | programado | programado | programado | 06/12/2026 18:00 |
 | Curling por que se curva la piedra y se barre - 04-12-2026 | programado | programado | programado | programado | 09/12/2026 14:00 |
-| Deep Blue Kasparov 1997 jugada al azar - 12-12-2026 | incompleto | pendiente | programado | programado | 21/12/2026 18:00 |
+| Deep Blue Kasparov 1997 jugada al azar - 12-12-2026 | programado | programado | programado | programado | 21/12/2026 18:00 |
 | Duplantis garrocha record 6-31 y fisica del salto - 04-12-2026 | programado | programado | programado | programado | 10/12/2026 18:00 |
 | Eclipse 1919 Einstein - 22-11-2026 | incompleto | pendiente | pendiente | pendiente | 27/11/2026 18:00 |
 | SUBIDO - Efecto Doppler - 12-11-2026 | publicado en las 3 | publicado | publicado | publicado | 14/11/2026 14:09 |
@@ -41,6 +41,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | SUBIDO - Hielo - 09-11-2026 | publicado en las 3 | publicado | publicado | publicado | 11/11/2026 10:04 |
 | Hubble espejo defectuoso anteojos COSTAR - 06-12-2026 | programado | programado | programado | programado | 14/12/2026 14:00 |
 | Isner Mahut partido mas largo Wimbledon 2010 - 05-12-2026 | programado | programado | programado | programado | 13/12/2026 18:00 |
+| Jabalina Uwe Hohn 104 metros rediseno - 13-12-2026 | programado | programado | programado | programado | 22/12/2026 14:00 |
 | Javelina Uwe Hohn 104 metros y cambio de 1986 - 04-12-2026 | programado | programado | programado | programado | 08/12/2026 14:00 |
 | Jesse Owens 45 minutos Ann Arbor 1935 - 08-12-2026 | programado | programado | programado | programado | 17/12/2026 14:00 |
 | Kipchoge maraton bajo dos horas no es record - 04-12-2026 | programado | programado | programado | programado | 10/12/2026 14:00 |
