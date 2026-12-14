@@ -19,6 +19,7 @@ Generado con `python3 scripts/publicacion.py indice`. El detalle de cada video e
 | Bikila maraton descalzo Roma 1960 - 05-12-2026 | programado | programado | programado | programado | 13/12/2026 14:00 |
 | Billar regla de 90 grados - 13-12-2026 | programado | programado | programado | programado | 23/12/2026 14:00 |
 | Bob Beamon salto largo Mexico 1968 - 02-12-2026 | programado | programado | programado | programado | 06/12/2026 14:00 |
+| Bobsled fisica 145 kmh sin motor - 14-12-2026 | programado | programado | programado | programado | 23/12/2026 18:00 |
 | Brinicle dedo de hielo bajo el mar - 08-12-2026 | programado | programado | programado | programado | 16/12/2026 18:00 |
 | Bumeran - 15-11-2026 | programado | programado | programado | programado | 23/11/2026 18:00 |
 | Bumeran fisica por que vuelve - 12-12-2026 | programado | programado | programado | programado | 21/12/2026 14:00 |

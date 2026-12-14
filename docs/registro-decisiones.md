@@ -235,3 +235,5 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 13/12 21:30 Enigma (historia, 2.º de la semana 21/12), cupo 22/12 18:00. Fuentes: Wikipedia (Cryptanalysis of the Enigma) y Mental Floss; verificación buena. Programado en las 3 redes. Siguiente cupo libre: 23/12 14:00 (deporte).
 
 - 13/12 22:10 Billar regla de 90° (deporte), cupo 23/12 14:00. Fuentes: wiki MIT y arXiv (Kim, modelo teórico); la página de Colorado State no abrió; verificación buena. Programado en las 3 redes. Siguiente cupo libre: 23/12 18:00 (≤1 más de historia/ingeniería/videojuegos esta semana, o actualidad).
+
+- 14/12 01:30 Bobsled (deporte), cupo 23/12 18:00. Fuentes: Goff (Smithsonian/PBS, misma nota) + Univ. de Nebraska (cita de Tim Gay); verificación media. Programado en las 3 redes. Siguiente cupo libre: 24/12 14:00 (deporte); la semana 21/12 ya tiene 2 de historia (Deep Blue, Enigma).
