@@ -8,8 +8,9 @@ norm(){ iconv -f utf-8 -t ascii//TRANSLIT 2>/dev/null | tr 'A-Z' 'a-z'; }
 hit=0
 for k in "$@"; do
   kk=$(printf '%s' "$k" | norm)
+  alt=$(printf '%s' "$kk" | sed "s/b/v/g;s/j/g/g")
   echo "== $k"
-  ls DatoPixel | norm | paste -d'|' - <(ls DatoPixel) | grep -F "$kk" | cut -d'|' -f2 | sed 's/^/  carpeta: /' && true
+  ls DatoPixel | norm | paste -d'|' - <(ls DatoPixel) | grep -E -e "$(printf '%s' "$kk" | sed 's/[bv]/[bv]/g;s/[jg]/[jg]/g')" | cut -d'|' -f2 | sed 's/^/  carpeta: /' && true
   grep -in -- "$k" docs/registro-decisiones.md | cut -c1-160 | sed 's/^/  registro: /'
 done | tee /tmp/tema_existe.out
 if grep -qE "carpeta:|registro:" /tmp/tema_existe.out; then echo "-> HAY COINCIDENCIAS: revisar antes de elegir el tema"; else echo "-> sin coincidencias"; fi
