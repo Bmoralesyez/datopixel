@@ -251,3 +251,5 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 16/12: Video «Pit stop F1 1,80 s» (24/12 18:00, deporte). TT 6b230020d7b7bb1d65e21d7e, IG 6b2300226e7c57b343ded624. YouTube pendiente. Plan pedido por el usuario: 25/12 Navidad (14:00 renos UV/nariz de Rodolfo; 18:00 copos de nieve), 30/12 fuegos artificiales + calendario de Julio César, 31/12 segundo intercalar + un deporte.
 
 - 16/12: Video «Renos, ojos y ultravioleta» (Navidad, 25/12 14:00). TT 6b2301c5a2253200ceee4470, IG 6b2301c623818d0487df8464. YouTube pendiente. Falta: 25/12 18:00 copos de nieve, 30/12 y 31/12.
+
+- 16/12: Video «Copos de nieve» (Navidad, 25/12 18:00). TT 6b230e4101a5bd4f32b6875f, IG 6b230e42455ef78b63d37638. YouTube pendiente. Nota técnica: escenas con muchos puntos (copos) tardan ~25 min en renderizar con 2 CPU; para 30/12 y 31/12 usar escenas ligeras o renderizar de a pocas en paralelo. Falta: 30/12 y 31/12 (14:00 y 18:00).
