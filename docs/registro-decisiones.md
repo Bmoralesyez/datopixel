@@ -249,3 +249,5 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 16/12: Video «Hockey slapshot» (22/12 14:00, deporte). TikTok 6b22fe04e5cfdbaf3849b04d, Instagram 6b22fe05dd28c7616160caff. YouTube sigue sin conexión (Windsor solo muestra instagram). Cupos TT/IG cubiertos hasta 24/12 14:00; siguiente libre: 24/12 18:00.
 
 - 16/12: Video «Pit stop F1 1,80 s» (24/12 18:00, deporte). TT 6b230020d7b7bb1d65e21d7e, IG 6b2300226e7c57b343ded624. YouTube pendiente. Plan pedido por el usuario: 25/12 Navidad (14:00 renos UV/nariz de Rodolfo; 18:00 copos de nieve), 30/12 fuegos artificiales + calendario de Julio César, 31/12 segundo intercalar + un deporte.
+
+- 16/12: Video «Renos, ojos y ultravioleta» (Navidad, 25/12 14:00). TT 6b2301c5a2253200ceee4470, IG 6b2301c623818d0487df8464. YouTube pendiente. Falta: 25/12 18:00 copos de nieve, 30/12 y 31/12.
