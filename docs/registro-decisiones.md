@@ -247,3 +247,5 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 15/12: Video «Arquería, paradoja del arquero» (21/12 14:00, deporte). TikTok 6b21cd3431a6c9a9f71bfc1c, Instagram 6b21cd3647fc9e3cfce2a00b. YouTube pendiente (sin conexión). Cifras (13 ms, 85 Hz, >200 km/h) de un arco medido; verificación media en cifras, buena en mecanismo.
 
 - 16/12: Video «Hockey slapshot» (22/12 14:00, deporte). TikTok 6b22fe04e5cfdbaf3849b04d, Instagram 6b22fe05dd28c7616160caff. YouTube sigue sin conexión (Windsor solo muestra instagram). Cupos TT/IG cubiertos hasta 24/12 14:00; siguiente libre: 24/12 18:00.
+
+- 16/12: Video «Pit stop F1 1,80 s» (24/12 18:00, deporte). TT 6b230020d7b7bb1d65e21d7e, IG 6b2300226e7c57b343ded624. YouTube pendiente. Plan pedido por el usuario: 25/12 Navidad (14:00 renos UV/nariz de Rodolfo; 18:00 copos de nieve), 30/12 fuegos artificiales + calendario de Julio César, 31/12 segundo intercalar + un deporte.
