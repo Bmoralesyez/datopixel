@@ -253,3 +253,5 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 16/12: Video «Renos, ojos y ultravioleta» (Navidad, 25/12 14:00). TT 6b2301c5a2253200ceee4470, IG 6b2301c623818d0487df8464. YouTube pendiente. Falta: 25/12 18:00 copos de nieve, 30/12 y 31/12.
 
 - 16/12: Video «Copos de nieve» (Navidad, 25/12 18:00). TT 6b230e4101a5bd4f32b6875f, IG 6b230e42455ef78b63d37638. YouTube pendiente. Nota técnica: escenas con muchos puntos (copos) tardan ~25 min en renderizar con 2 CPU; para 30/12 y 31/12 usar escenas ligeras o renderizar de a pocas en paralelo. Falta: 30/12 y 31/12 (14:00 y 18:00).
+
+- 18/12: Zapier YouTube vuelve a funcionar. Subidos (privado + publishAt): arquería VLn4TNHcwtE (21/12 14:00), hockey 0J0xlefDTvY (22/12 14:00), pit stop LyykdmZU4ig (24/12 18:00), renos 88lcGr7HW28 (25/12 14:00), copos ChgMWL8Jp0w (25/12 18:00). Pendiente en YouTube: borrar duplicados N73u4Dh_674 y rJvObA9hmC0 (el usuario, en Studio; se podría intentar por API mutating). Fuegos artificiales (30/12 14:00) en render.
