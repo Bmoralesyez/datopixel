@@ -261,3 +261,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 18/12: Biles Yurchenko doble pica (31/12 14:00, deporte): TT 6b258d39382556a63d29b59c, IG 6b258d3b382556a63d29b5a7. YouTube pendiente (throttled; SHA 104708d). Falta 31/12 18:00 segundo intercalar (actualidad: CGPM 15/10/2026 acordó fin de segundos intercalares desde 20/05/2027; fuentes Euronews, Al Jazeera, Wikipedia).
 
 - 18/12: Segundo intercalar (31/12 18:00, actualidad): TT 6b258f341999e74986d3bab2, IG 6b258f36aec4b13939c1a654 (SHA 782ce39). Plan de Navidad/Año Nuevo completo en TT/IG hasta 31/12 18:00. YouTube PENDIENTE para 30/12 14:00 (SHA ac088a7), 30/12 18:00 (ed3ae15), 31/12 14:00 (104708d), 31/12 18:00 (782ce39): Zapier "throttled" persistente; reintentar. Siguiente análisis: 31/12.
+- 19/12 03:30: nuevo video "Roberto Carlos tiro libre 1997" (deporte/física, verificación media-buena: NBC + Physics World), cupo 01/01/2027 14:00.
