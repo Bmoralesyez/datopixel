@@ -267,3 +267,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 19/12 18:50: nuevo video "Champán burbujas física" (ciencia/física, verificación buena: Physics World + Scientific American), cupo 01/01/2027 18:00. Gatos caen de pie descartado por duplicado (tema_existe). YouTube pendiente: Calendario, Biles, Segundo intercalar, Champán (Zapier throttled).
 - 19/12 19:10: nuevo video "Penal 11 metros arquero reacción" (deporte/física, verificación media-buena: PMC + Phys.org; <0,5 s es cálculo propio), cupo 02/01/2027 14:00.
 - 19/12 19:20: Penal TT 6b26fc9dae97ce518023b5bf, IG 6b26fc9eae97ce518023b5c9 (SHA c3d0da3). Champán TT 6b26f9515202892efc1a2d8a, IG 6b26f953317b2f2552211656. YouTube pendiente: Calendario, Biles, Segundo intercalar, Champán, Penal (throttled).
+- 19/12 19:45: nuevo video "Pulpo tres corazones sangre azul" (ciencia/biología, verificación buena: Smithsonian + Live Science), cupo 02/01/2027 18:00.
