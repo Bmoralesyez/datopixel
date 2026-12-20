@@ -271,3 +271,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 19/12 19:55: Pulpo TT 6b27007510c5f80223b25711, IG 6b270077cd73dfeb4d85a0d8 (SHA d537b7b). YouTube pendiente (throttled): Calendario, Biles, Segundo intercalar, Champán, Penal, Pulpo.
 - 20/12 00:10: nuevo video "Boxeo fuerza del golpe" (deporte/biomecánica, verificación media: Frontiers 2022 con 16 boxeadores + Notre Dame; no se leyó el texto completo), cupo 03/01/2027 14:00. Se añadió 'newtons' a kokoro_es.
 - 20/12 00:20: Boxeo TT 6b2787457c5aac13bfb5b601, IG 6b278746ae2a8381944756ca (SHA 9474947). YouTube pendiente: Calendario, Biles, Segundo intercalar, Champán, Penal, Pulpo, Boxeo (429/throttled).
+- 20/12 00:30: YouTube subido: Calendario Julio César (Q7vei1LG4lg). Pendientes: Biles, Segundo intercalar, Champán, Penal, Pulpo, Boxeo.
