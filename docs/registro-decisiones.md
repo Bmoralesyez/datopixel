@@ -280,3 +280,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 21/12 04:00: YouTube subido: Champán (gKkr8uHKOT4). Pendientes: Penal, Pulpo, Boxeo, Flamencos, Béisbol.
 - 21/12 04:05: YouTube subido: Penal (qdvxB0nqE2s). Pendientes: Pulpo, Boxeo, Flamencos, Béisbol.
 - 21/12 04:15: YouTube Pulpo throttled otra vez; pendientes: Pulpo, Boxeo, Flamencos, Béisbol (cupos 02-04/01).
+- 21/12 15:20: Rayo (04/01 18:00) listo: TT/IG programados; YouTube pendiente (Zapier throttled). Pendientes YouTube: Pulpo, Boxeo, Flamencos, Béisbol, Rayo. SHA e3dbfbe. Fuentes NOAA NESDIS/NSSL (temperatura difiere: 30.000 °C vs ≈10.000 °C; guion dice 'puede alcanzar').
