@@ -277,3 +277,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 21/12 03:30: nuevo video "Béisbol bateador reacción" (deporte/física, verificación buena: Exploratorium + Tufts), cupo 04/01/2027 14:00. Trabajo en ~/work/by (prefijo by) para no pisar ~/work/bb de un video anterior; el bateador queda recortado en el borde derecho del encuadre.
 - 21/12 03:50: Béisbol TT 6b28c12349b79f4d3d2f3c9c, IG 6b28c12549b79f4d3d2f3ca8 (SHA a33a708). YouTube subido: Biles (mtZdxfK40GA). Pendientes YouTube: Segundo intercalar, Champán, Penal, Pulpo, Boxeo, Flamencos, Béisbol.
 - 21/12 03:55: YouTube subido: Segundo intercalar (SfX04ZmmOCo). Pendientes: Champán, Penal, Pulpo, Boxeo, Flamencos, Béisbol.
+- 21/12 04:00: YouTube subido: Champán (gKkr8uHKOT4). Pendientes: Penal, Pulpo, Boxeo, Flamencos, Béisbol.
