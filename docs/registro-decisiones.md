@@ -283,3 +283,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 21/12 15:20: Rayo (04/01 18:00) listo: TT/IG programados; YouTube pendiente (Zapier throttled). Pendientes YouTube: Pulpo, Boxeo, Flamencos, Béisbol, Rayo. SHA e3dbfbe. Fuentes NOAA NESDIS/NSSL (temperatura difiere: 30.000 °C vs ≈10.000 °C; guion dice 'puede alcanzar').
 - 21/12 16:10: Magnesia escalada (deporte), cupo 05/01 14:00. Fuentes: Clarke 2024 (resumen), PMC5841679 (n=9); verificación media, evidencia mixta declarada.
 - 21/12 16:20: Magnesia TT/IG programados (05/01 14:00). YouTube Pulpo sigue throttled. Pendientes YouTube: Pulpo, Boxeo, Flamencos, Béisbol, Rayo, Magnesia.
+- 21/12 20:40: Piel de gallina (ciencia/biología), cupo 05/01 18:00. Fuentes NIH + HSCI (estudio en ratones, Cell 2020); verificación media-alta.
