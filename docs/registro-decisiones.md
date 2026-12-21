@@ -285,3 +285,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 21/12 16:20: Magnesia TT/IG programados (05/01 14:00). YouTube Pulpo sigue throttled. Pendientes YouTube: Pulpo, Boxeo, Flamencos, Béisbol, Rayo, Magnesia.
 - 21/12 20:40: Piel de gallina (ciencia/biología), cupo 05/01 18:00. Fuentes NIH + HSCI (estudio en ratones, Cell 2020); verificación media-alta.
 - 21/12 20:55: Piel de gallina TT/IG programados (05/01 18:00). YouTube sigue throttled. Pendientes YouTube: Pulpo, Boxeo, Flamencos, Béisbol, Rayo, Magnesia, Piel de gallina.
+- 21/12 21:30: Remo pala grande 1991 (deporte), cupo 06/01 14:00. Fuentes: Concept2, Hear the Boat Sing, Seiler PMC4535247; verificación media (afirmación de fabricante marcada).
