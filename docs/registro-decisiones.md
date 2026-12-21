@@ -274,3 +274,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 20/12 00:30: YouTube subido: Calendario Julio César (Q7vei1LG4lg). Pendientes: Biles, Segundo intercalar, Champán, Penal, Pulpo, Boxeo.
 - 20/12 05:30: nuevo video "Flamencos color rosado" (ciencia/biología, verificación media: Smithsonian National Zoo + Live Science), cupo 03/01/2027 18:00. YouTube Biles aún throttled a las 05:00.
 - 20/12 05:40: Flamencos TT 6b278c5b25a8468c246bb623, IG 6b278c5d25a8468c246bb627 (SHA 13e737f). YouTube pendiente: Biles, Segundo intercalar, Champán, Penal, Pulpo, Boxeo, Flamencos.
+- 21/12 03:30: nuevo video "Béisbol bateador reacción" (deporte/física, verificación buena: Exploratorium + Tufts), cupo 04/01/2027 14:00. Trabajo en ~/work/by (prefijo by) para no pisar ~/work/bb de un video anterior; el bateador queda recortado en el borde derecho del encuadre.
