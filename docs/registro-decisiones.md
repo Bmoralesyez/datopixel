@@ -294,3 +294,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 22/12 03:10: Esgrima TT/IG programados (07/01 14:00). YouTube throttled. Pendientes YouTube: Magnesia, Piel de gallina, Remo, Camaleón, Esgrima.
 - 22/12 10:20: Auroras (ciencia/espacio), cupo 07/01 18:00. Fuentes NASA + NOAA SWPC; rangos de altura difieren (guion usa NASA).
 - 22/12 10:35: Auroras TT/IG programados (07/01 18:00). YouTube throttled. Pendientes YouTube: Magnesia, Piel de gallina, Remo, Camaleón, Esgrima, Auroras.
+- 22/12 11:20: Halterofilia Talakhadze (deporte), cupo 08/01 14:00. Fuente Olympics.com x2; escena 6 ilustrativa.
