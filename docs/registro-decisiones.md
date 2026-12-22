@@ -296,3 +296,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 22/12 10:35: Auroras TT/IG programados (07/01 18:00). YouTube throttled. Pendientes YouTube: Magnesia, Piel de gallina, Remo, Camaleón, Esgrima, Auroras.
 - 22/12 11:20: Halterofilia Talakhadze (deporte), cupo 08/01 14:00. Fuente Olympics.com x2; escena 6 ilustrativa.
 - 22/12 11:35: Halterofilia TT/IG programados (08/01 14:00). YouTube throttled. Pendientes YouTube: Magnesia, Piel de gallina, Remo, Camaleón, Esgrima, Auroras, Halterofilia.
+- 22/12 18:50: Abejas (danza del meneo) TT/IG programados 08/01 18:00 (SHA cb49407). YouTube sigue throttled; pendientes: Magnesia, Piel de gallina, Remo, Camaleón, Esgrima, Auroras, Halterofilia, Abejas.
