@@ -287,3 +287,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 21/12 20:55: Piel de gallina TT/IG programados (05/01 18:00). YouTube sigue throttled. Pendientes YouTube: Pulpo, Boxeo, Flamencos, Béisbol, Rayo, Magnesia, Piel de gallina.
 - 21/12 21:30: Remo pala grande 1991 (deporte), cupo 06/01 14:00. Fuentes: Concept2, Hear the Boat Sing, Seiler PMC4535247; verificación media (afirmación de fabricante marcada).
 - 21/12 21:45: Remo TT/IG programados (06/01 14:00). YouTube Pulpo SUBIDO (O8BGuP5yIGU). Pendientes YouTube: Boxeo, Flamencos, Béisbol, Rayo, Magnesia, Piel de gallina, Remo.
+- 21/12 22:05: YouTube subidos: Pulpo O8BGuP5yIGU, Boxeo lyRWFvy7gy4, Flamencos GvNtXMDutnE, Béisbol M5xLNUP5cR8, Rayo gUrTs4uyngU. Throttled de nuevo en Magnesia. Pendientes YouTube: Magnesia, Piel de gallina, Remo.
