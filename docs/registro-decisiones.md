@@ -290,3 +290,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 21/12 22:05: YouTube subidos: Pulpo O8BGuP5yIGU, Boxeo lyRWFvy7gy4, Flamencos GvNtXMDutnE, Béisbol M5xLNUP5cR8, Rayo gUrTs4uyngU. Throttled de nuevo en Magnesia. Pendientes YouTube: Magnesia, Piel de gallina, Remo.
 - 21/12 23:10: Camaleón (ciencia/biología), cupo 06/01 18:00. Fuentes: Teyssier 2015 (PMC) + UNIGE; verificación alta.
 - 22/12 02:30: Camaleón TT/IG programados (06/01 18:00). YouTube throttled. Pendientes YouTube: Magnesia, Piel de gallina, Remo, Camaleón.
+- 22/12 02:55: Esgrima puntuación eléctrica (deporte), cupo 07/01 14:00. Fuentes Atlas Obscura + Olympics.com; fechas discrepan (guion cubre ambas).
