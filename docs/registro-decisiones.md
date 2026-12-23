@@ -298,3 +298,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 22/12 11:35: Halterofilia TT/IG programados (08/01 14:00). YouTube throttled. Pendientes YouTube: Magnesia, Piel de gallina, Remo, Camaleón, Esgrima, Auroras, Halterofilia.
 - 22/12 18:50: Abejas (danza del meneo) TT/IG programados 08/01 18:00 (SHA cb49407). YouTube sigue throttled; pendientes: Magnesia, Piel de gallina, Remo, Camaleón, Esgrima, Auroras, Halterofilia, Abejas.
 - 23/12 14:15: Magnesia subida a YouTube (Z8XoIv5zoTM, privado + publishAt 05/01 14:00).
+- 23/12 14:30: YouTube subidos: Piel de gallina _e0Fduo9hyY, Remo tIT9yDD4u00, Camaleón EdHJ0P6WQ9s, Esgrima HjBjqGKiEqI. Throttled de nuevo en Auroras. Pendientes YouTube: Auroras, Halterofilia, Abejas.
