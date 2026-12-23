@@ -301,3 +301,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 23/12 14:30: YouTube subidos: Piel de gallina _e0Fduo9hyY, Remo tIT9yDD4u00, Camaleón EdHJ0P6WQ9s, Esgrima HjBjqGKiEqI. Throttled de nuevo en Auroras. Pendientes YouTube: Auroras, Halterofilia, Abejas.
 - 23/12 21:10: Bolt 9,58 (deporte), cupo 09/01 14:00, TT/IG programados (SHA 5ffe6f8). Fuentes Physics Today + SBS; verificación media (modelo). Pendientes YouTube: Auroras, Halterofilia, Abejas, Bolt (throttled).
 - 23/12 21:35: Mareas (ciencia, NOAA+NASA, verificación alta), cupo 09/01 18:00, TT/IG programados (SHA 75993b1). YouTube: 429/throttled; pendientes Auroras, Halterofilia, Abejas, Bolt, Mareas.
+- 23/12 22:20: Apnea Molchanov 136 m (deporte), cupo 10/01 14:00, TT/IG programados (SHA dbc1af9). Fuentes Guinness + MySwimPro; verificación media. YouTube 429; pendientes Auroras, Halterofilia, Abejas, Bolt, Mareas, Apnea.
