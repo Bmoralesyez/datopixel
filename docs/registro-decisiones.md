@@ -319,3 +319,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 28/12 07:00: Diamantes/kimberlita (ciencia, GIA x2, verificación media-alta), cupo 14/01 18:00.
 - 28/12 07:20: Diamantes TT/IG programados (SHA fc0df55). YouTube 429; 15 pendientes (Auroras…Maillot, Diamantes). Siguiente: 15/01 14:00 deporte.
 - 28/12 09:00: Bádminton 565 km/h (deporte, Guinness+Onmanorama+BWF, verificación media-alta), cupo 15/01 14:00.
+- 28/12 09:15: Bádminton TT/IG programados (SHA f53f769). YouTube 429; 16 pendientes (Auroras…Diamantes, Bádminton). Siguiente: 15/01 18:00.
