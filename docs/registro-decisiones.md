@@ -315,3 +315,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 28/12 04:00: Superconductividad Onnes (ciencia, Physics Today+Argonne, verificación media-alta), cupo 13/01 18:00.
 - 28/12 04:20: Superconductividad TT/IG programados (SHA 49111e4). YouTube 429; pendientes: Auroras, Halterofilia, Abejas, Bolt, Mareas, Apnea, Deep Blue, Rugby, Penicilina, Clap skate, Grafeno, Ironman, Superconductividad. Siguiente: 14/01 14:00 deporte.
 - 28/12 05:30: Maillot amarillo Tour 1919 (deporte, Smithsonian+Ohio State Origins, verificación media), cupo 14/01 14:00.
+- 28/12 05:45: Maillot amarillo TT/IG programados (SHA 9fac52c). YouTube 429; pendientes: Auroras, Halterofilia, Abejas, Bolt, Mareas, Apnea, Deep Blue, Rugby, Penicilina, Clap skate, Grafeno, Ironman, Superconductividad, Maillot. Siguiente: 14/01 18:00.
