@@ -313,3 +313,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 28/12 02:30: Triatlón/primer Ironman (deporte, Active.com+Stars and Stripes, verificación media-alta), cupo 13/01 14:00.
 - 28/12 02:45: Ironman TT/IG programados (SHA 8a9d087). YouTube 429; pendientes: Auroras, Halterofilia, Abejas, Bolt, Mareas, Apnea, Deep Blue, Rugby, Penicilina, Clap skate, Grafeno, Ironman. Siguiente: 13/01 18:00 (ciencia/actualidad).
 - 28/12 04:00: Superconductividad Onnes (ciencia, Physics Today+Argonne, verificación media-alta), cupo 13/01 18:00.
+- 28/12 04:20: Superconductividad TT/IG programados (SHA 49111e4). YouTube 429; pendientes: Auroras, Halterofilia, Abejas, Bolt, Mareas, Apnea, Deep Blue, Rugby, Penicilina, Clap skate, Grafeno, Ironman, Superconductividad. Siguiente: 14/01 14:00 deporte.
