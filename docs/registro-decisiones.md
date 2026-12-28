@@ -310,3 +310,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 26/12 17:00: Clap skate (deporte, ISU+Sportscience, verificación media-alta), cupo 12/01 14:00, TT/IG programados (SHA 13b5f3f). YouTube 429; pendientes: Auroras, Halterofilia, Abejas, Bolt, Mareas, Apnea, Deep Blue, Rugby, Penicilina, Clap skate. Siguiente: 12/01 18:00.
 - 26/12 19:00: Grafeno (ciencia, Nobel Prize+Physics Today, verificación alta), cupo 12/01 18:00. Siguiente: 13/01 14:00 deporte.
 - 26/12 19:20: Grafeno TT/IG programados (SHA 4073e27). YouTube 429; pendientes: Auroras, Halterofilia, Abejas, Bolt, Mareas, Apnea, Deep Blue, Rugby, Penicilina, Clap skate, Grafeno. Siguiente: 13/01 14:00 deporte.
+- 28/12 02:30: Triatlón/primer Ironman (deporte, Active.com+Stars and Stripes, verificación media-alta), cupo 13/01 14:00.
