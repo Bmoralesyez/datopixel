@@ -321,3 +321,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 28/12 09:00: Bádminton 565 km/h (deporte, Guinness+Onmanorama+BWF, verificación media-alta), cupo 15/01 14:00.
 - 28/12 09:15: Bádminton TT/IG programados (SHA f53f769). YouTube 429; 16 pendientes (Auroras…Diamantes, Bádminton). Siguiente: 15/01 18:00.
 - 29/12 02:00: Neutrinos (ciencia, Fermilab x2, verificación media-alta; año de detección omitido por discrepancia), cupo 15/01 18:00.
+- 29/12 02:20: Neutrinos TT/IG programados (SHA 4aaf3de). YouTube 429; 17 pendientes (Auroras…Bádminton, Neutrinos). Siguiente: 16/01 14:00 deporte. Análisis mensual vence 31/12.
