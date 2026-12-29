@@ -324,3 +324,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 29/12 02:20: Neutrinos TT/IG programados (SHA 4aaf3de). YouTube 429; 17 pendientes (Auroras…Bádminton, Neutrinos). Siguiente: 16/01 14:00 deporte. Análisis mensual vence 31/12.
 - 29/12 18:30: Pelota de ping pong celuloide→plástico 2014 (deporte, ITTF + Table Tennis England, verificación alta), cupo 16/01 14:00.
 - 29/12 19:10: YouTube subidos: Auroras rnM28eoI27w, Halterofilia UbM5ObQW7Yg (categoría 17), Abejas uesZASZmE0o, Bolt SJyCpm0oWAs. Pelota ping pong TT/IG pendientes de registrar; throttled otra vez. Pendientes YouTube: Mareas, Apnea, Deep Blue, Rugby, Penicilina, Clap skate, Grafeno, Ironman, Superconductividad, Maillot, Diamantes, Bádminton, Neutrinos, Ping pong.
+- 29/12 21:00: Vidrio no es líquido (ciencia, Scientific American + Penn State, verificación alta), cupo 16/01 18:00.
