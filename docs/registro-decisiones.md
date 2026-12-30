@@ -327,3 +327,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 29/12 21:00: Vidrio no es líquido (ciencia, Scientific American + Penn State, verificación alta), cupo 16/01 18:00.
 - 29/12 21:20: Vidrio TT/IG programados (SHA 234a2b7). YouTube throttled; 15 pendientes (Mareas, Apnea, Deep Blue, Rugby, Penicilina, Clap skate, Grafeno, Ironman, Superconductividad, Maillot, Diamantes, Bádminton, Neutrinos, Ping pong, Vidrio). Siguiente: 17/01 14:00 deporte; análisis mensual vence 31/12.
 - 29/12 20:00: Análisis mensual de diciembre (docs/analisis-mensual-2026-12.md): 66 videos medidos, deporte de física 493 vs récords 231, historia 0 de 15 sobre 500; 75 suscriptores, 62.038 vistas.
+- 30/12 14:10: YouTube Mareas subido (5dLRhnJ2FgA). Pendientes: Apnea, Deep Blue, Rugby, Penicilina, Clap skate, Grafeno, Ironman, Superconductividad, Maillot, Diamantes, Bádminton, Neutrinos, Ping pong, Vidrio.
