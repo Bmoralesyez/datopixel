@@ -329,3 +329,6 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 29/12 20:00: Análisis mensual de diciembre (docs/analisis-mensual-2026-12.md): 66 videos medidos, deporte de física 493 vs récords 231, historia 0 de 15 sobre 500; 75 suscriptores, 62.038 vistas.
 - 30/12 14:10: YouTube Mareas subido (5dLRhnJ2FgA). Pendientes: Apnea, Deep Blue, Rugby, Penicilina, Clap skate, Grafeno, Ironman, Superconductividad, Maillot, Diamantes, Bádminton, Neutrinos, Ping pong, Vidrio.
 - 30/12: YouTube Apnea subido (np6QdmhGDaY). Quedan 13 pendientes (Deep Blue…Vidrio). /root/work ya no existe; metadata se lee del docx de cada carpeta.
+- 30/12: YouTube Deep Blue subido (L4-IOTIuJKc).
+- 30/12: YouTube Rugby subido (W7gK0RIWUM4).
+- 30/12: YouTube Penicilina subido (GBOosA1MxPo).
