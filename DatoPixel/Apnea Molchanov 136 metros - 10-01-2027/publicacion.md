@@ -2,6 +2,6 @@
 
 | Plataforma | Estado | Fecha y hora (Santiago) | Herramienta | ID o enlace | Primer comentario |
 |---|---|---|---|---|---|
-| YouTube | PENDIENTE | 10/01/2027 14:00 | Zapier (privado + publishAt) | - | sin resolver |
+| YouTube | programado (privado + publishAt) | 10/01/2027 14:00 | Zapier | np6QdmhGDaY | no se puede |
 | TikTok | programado | 10/01/2027 14:00 | Zernio | 6b2c594b8a6e34f6792253ce | no se puede |
 | Instagram | programado | 10/01/2027 14:00 | Zernio | 6b2c594c7e639f622de7a912 | pendiente (Windsor `create_comment`) |
