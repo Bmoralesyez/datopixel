@@ -332,3 +332,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 30/12: YouTube Deep Blue subido (L4-IOTIuJKc).
 - 30/12: YouTube Rugby subido (W7gK0RIWUM4).
 - 30/12: YouTube Penicilina subido (GBOosA1MxPo).
+- 30/12: Zapatillas placa de carbono (deporte, física del objeto), cupo 17/01 14:00. Fuentes CU Boulder + NPR; verificación media-alta. (Prefijo zp; Kokoro restaurado con pipeline/restaurar.sh.)
