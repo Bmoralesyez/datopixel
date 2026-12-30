@@ -333,3 +333,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 30/12: YouTube Rugby subido (W7gK0RIWUM4).
 - 30/12: YouTube Penicilina subido (GBOosA1MxPo).
 - 30/12: Zapatillas placa de carbono (deporte, física del objeto), cupo 17/01 14:00. Fuentes CU Boulder + NPR; verificación media-alta. (Prefijo zp; Kokoro restaurado con pipeline/restaurar.sh.)
+- 30/12: Zapatillas TT 6b3593183624638da728d14f, IG 6b35931a065b27b215bd4d42 (SHA 83f4e4b); YouTube Clap skate subido (pe5mNy5FKn0). YouTube pendientes: Zapatillas, Grafeno, Ironman, Superconductividad, Maillot, Diamantes, Bádminton, Neutrinos, Ping pong, Vidrio.
