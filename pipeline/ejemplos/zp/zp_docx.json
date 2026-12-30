@@ -1,0 +1,176 @@
+{
+ "titulo": "DatoPixel · La placa de carbono no es la estrella de las zapatillas (Deporte)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Zapatillas de maratón: el ahorro de ~4 % de energía viene sobre todo de la espuma de la entresuela, no de la placa de carbono; reglas de World Athletics desde 2020"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Las zapatillas con placa de carbono ahorran cerca de cuatro por ciento de energía al correr. Pero la placa no es la estrella.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a tu amigo que corre maratones. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Zapatilla con placa",
+   "Visual": "Zapatilla low-poly rosa con placa negra rebotando sobre el suelo.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Espuma que rebota",
+   "Visual": "Una bola cae y rebota sobre la espuma; barra verde que marca el retorno de energía.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Espuma vs. placa",
+   "Visual": "Dos barras: la de la espuma, muy alta, y la de la placa, diminuta.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Rígido vs. blando",
+   "Visual": "Cadena de bolas que se dobla (zapato blando) frente a otra recta (rígido); pantorrilla que se esfuerza menos.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Diez minutos",
+   "Visual": "Reloj y barra de 24 tramos de 10 min; el último se ilumina.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Reglas de 2020",
+   "Visual": "Zapatilla bajo una regla luminosa; una placa con luz verde y dos placas con luz roja.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Las zapatillas con placa de carbono ahorran cerca de cuatro por ciento de energía al correr. Pero la placa no es la estrella.",
+   "7.7 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "En dos mil dieciocho, la Universidad de Colorado lo midió: la espuma de la entresuela devuelve cerca de ochenta y siete por ciento de la energía de cada paso.",
+   "8.87 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "La placa de fibra de carbono devuelve muy poca energía. Los investigadores calculan que la espuma aporta unas cincuenta veces más que ella.",
+   "8.42 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "¿Y para qué sirve la placa? Vuelve el zapato más rígido, y eso reduce el esfuerzo de los músculos de la pantorrilla y del pie.",
+   "7.54 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Para un maratonista que tarda cuatro horas, ese cuatro por ciento equivale a casi diez minutos.",
+   "5.53 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Desde dos mil veinte, World Athletics limita la suela a cuarenta milímetros y permite una sola placa rígida.",
+   "6.59 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a tu amigo que corre maratones. Sigue a DatoPixel.",
+   "4.33 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "La placa de carbono no es lo que te hace más rápido 👟",
+   "Descripción": "Las zapatillas con placa de carbono ahorran ~4 % de energía, pero casi todo viene de la espuma 👇 Mándaselo a tu amigo que corre maratones. Sígueme para más.",
+   "Hashtags": "#zapatillas #running #maraton #fisica #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "La placa de carbono no es la estrella de tus zapatillas #Shorts",
+   "Descripción": "Las zapatillas con placa de carbono ahorran cerca de un 4 % de energía al correr. Según un estudio de la Universidad de Colorado en Boulder (2018), la espuma de la entresuela devuelve cerca del 87 % de la energía de cada paso y aporta unas 50 veces más que la placa. La placa hace el zapato más rígido y reduce el esfuerzo de pantorrilla y pie. Para un maratonista de 4 horas, el 4 % equivale a casi 10 minutos. Desde 2020, World Athletics limita la suela a 40 mm y una sola placa rígida.\n\nSigue a DatoPixel para más ciencia en 60 segundos. Activa las notificaciones para no perderte ninguno.\n\n#Shorts #zapatillas #running #maraton #fisica",
+   "Tags de YouTube": "zapatillas placa de carbono, Vaporfly, maratón, running, espuma, World Athletics, física del deporte, deporte, ciencia, curiosidades, datopixel, shorts",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título) La placa de carbono no es la estrella 👟",
+   "Descripción": "Las zapatillas con placa de carbono ahorran ~4 % de energía, pero la espuma hace casi todo. Mándaselo a tu amigo que corre maratones.\n\nSíguenos para más ciencia y deporte.",
+   "Hashtags": "#zapatillas #running #maraton #fisica #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Por qué corrió el maratón descalzo? y Ganó un maratón sin zapatos) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "VERIFICACIÓN MEDIA-ALTA: dos fuentes institucionales/periodísticas coinciden en lo central.",
+  "Hecho: ~4 % menos de energía al correr (investigación previa de CU Boulder, 2017); para un maratonista de 4 h, casi 10 min. ✔ CU Boulder.",
+  "Hecho: estudio publicado en Sports Medicine el 20/11/2018 (Kipp, Hoogkamer, Kram); la espuma devuelve ~87 % de la energía y los investigadores estiman que aporta unas 50 veces más que la placa, cuyo retorno es mínimo. ✔ CU Boulder.",
+  "Hecho: la placa vuelve el calzado más rígido y reduce el esfuerzo de pantorrilla y pie. ✔ CU Boulder.",
+  "Hecho: desde 30/04/2020 World Athletics limita la suela a 40 mm y permite una sola placa rígida embebida. ✔ NPR.",
+  "«50 veces» es una estimación de los investigadores, no una medición exacta; el 4 % depende del modelo y del corredor. Cálculos propios: ninguno. El estudio fue con zapatos Nike (Nike los entregó, no financió).",
+  "No se verificó la regla vigente de World Athletics a fecha de hoy ni modelos posteriores."
+ ],
+ "fuentes": "Fuentes: CU Boulder Today, «What makes the world's fastest shoe so fast? New study provides insight» (https://www.colorado.edu/today/2018/11/20/what-makes-worlds-fastest-shoe-so-fast-new-study-provides-insight); NPR, «Amid Nike Controversy, Track's Governing Body Sets New Rules For Shoes» (https://www.npr.org/2020/01/31/801580146/amid-nike-controversy-tracks-governing-body-sets-new-rules-for-shoes).",
+ "voz_continuo": "Ganó el maratón olímpico descalzo y rompió el récord del mundo. Roma, mil novecientos sesenta: Abebe Bikila. Los zapatos que probó no le quedaban bien y le dieron ampollas. Así que decidió correr como en sus entrenamientos: sin ellos. La carrera empezó a las cinco y media de la tarde, y terminó de noche: cientos de soldados iluminaron la ruta con antorchas. Bikila se escapó cerca del obelisco de Axum y llegó al Arco de Constantino en dos horas, quince minutos y dieciséis segundos: récord del mundo. Ganó por veinticinco segundos y fue el primer atleta del África subsahariana en ganar un oro olímpico. Cuatro años después, en Tokio, volvió a ganar, esta vez con zapatos y con otro récord, cuarenta días después de operarse del apéndice. Mándaselo a quien corre maratones. Sigue a DatoPixel."
+}
