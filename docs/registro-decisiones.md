@@ -343,3 +343,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 01/01: YouTube Neutrinos subido (DLl86d3Qlbs).
 - 01/01: YouTube Bádminton subido ya registrado; Ping pong 429 (throttle). Pendientes YouTube: Zapatillas, Ping pong, Vidrio.
 - 01/01: Velcro De Mestral (ciencia/inventos, descubrimiento accidental), cupo 17/01 18:00. Fuentes WIPO + Wikipedia; verificación media (discrepancias omitidas). Prefijo vc.
+- 01/01: Velcro TT 6b3754c440d1d485c4c08eac, IG 6b3754c540d1d485c4c08eb8 (SHA bcf8d6f). YouTube pendientes: Zapatillas, Velcro, Ping pong, Vidrio (throttle).
