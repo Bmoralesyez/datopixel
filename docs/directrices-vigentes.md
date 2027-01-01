@@ -1,22 +1,30 @@
-# Directrices vigentes desde el 8/12/2026 (según la revisión del 8/12)
+# Directrices vigentes — versión 2, desde el 1/01/2027 (según el análisis del 29/12 ampliado el 1/01)
 
-Reemplazan, donde choquen, las reglas de las secciones 4, 10 y 12 del documento de métricas. Próximo análisis: **a fin de mes (31/12/2026)**; hasta entonces no se cambian las reglas salvo error.
+Reemplazan, donde choquen, las reglas de las secciones 4, 10 y 12 del documento de métricas y la versión del 8/12. Datos en `docs/analisis-mensual-2026-12.md`. Próxima revisión: **5/01/2027**, luego semanal (lunes).
+
+**Por qué**: en YouTube, que es la red que monetiza, el tema decide (de 138 a 536 vistas de promedio); en TikTok casi no (318 a 425) e Instagram es ruido. Deportes de récord o persona: 0 de 14 sobre 500 vistas. Historia, ingeniería y videojuegos: 0 de 12.
 
 ## Elección de tema (obligatorio, en este orden)
-1. **Buscar antes de investigar**: `bash scripts/tema_existe.sh palabra1 palabra2 …` (carpetas, incluidas `SUBIDO - `, y registro). Si hay coincidencia, no repetir el tema; solo «parte 2» explícita de videos con ≥500 vistas en YouTube.
-2. **Deporte: al menos 1 por día** (alternando 14:00 y 18:00) y ≥1 de cada 2 videos. **Preferir física de la técnica o del objeto** (efecto, estela, aerodinámica, rebote, impacto, materiales: Fosbury, pelotón, esquí en V, balones) sobre historias de récords de una persona (LZR 277, Beamon 215, Phelps 54 vs. 670 a 940 de los de técnica). Las historias de récords se limitan a 1 de cada 3 deportes y solo con un dato físico claro.
-3. **Actualidad: 1 a 2 por semana, cupo extra a las 16:00**, solo física, química o tecnología con un resultado concreto (un experimento, una partícula, una medición) y noticias de menos de 10 días, con varias fuentes. Sin astronomía de actualidad genérica ni partes 2 de videos con <500 vistas. Resultado de la prueba: promedio 634 y mediana 525 (4 de 5 sobre 500).
-4. **Historia, ingeniería y videojuegos**: máximo 2 por semana (antes 3), en el cupo de las 18:00 y solo con un objeto o persona concreta y una paradoja. Evitar historia sin protagonista (Gran Hedor 105, Concreto 98, Atari 22).
-5. **Gancho (primeros 3 s)**: persona u objeto concreto + contradicción. Ejemplos que funcionaron: «Se rieron de él por saltar con esquís en V…», «el aire hace el trabajo difícil para el de adelante».
-6. Mantener: 2 videos diarios (14:00 y 18:00) más el extra de actualidad a las 16:00; nunca dos videos a la misma hora; nada a las 10:00; ≈65 s (45 s a 1:30 si el tema lo pide); «Mándaselo a…» con una afición o persona concreta; «activar notificaciones» solo en YouTube.
+1. **Buscar antes de investigar**: `bash scripts/tema_existe.sh palabra1 palabra2 …` y leer la salida (`| grep -E "^==|carpeta|HAY"`; las coincidencias por subcadena son falsos positivos). Si hay coincidencia, no repetir el tema; solo «parte 2» explícita de videos con ≥500 vistas en YouTube.
+2. **Deporte: al menos 1 por día y ≥1 de cada 2 videos, y solo de física de la técnica o del objeto** (efecto, aerodinámica, rebote, impacto, materiales, reglas que cambiaron un objeto; promedio 536 en YouTube y 10 de 19 sobre 500). **Récords o historia de una persona: máximo 1 por semana** y solo con un dato físico claro y un objeto (promedio 138).
+3. **Actualidad: 1 a 2 por semana, cupo extra a las 16:00**, solo física, química o tecnología con un resultado concreto y noticias de menos de 10 días, con varias fuentes. Retomar desde ya (la última fue el 24/12). Sin astronomía genérica ni partes 2 de videos con <500 vistas.
+4. **Historia, ingeniería y videojuegos: máximo 1 por semana** (antes 2), cupo de las 18:00, solo con un objeto cotidiano o una paradoja y un protagonista. Sin historia sin protagonista.
+5. **Prueba nueva (desde el 1/01): descubrimientos accidentales con objetos cotidianos** (teflón 1.064 vistas; siguiente: Velcro): 1 por semana. Se evalúa el 5/01 y el 19/01.
+6. **Temas de temporada** (Navidad, Año Nuevo, fechas): solo si el tema cumple una regla anterior; por sí solos rinden poco (29 a 159 vistas).
+7. **Gancho (primeros 3 s)**: persona u objeto concreto + contradicción.
+8. Mantener: 2 videos diarios (14:00 y 18:00) más el extra de actualidad a las 16:00; nunca dos videos a la misma hora; ≈65 s; «Mándaselo a…» con una afición o persona concreta; «activar notificaciones» solo en YouTube.
+
+## Calendario sin huecos (nuevo)
+- **No puede haber un día sin publicaciones** en ninguna red. El 26 al 29/12 hubo cuatro días vacíos y las vistas de YouTube bajaron de ≈620 a ≈90 por día. Antes de programar un video, revisar en `docs/estado-publicacion.md` que el siguiente cupo libre sea el primero sin cubrir, y cada lunes recorrer el calendario de 14 días hacia adelante.
+- Mantener producción adelantada de al menos 7 días; si el calendario llega a fechas actuales, intercalar actualidad.
 
 ## Subida (sistema)
-- **Orden**: primero subir a YouTube todo lo pendiente (el más cercano a su fecha primero) y después producir videos nuevos. Si un cambio de video ya programado es necesario (p. ej. nueva locución), sube el nuevo, verifica y borra el viejo; TikTok e Instagram leen el video por URL del repo, así que basta empujar el archivo nuevo a `main` (no renombrar carpetas).
-- **Zapier (YouTube)**: las lecturas por la API funcionan; las subidas funcionan en tandas de 1 a 3 y luego devuelven «throttled» durante varios minutos u horas. Procedimiento: una subida cada ≥2 min; al primer «throttled» pasar a otra tarea (producir un video) y reintentar 2 o 3 veces a lo largo del día; los borrados (`DELETE videos`) no se limitan. Usar URLs raw con el SHA del commit para evitar la caché de GitHub.
-- **Duplicados**: no crear un video sin correr `scripts/tema_existe.sh`.
-- Windsor.ai no tiene YouTube conectado (solo Instagram).
-- Primeros comentarios de Instagram: poner los de los reels públicos que aún no lo tienen (desde el 27/11) cuando haya una pausa.
+- **Orden**: primero subir a YouTube todo lo pendiente (el más cercano a su fecha primero) y después producir. Un video sin subir antes de su hora **no sale en YouTube**; si el 6/01 siguen pendientes los de la primera semana, el usuario los sube a mano en YouTube Studio. TikTok e Instagram leen el video por URL del repo (SHA del commit); no renombrar carpetas.
+- **Zapier (YouTube)**: subidas en tandas de 1 a 5 y luego «throttled» durante horas. Una subida cada ≥1 a 2 min; al primer «throttled» pasar a producir y reintentar en cada ciclo. Enviar siempre los metadatos completos (título, descripción, tags, video, portada_A, privado + publish_at, categoría 27, idioma es, no para niños, sin notificar); los metadatos se leen del `guion_y_publicacion.docx` de cada carpeta. Las lecturas por la API funcionan.
+- **Duplicados**: no crear un video sin correr `scripts/tema_existe.sh`. El usuario debe borrar en Studio N73u4Dh_674 (Bumerán) y rJvObA9hmC0 (Jabalina).
+- Windsor.ai no tiene YouTube (solo Instagram). Primeros comentarios de Instagram pendientes desde el 14/12 (sin efecto medible: 0 respuestas; no invertir más tiempo que una pausa).
+- Seguridad: nunca poner claves ni tokens en el repo ni en el chat.
 
-## Calendario y control
-- El calendario de salida está en `docs/estado-publicacion.md` y en `docs/registro-decisiones.md`; cada video nuevo lleva su `publicacion.md`.
-- Revisión de fin de mes (31/12): comparar (a) deportes de técnica y de récords, (b) actualidad, (c) historia/ingeniería con el tope de 2 por semana, (d) comentarios, (e) estado de Zapier, y revisar el avance hacia los requisitos de monetización (sección 2 del documento de métricas).
+## Control
+- Calendario: `docs/estado-publicacion.md` y `docs/registro-decisiones.md`; cada video lleva su `publicacion.md`.
+- Revisión semanal (lunes): (a) vistas por tipo en YouTube con la tabla del análisis, (b) cumplimiento de topes (récord ≤1, historia ≤1 por semana), (c) calendario sin huecos, (d) subidas pendientes de YouTube, (e) seguidores en las tres redes, (f) requisitos de monetización (cambian el 1/02/2027).

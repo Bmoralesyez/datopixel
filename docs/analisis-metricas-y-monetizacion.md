@@ -1,5 +1,7 @@
 # DatoPixel: análisis de métricas y camino a la monetización (actualizado el 4/12/2026)
 
+> **Aviso del 1/01/2027**: las reglas de las secciones 4, 10 y 12 de este documento están reemplazadas por `docs/directrices-vigentes.md` (versión 2) según `docs/analisis-mensual-2026-12.md`. La sección 7 (sistema de subida) sigue vigente con los ajustes de esas directrices.
+
 Objetivo del canal (dicho por el usuario): llegar a monetizar con el tiempo. Este documento resume el análisis de métricas (Metricool y capturas de YouTube Studio), las reglas que debe aplicar el desarrollo de los videos y, desde el 21/11, **cómo se suben los videos con el sistema nuevo (sección 7)**. Versiones anteriores: 10/11, 13/11 y 14/11.
 
 ## 0. Qué cambia (leer primero)

@@ -1,4 +1,4 @@
-# Análisis mensual de diciembre 2026 (hecho el 29/12/2026)
+# Análisis mensual de diciembre 2026 (hecho el 29/12/2026; ampliado el 1/01/2027 con las tres redes)
 
 **Fuente**: API de YouTube (Zapier, 29/12/2026 ≈19:00 Santiago). Cubre **66 videos públicos del 25/11 al 25/12**; los de 26 al 29/12 aún no tenían datos o están programados. Clasificación de temas aproximada (hecha por título). Instagram y TikTok no se leyeron esta vez; las conclusiones por tema vienen solo de YouTube. Muestras pequeñas: diferencias menores a 30% son ruido.
 
@@ -64,3 +64,56 @@ Sin diferencia entre 14:00 y 18:00. Confirma lo del 4/12: **la hora no importa; 
 ## 6. Próxima revisión: 5/01/2027
 
 (1) Vistas de los videos del 26/12 al 2/01; (2) si los deportes de física mantienen ≈490 y los de récords ≈230; (3) subidas pendientes de YouTube; (4) leer Instagram y TikTok (no se leyeron en esta revisión); (5) confirmar los requisitos de monetización de YouTube que cambian el 1/02/2027.
+
+---
+
+# Ampliación del 1/01/2027: las tres redes y decisiones aplicadas
+
+**Fuentes (1/01/2027 ≈06:00 a 10:00 Santiago)**: API de YouTube (Zapier), analíticas de TikTok e Instagram (Zernio, 25/11 al 31/12; 73 publicaciones por red). Los 66 videos de YouTube de la sección 2 son los mismos; con una clasificación por título algo más estricta los números por subtipo cambian poco. Muestras pequeñas: diferencias menores a 30% son ruido.
+
+## A. Estado de las cuentas
+
+| Red | Seguidores o suscriptores | Vistas de las publicaciones del 25/11 al 31/12 | Promedio por video (mediana) |
+|---|---|---|---|
+| YouTube | 75 (igual que el 29/12; +16 desde el 4/12) | 62.303 vistas totales del canal (+265 desde el 29/12) | 328 (171) en 66 videos |
+| TikTok | 31 (11 el 23/11; **+20 en cinco semanas**) | 26.710 | **366 (393)**, 73 videos |
+| Instagram | 6 (+2) | 13.624 | 189 (121), 73 videos |
+
+- **TikTok es la red con más alcance y mejor piso**: casi todos los videos pasan de 200 vistas. Instagram rinde la mitad y con más azar (un video llegó a 1.228 y la mediana es 121).
+- **La conversión es muy baja** en las tres redes: ≈0,1% de las vistas se convierte en seguidor (YouTube +16 por ≈15.400 vistas; TikTok +20 por 26.700). Interacción casi nula: 3 comentarios en YouTube y 5 en TikTok en más de 100 videos; los 44 de Instagram son en su mayoría propios (primeros comentarios).
+- **Monetización de YouTube**: sin cambios (faltan ≈425 suscriptores y ≈3 millones de vistas de Shorts en 90 días; hoy ≈56.000). Confirmar el 1/02/2027 los requisitos nuevos.
+
+## B. Lo que pasa con cada tema: solo en YouTube importa
+
+Promedio de vistas por tipo de tema, videos del 25/11 al 25/12 (con al menos 6 días de vida):
+
+| Tipo | YouTube (prom.; ≥500) | TikTok (prom.) | Instagram (prom.) |
+|---|---|---|---|
+| Deporte de física de la técnica o del objeto | **536; 10 de 19** | 411 | 279 |
+| Deporte de récord o historia de una persona | **138; 0 de 14** | 318 | 214 |
+| Actualidad (física, química, tecnología) | 498; 3 de 6 | 425 | 145 |
+| Ciencia general | 316; 4 de 15 | 349 | 156 |
+| Historia, ingeniería y videojuegos | **154; 0 de 12** | 401 | 147 |
+
+1. **En YouTube la diferencia de tema es enorme (de 138 a 536); en TikTok es casi plana (318 a 425)**; en Instagram es ruido. Como YouTube es la red que monetiza, **el tema se decide por YouTube**; TikTok no penaliza ninguno.
+2. **Se confirma con más fuerza lo del 29/12**: deportes de récord o persona, **0 de 14 sobre 500 vistas**; historia, ingeniería y videojuegos, **0 de 12**. Juntos son 26 de 66 videos (39% del cupo) y ninguno pasó de 500.
+3. **Deportes de física**: 10 de 19 sobre 500 y mediana 514. Es el formato más estable del canal.
+4. **Actualidad**: promedio 498, pero con n = 6 y dos débiles (Mapocho 287, Voyager). Sigue en prueba.
+5. **La semana del 8 al 14/12 fue la peor (promedio 204, mediana 126)**: 8 de sus 15 videos eran deportes de récord o persona. La semana del 25/11 al 7/12 (430) y la del 15 al 21/12 (385) tuvieron más deporte de física y actualidad.
+6. **El horario sigue sin importar** (14:00: 298; 18:00: 317).
+
+## C. Hallazgos nuevos
+
+- **Hueco del 26 al 29/12**: ni YouTube, ni TikTok ni Instagram tuvieron publicaciones esos cuatro días (solo hay videos hasta el 25/12 y desde el 30/12). Las vistas del canal pasaron de ≈620 por día a **≈90 por día** entre el 29/12 y el 1/01. Hay otros factores (fiestas y videos recientes que aún no acumulan vistas), pero **el canal vive de los videos nuevos**: cada hueco en el calendario se nota de inmediato.
+- **Los videos de Navidad y Año Nuevo (25 al 31/12) rindieron poco** (de 29 a 159 vistas en YouTube, salvo surf 801): los de temporada no traen audiencia extra.
+- **Los subidos a YouTube después de su hora** no se publican: la subida atrasada por Zapier sigue siendo el mayor riesgo operativo.
+
+## D. Cambios aplicados a los documentos (1/01/2027)
+
+1. `docs/directrices-vigentes.md` pasa a la **versión 2 (desde el 1/01/2027)**: deporte solo de física de la técnica o del objeto (récord o persona: máximo 1 por semana y con una regla física), historia, ingeniería y videojuegos: máximo 1 por semana, actualidad como cupo extra de las 16:00, nueva prueba de descubrimientos accidentales con objetos cotidianos y la regla **«nunca dejar un día sin publicar»**.
+2. `docs/analisis-metricas-y-monetizacion.md`: aviso al inicio de que las reglas de las secciones 4, 10 y 12 están reemplazadas por las directrices v2.
+3. El calendario ya producido hasta el 17/01 no se toca (5 deportes de récord o persona de enero se quedan como están).
+
+## E. Próxima revisión: 5/01/2027 y luego semanal
+
+(1) Vistas del 30/12 al 3/01 (primer fin de semana con la mezcla nueva); (2) subidas pendientes a YouTube (Ping pong 16/01, Vidrio 16/01, Zapatillas y Velcro 17/01); (3) prueba de descubrimientos accidentales (Velcro, teflón 1.064); (4) comprobar en la app los requisitos de monetización que cambian el 1/02/2027.
