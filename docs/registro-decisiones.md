@@ -339,3 +339,6 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 01/01: YouTube Superconductividad subido (rY0Spm6Lk3g).
 - 01/01: YouTube Maillot subido (IsYTgA1-Ajc).
 - 01/01: YouTube Diamantes subido (nBvGZ6XW9sI).
+- 01/01: YouTube Bádminton subido (rD2Pmxgerbs).
+- 01/01: YouTube Neutrinos subido (DLl86d3Qlbs).
+- 01/01: YouTube Bádminton subido ya registrado; Ping pong 429 (throttle). Pendientes YouTube: Zapatillas, Ping pong, Vidrio.
