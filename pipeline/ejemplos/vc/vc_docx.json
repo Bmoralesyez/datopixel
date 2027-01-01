@@ -1,0 +1,176 @@
+{
+ "titulo": "DatoPixel · Velcro: la semilla que inspiró el invento (Ciencia e inventos)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "George de Mestral observó con microscopio las bardanas que se pegaban a su perro y creó el Velcro (ganchos y bucles); patente suiza solicitada en 1951"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«Una semilla pegada al pantalón inventó el Velcro.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien odia el ruido del velcro. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "La semilla",
+   "Visual": "Bardana low-poly cae y se pega a un pantalón azul.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "El paseo con el perro",
+   "Visual": "Perro con bardanas pegadas en el lomo y su dueño al fondo.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Ganchos al microscopio",
+   "Visual": "Muchos ganchos dorados ampliados, como bajo un microscopio.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "Cinta de ganchos y bucles",
+   "Visual": "Dos cintas: una de ganchos azules baja y se engancha a otra de bucles rojos.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Patente y nombre",
+   "Visual": "Dos palabras (violeta y naranja) se unen en una esfera; documento de patente abajo.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Más de 2100 patentes",
+   "Visual": "Cuadrícula de documentos que se llena hasta ~210 (cada uno representa 10 solicitudes).",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "Una semilla pegada al pantalón inventó el Velcro. Todo empezó con un paseo y unas plantas que no se soltaban.",
+   "6.87 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "En mil novecientos cuarenta y uno, el ingeniero suizo George de Mestral volvió de cazar con su perro y encontró bardanas pegadas a su ropa y al pelaje.",
+   "8.91 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Curioso, las miró al microscopio: estaban cubiertas de cientos de pequeños ganchos resistentes que se enredaban en cualquier bucle.",
+   "7.81 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Quiso copiar ese mecanismo con tela: una cinta de ganchos y otra de bucles. Pasó años de pruebas con un tejedor de una fábrica textil francesa.",
+   "8.95 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Pidió la patente suiza en mil novecientos cincuenta y uno. El nombre une dos palabras francesas: velours, terciopelo, y crochet, gancho.",
+   "8.47 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Hoy la empresa suma más de dos mil cien solicitudes de patente en el mundo, todo por mirar de cerca una semilla.",
+   "6.36 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien odia el ruido del velcro. Sigue a DatoPixel.",
+   "4.33 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "Una semilla inventó el Velcro 🌱",
+   "Descripción": "George de Mestral miró unas bardanas al microscopio y copió sus ganchos 👇 Mándaselo a quien odia el ruido del velcro. Sígueme para más.",
+   "Hashtags": "#velcro #inventos #curiosidades #ciencia #datopixel",
+   "Primer comentario": "¿Qué invento accidental quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "¿Cómo se inventó el Velcro? Una semilla pegada al pantalón #Shorts",
+   "Descripción": "En 1941 el ingeniero suizo George de Mestral volvió de cazar con su perro y encontró bardanas pegadas a su ropa y al pelaje. Al microscopio vio cientos de pequeños ganchos resistentes y quiso copiar ese mecanismo con tela: una cinta de ganchos y otra de bucles. Tras años de pruebas con un tejedor francés, solicitó la patente suiza en 1951. Velcro viene de las palabras francesas velours (terciopelo) y crochet (gancho). Hoy suma más de 2100 solicitudes de patente en el mundo.\n\nSigue a DatoPixel para más datos curiosos. Activa las notificaciones para no perderte ninguno.\n\n#Shorts #velcro #inventos #curiosidades #ciencia",
+   "Tags de YouTube": "Velcro, George de Mestral, bardana, biomimética, inventos, patente, ciencia, curiosidades, datopixel, shorts",
+   "Primer comentario": "¿Qué invento accidental quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título) Una semilla inventó el Velcro 🌱",
+   "Descripción": "George de Mestral miró unas bardanas al microscopio y copió sus ganchos. Mándaselo a quien odia el ruido del velcro.\n\nSíguenos para más ciencia e inventos.",
+   "Hashtags": "#velcro #inventos #curiosidades #ciencia #datopixel",
+   "Primer comentario": "¿Qué invento accidental quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Por qué corrió el maratón descalzo? y Ganó un maratón sin zapatos) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "VERIFICACIÓN MEDIA: dos fuentes (Wikipedia y WIPO) coinciden en lo central y discrepan en detalles, que el video omite.",
+  "Hecho: 1941, De Mestral vuelve de cazar con su perro y encuentra bardanas pegadas; al microscopio ve cientos de pequeños ganchos resistentes. ✔ WIPO y Wikipedia.",
+  "Hecho: solicitó la patente suiza en 1951. ✔ WIPO y Wikipedia.",
+  "Hecho: el nombre Velcro combina velours (terciopelo) y crochet (gancho). ✔ WIPO y Wikipedia.",
+  "Hecho: más de 2100 solicitudes de patente en el mundo (WIPO, a 2026); la cuadrícula de la animación representa esa cifra (cada cuadrito = 10). Cálculo propio de la escala.",
+  "Discrepancias omitidas: lugar del paseo (Alpes según Wikipedia, montes Jura según WIPO), año de concesión (1954 o 1955) y duración del desarrollo (casi 8 años o ~10). El video dice solo «años de pruebas con un tejedor de una fábrica textil francesa» (WIPO).",
+  "No se verificó la marca de su primer telar ni cifras de ventas actuales."
+ ],
+ "fuentes": "Fuentes: WIPO, «From a Mountain Walk to 2,100 Patents: The Velcro IP Story» (https://www.wipo.int/ar/web/ip-advantage/w/stories/the-velcro-ip-story); Wikipedia, «George de Mestral» (https://en.wikipedia.org/wiki/George_de_Mestral).",
+ "voz_continuo": "Ganó el maratón olímpico descalzo y rompió el récord del mundo. Roma, mil novecientos sesenta: Abebe Bikila. Los zapatos que probó no le quedaban bien y le dieron ampollas. Así que decidió correr como en sus entrenamientos: sin ellos. La carrera empezó a las cinco y media de la tarde, y terminó de noche: cientos de soldados iluminaron la ruta con antorchas. Bikila se escapó cerca del obelisco de Axum y llegó al Arco de Constantino en dos horas, quince minutos y dieciséis segundos: récord del mundo. Ganó por veinticinco segundos y fue el primer atleta del África subsahariana en ganar un oro olímpico. Cuatro años después, en Tokio, volvió a ganar, esta vez con zapatos y con otro récord, cuarenta días después de operarse del apéndice. Mándaselo a quien corre maratones. Sigue a DatoPixel."
+}
