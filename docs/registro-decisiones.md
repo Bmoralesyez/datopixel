@@ -336,3 +336,6 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 30/12: Zapatillas TT 6b3593183624638da728d14f, IG 6b35931a065b27b215bd4d42 (SHA 83f4e4b); YouTube Clap skate subido (pe5mNy5FKn0). YouTube pendientes: Zapatillas, Grafeno, Ironman, Superconductividad, Maillot, Diamantes, Bádminton, Neutrinos, Ping pong, Vidrio.
 - 30/12: YouTube Grafeno subido (GQuONiBxukM).
 - 01/01: YouTube Ironman subido (VMK75-6vtWI).
+- 01/01: YouTube Superconductividad subido (rY0Spm6Lk3g).
+- 01/01: YouTube Maillot subido (IsYTgA1-Ajc).
+- 01/01: YouTube Diamantes subido (nBvGZ6XW9sI).
