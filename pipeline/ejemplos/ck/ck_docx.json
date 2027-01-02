@@ -1,0 +1,175 @@
+{
+ "titulo": "DatoPixel · Cricket: la pelota que se curva sin girar (Deporte, física)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Swing en el cricket: la costura y la diferencia de rugosidad hacen que el aire se separe antes de un lado que del otro y empuje la pelota; swing inverso con pelota vieja"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«En el cricket, una pelota se curva en el aire sin girar como un trompo. El secreto está en su costura.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien juega cricket. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "Trayectoria curva",
+   "Visual": "Pelota roja que se curva hacia la derecha mientras cae.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Costura inclinada",
+   "Visual": "Pelota con costura; líneas de aire lisas arriba y turbulentas abajo.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Aire pegado o despegado",
+   "Visual": "Corrientes de aire: arriba se despega, abajo se mantiene pegada; brillo de fuerza lateral.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "El bateador",
+   "Visual": "Pista vista desde arriba: la pelota se curva hacia el bateador y los palos.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Pulir un lado",
+   "Visual": "Paño que frota una mitad de la pelota (brillo) y la otra mitad áspera.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "Swing inverso",
+   "Visual": "Pelota vieja y rugosa; trayectoria que se curva al lado contrario.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "En el cricket, una pelota se curva en el aire sin girar como un trompo. El secreto está en su costura.",
+   "6.55 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "Con la pelota nueva, el lanzador inclina la costura elevada hacia un lado. Ahí el aire se vuelve turbulento.",
+   "6.83 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "El aire turbulento se queda pegado a la pelota más tiempo. En el lado liso se despega antes, y esa diferencia empuja la pelota hacia un lado.",
+   "8.94 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "El bateador debe decidir su golpe antes de que la pelota toque el suelo, a ciento treinta kilómetros por hora o más.",
+   "6.69 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "Por eso los jugadores pulen una mitad de la pelota, frotándola en la ropa o con sudor, para mantener un lado liso y otro áspero.",
+   "7.19 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Con una pelota vieja y muy rugosa, y a velocidades altísimas, aparece el swing inverso: la pelota se curva hacia el lado liso.",
+   "7.66 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien juega cricket. Sigue a DatoPixel.",
+   "3.98 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "La pelota de cricket se curva sin girar 🏏",
+   "Descripción": "Todo por la costura y el aire 👇 Mándaselo a quien juega cricket. Sígueme para más.",
+   "Hashtags": "#cricket #fisica #deporte #ciencia #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "¿Cómo se curva la pelota de cricket sin girar? #Shorts",
+   "Descripción": "Con una pelota de cricket nueva, el lanzador inclina la costura elevada hacia un lado: el aire de ese lado se vuelve turbulento y se mantiene pegado más tiempo, mientras en el lado liso se despega antes. Esa diferencia crea una fuerza lateral y la pelota se curva sin girar como un trompo. Los jugadores pulen una mitad de la pelota para mantener un lado liso y otro áspero. Con una pelota vieja y muy rugosa, y a velocidades muy altas, aparece el swing inverso: la desviación va hacia el lado liso.\n\nSigue a DatoPixel para más ciencia en 60 segundos. Activa las notificaciones para no perderte ninguno.\n\n#Shorts #cricket #fisica #deporte #ciencia",
+   "Tags de YouTube": "cricket, swing, swing inverso, aerodinámica, costura, física del deporte, deporte, ciencia, curiosidades, datopixel, shorts",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título) La pelota de cricket se curva sin girar 🏏",
+   "Descripción": "Todo por la costura y el aire. Mándaselo a quien juega cricket.\n\nSíguenos para más ciencia y deporte.",
+   "Hashtags": "#cricket #fisica #deporte #ciencia #datopixel",
+   "Primer comentario": "¿Qué deporte quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Por qué corrió el maratón descalzo? y Ganó un maratón sin zapatos) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "VERIFICACIÓN MEDIA: explicación cualitativa coincidente en dos fuentes; sin cifras de desviación ni velocidad umbral del swing inverso (no aparecen en las fuentes leídas).",
+  "Hecho: con la pelota nueva, la costura inclinada vuelve turbulento el flujo de un lado, que se despega más tarde; del lado liso se despega antes; la diferencia de presión genera una fuerza lateral. ✔ Physics World y The Conversation.",
+  "Hecho: los jugadores pulen una mitad de la pelota frotándola en la ropa o con sudor. ✔ Physics World.",
+  "Hecho: swing inverso con pelota vieja muy rugosa, solo a velocidades muy altas; la pelota se desvía hacia el lado liso. ✔ The Conversation (artículo de 2026).",
+  "Hecho: el bateador debe decidir su golpe antes de que la pelota toque el suelo, a 130 km/h o más. ✔ The Conversation.",
+  "Sin cálculos propios. No se dan centímetros de desviación ni el umbral de velocidad del swing inverso."
+ ],
+ "fuentes": "Fuentes: The Conversation, «How cricket balls move: the science behind swing, seam and spin» (https://theconversation.com/how-cricket-balls-move-the-science-behind-swing-seam-and-spin-267965); Physics World, «Cricket and the physics behind swing bowling» (https://physicsworld.com/a/cricket-and-the-physics-behind-swing-bowling/).",
+ "voz_continuo": "Ganó el maratón olímpico descalzo y rompió el récord del mundo. Roma, mil novecientos sesenta: Abebe Bikila. Los zapatos que probó no le quedaban bien y le dieron ampollas. Así que decidió correr como en sus entrenamientos: sin ellos. La carrera empezó a las cinco y media de la tarde, y terminó de noche: cientos de soldados iluminaron la ruta con antorchas. Bikila se escapó cerca del obelisco de Axum y llegó al Arco de Constantino en dos horas, quince minutos y dieciséis segundos: récord del mundo. Ganó por veinticinco segundos y fue el primer atleta del África subsahariana en ganar un oro olímpico. Cuatro años después, en Tokio, volvió a ganar, esta vez con zapatos y con otro récord, cuarenta días después de operarse del apéndice. Mándaselo a quien corre maratones. Sigue a DatoPixel."
+}
