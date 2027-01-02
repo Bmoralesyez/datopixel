@@ -350,3 +350,4 @@ Básquetbol (gUXANrbuKxY), Anillos de Saturno (pZVqK5Y-8P4) y Luna se aleja (M8A
 - 02/01 03:30: Post-it TT 6b3890e2c3f72d38d9d140a6, IG 6b3890e47a7525a37759592c (SHA bdf3ff8). YouTube 429. Pendientes YouTube: Post-it, Zapatillas, Velcro, Ping pong, Vidrio. Siguiente tercer video: 03/01 16:00 (deporte de física).
 - 02/01: Cricket swing (deporte física; The Conversation + Physics World; verificación media, sin cifras), tercer video 03/01 16:00. Prefijo ck.
 - 02/01 04:20: Cricket TT 6b38928b7a7525a377595e94, IG 6b38928dc3f72d38d9d146eb (SHA 64e1355). YouTube 429. **Cambio de directriz (informado al usuario)**: actualidad solo con noticia <10 días confirmada por dos fuentes; si no, el cupo de 16:00 va a descubrimiento accidental o deporte de física. Siguiente: 04/01 16:00.
+- 02/01: Slinky (descubrimiento accidental; Smithsonian + Lemelson; verificación media-alta), tercer video 04/01 16:00. Prefijo sk.
