@@ -1,0 +1,175 @@
+{
+ "titulo": "DatoPixel · Slinky: el resorte que se cayó y caminó (Descubrimiento accidental)",
+ "subtitulo": "Video vertical 9:16 · 65 s · 7 planos con cortes secos cada 10 s · estilo low-poly voxel · sin texto dentro de la animación",
+ "ficha": [
+  [
+   "Tema",
+   "Richard James (1943) vio que un resorte para instrumentos de barcos avanzaba en arcos al caerse; su esposa Betty lo nombró Slinky; Gimbels, Filadelfia, 1945"
+  ],
+  [
+   "Duración",
+   "65 s (60 s de narración en 6 planos de 10 s + 5 s de cierre)."
+  ],
+  [
+   "Gancho (0–3 s)",
+   "«El Slinky nació cuando un resorte se cayó de un estante y, en vez de quedarse tirado, pareció caminar.»"
+  ],
+  [
+   "Cierre / CTA",
+   "«Mándaselo a quien ama el Slinky. Sigue a DatoPixel.»"
+  ],
+  [
+   "Música",
+   "Lo-fi / cozy synth en La menor (Am7–Fmaj7–Cmaj7–G7), bajo redondo, piano eléctrico suave, sin 8-bit ni chiptune"
+  ],
+  [
+   "Locución",
+   "Sintetizada aquí (Kokoro, voz masculina em_santa; conversor de fonemas propio), -22,5 LUFS; música y efectos a -31 LUFS. Subtítulos karaoke con la palabra activa en caja roja."
+  ]
+ ],
+ "planos": [
+  {
+   "id": "P1 · 0–10 s",
+   "nombre": "El resorte cae",
+   "Visual": "Resorte plateado que cae de un estante de madera.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P2 · 10–20 s",
+   "nombre": "Resorte para barcos",
+   "Visual": "Resorte que amortigua un instrumento dorado sobre un casco de barco.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P3 · 20–30 s",
+   "nombre": "Avanza en arcos",
+   "Visual": "Cadena de esferas que avanza en arcos por una escalera.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P4 · 30–40 s",
+   "nombre": "El nombre",
+   "Visual": "Libro abierto con luz dorada, Betty y un resorte.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P5 · 40–50 s",
+   "nombre": "Gimbels 1945",
+   "Visual": "100 resortes en cuadrícula que van desapareciendo; barra de tiempo dorada.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P6 · 50–60 s",
+   "nombre": "250 millones",
+   "Visual": "Pila de resortes que crece hasta 250 filas de representación.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Ver escena.",
+   "Sonido": "Ambiente suave de calle y multitud lejana."
+  },
+  {
+   "id": "P7 · 60–65 s",
+   "nombre": "Cierre",
+   "Visual": "Cierre DatoPixel con isotipo de signo de pregunta low-poly.",
+   "Cámara": "Cámara fija.",
+   "Eventos sincronizados": "Aparición del logo.",
+   "Sonido": "Swell final."
+  }
+ ],
+ "voz_intro": "Ritmo estimado: ~15,5 caracteres por segundo. Empieza cada frase ~0,2 s después del corte para respetar el golpe de transición.",
+ "voz": [
+  [
+   "P1",
+   "0–10 s",
+   "El Slinky nació cuando un resorte se cayó de un estante y, en vez de quedarse tirado, pareció caminar.",
+   "5.76 s"
+  ],
+  [
+   "P2",
+   "10–20 s",
+   "En mil novecientos cuarenta y tres, el ingeniero Richard James trabajaba en un resorte para sostener instrumentos delicados en barcos.",
+   "7.76 s"
+  ],
+  [
+   "P3",
+   "20–30 s",
+   "Un día tiró uno por accidente y lo vio avanzar en arcos hasta el suelo, y enderezarse al final.",
+   "5.41 s"
+  ],
+  [
+   "P4",
+   "30–40 s",
+   "Su esposa, Betty, vio en eso un juguete y eligió el nombre Slinky, una palabra que describe algo elegante y ondulante.",
+   "6.69 s"
+  ],
+  [
+   "P5",
+   "40–50 s",
+   "En mil novecientos cuarenta y cinco lo mostraron en Gimbels, Filadelfia: cuatrocientos Slinkys, a un dólar, se agotaron en menos de dos horas.",
+   "7.98 s"
+  ],
+  [
+   "P6",
+   "50–60 s",
+   "Con los años se vendieron más de doscientos cincuenta millones, todo por un resorte que se cayó.",
+   "5.26 s"
+  ],
+  [
+   "P7",
+   "60–65 s",
+   "Mándaselo a quien ama el Slinky. Sigue a DatoPixel.",
+   "3.98 s"
+  ]
+ ],
+ "voz_nota": "Duraciones reales de la voz sintetizada (velocidad 1,05 en los 7 planos).",
+ "audio": [
+  "Música: lo-fi cálido, pad suave, bajo redondo, piano eléctrico y percusión muy ligera desde el segundo 8.",
+  "Efectos: limpios y tonales (pings suaves, pasos, viento, campanillas); sin ruidos estridentes ni saturados.",
+  "Corte seco cada 10 s con un golpe grave suave y un pequeño swell previo.",
+  "Mezcla: música + efectos a -31 LUFS para dejar la voz (~-22 LUFS) al frente. Se entregan pistas por separado para reajustar."
+ ],
+ "publicacion": {
+  "TikTok": {
+   "Título": "El Slinky nació de un resorte que se cayó 🌀",
+   "Descripción": "Un resorte para barcos que pareció caminar 👇 Mándaselo a quien ama el Slinky. Sígueme para más.",
+   "Hashtags": "#slinky #inventos #curiosidades #historia #datopixel",
+   "Primer comentario": "¿Qué invento accidental quieres que expliquemos ahora? 👇"
+  },
+  "YouTube Shorts": {
+   "Título": "¿Cómo nació el Slinky? Un resorte que se cayó y caminó #Shorts",
+   "Descripción": "En 1943 el ingeniero Richard James trabajaba en un resorte para sostener instrumentos delicados en barcos. Un día tiró uno por accidente y lo vio avanzar en arcos hasta el suelo y enderezarse. Su esposa Betty vio un juguete y eligió el nombre Slinky. En 1945, en los almacenes Gimbels de Filadelfia, 400 Slinkys a 1 dólar se agotaron en menos de dos horas. Con los años se vendieron más de 250 millones.\n\nSigue a DatoPixel para más datos curiosos. Activa las notificaciones para no perderte ninguno.\n\n#Shorts #slinky #inventos #curiosidades #historia",
+   "Tags de YouTube": "Slinky, Richard James, Betty James, resorte, inventos accidentales, Gimbels, juguetes, historia, curiosidades, datopixel, shorts",
+   "Primer comentario": "¿Qué invento accidental quieres que expliquemos ahora? 👇 Activa las notificaciones."
+  },
+  "Instagram Reels": {
+   "Título": "(Reels no usa título) El Slinky nació de un resorte que se cayó 🌀",
+   "Descripción": "Un resorte para barcos que pareció caminar. Mándaselo a quien ama el Slinky.\n\nSíguenos para más ciencia e inventos.",
+   "Hashtags": "#slinky #inventos #curiosidades #historia #datopixel",
+   "Primer comentario": "¿Qué invento accidental quieres que expliquemos ahora? 👇"
+  }
+ },
+ "consejos": [
+  "Sube el video con la locución integrada; en TikTok y Reels fija el primer comentario apenas publiques.",
+  "Portada: dos opciones (¿Por qué corrió el maratón descalzo? y Ganó un maratón sin zapatos) en 1080x1920. Activar notificaciones solo en YouTube.",
+  "Responde los primeros comentarios en la primera hora."
+ ],
+ "verificacion": [
+  "VERIFICACIÓN MEDIA-ALTA: Smithsonian Magazine y Lemelson-MIT coinciden en lo central; se omitieron los detalles que discrepan.",
+  "Hecho: 1943, Richard James trabajaba en un resorte para sostener instrumentos o equipos en barcos; al caerse (según Lemelson, de un estante) el resorte avanzó en arcos y se enderezó. ✔ Smithsonian y Lemelson-MIT. Discrepan en cómo cayó (de un estante o al dejar caer alambres): el video dice solo «se cayó».",
+  "Hecho: Betty James eligió el nombre «Slinky» (elegante y ondulante). ✔ Smithsonian y Lemelson-MIT (año del nombre: 1944 según Smithsonian; omitido).",
+  "Hecho: 1945, Gimbels (Filadelfia), 400 Slinkys a 1 dólar; agotados en menos de dos horas (Smithsonian) o en 90 minutos (Lemelson). El video dice «menos de dos horas».",
+  "Hecho: más de 250 millones vendidos (Smithsonian: al ingresar al Salón del Juguete en 2000; Lemelson: en el 50.º aniversario, 1995). El video omite el año.",
+  "Sin cálculos propios."
+ ],
+ "fuentes": "Fuentes: Smithsonian Magazine, «The Accidental Invention of the Slinky» (https://www.smithsonianmag.com/innovation/accidental-invention-slinky-180973016/); Lemelson-MIT, «Richard James» (https://lemelson.mit.edu/resources/richard-james).",
+ "voz_continuo": "Ganó el maratón olímpico descalzo y rompió el récord del mundo. Roma, mil novecientos sesenta: Abebe Bikila. Los zapatos que probó no le quedaban bien y le dieron ampollas. Así que decidió correr como en sus entrenamientos: sin ellos. La carrera empezó a las cinco y media de la tarde, y terminó de noche: cientos de soldados iluminaron la ruta con antorchas. Bikila se escapó cerca del obelisco de Axum y llegó al Arco de Constantino en dos horas, quince minutos y dieciséis segundos: récord del mundo. Ganó por veinticinco segundos y fue el primer atleta del África subsahariana en ganar un oro olímpico. Cuatro años después, en Tokio, volvió a ganar, esta vez con zapatos y con otro récord, cuarenta días después de operarse del apéndice. Mándaselo a quien corre maratones. Sigue a DatoPixel."
+}
